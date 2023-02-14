@@ -3,7 +3,7 @@
 | Action          | Keyboard Shortcut | Comments                                                                                 |
 | --------------- | ----------------- | ---------------------------------------------------------------------------------------- |
 | Toggle Menu     | Shift + Tab       |                                                                                          |
-| Toggle Effects  | Shift + F6        | You may need to hold down the Fn key when pressing F6 if you're using a laptop keyboard. |
+| Toggle Effects  | Shift + F6        | You may need to press Shift + Fn + F6 if you're using a laptop keyboard. |
 | Take Screenshot | Print Screen      | Screenshots are saved to your Pictures folder.                                           |
 
 ## Selecting a preset
