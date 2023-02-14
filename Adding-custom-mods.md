@@ -6,7 +6,7 @@ Before starting, you'll have to open your mods folder through the Bloxstrap Menu
 
 The mods folder is where you can apply modifications to Roblox files while ensuring that they're preserved whenever Roblox updates.
 
-The Roblox game client is stored in a version folder, where mods are applied to. You can think of the mods folder as a reflection of the version folder.
+The Roblox game client is stored in a version folder, where mods are automatically applied to whenever Roblox launches. You can think of the mods folder as a reflection of the version folder.
 
 ![image](https://user-images.githubusercontent.com/41478239/218873248-787b5f92-1346-41fc-9449-874e5411df83.png)
 
