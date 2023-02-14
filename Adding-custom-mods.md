@@ -8,7 +8,7 @@ The mods folder is where you can apply modifications to Roblox files while ensur
 
 The Roblox game client is stored in a version folder, where mods are automatically applied to whenever Roblox launches. You can think of the mods folder as a reflection of the version folder.
 
-![image](https://user-images.githubusercontent.com/41478239/218873248-787b5f92-1346-41fc-9449-874e5411df83.png)
+[![image](https://user-images.githubusercontent.com/41478239/218873248-787b5f92-1346-41fc-9449-874e5411df83.png)](https://user-images.githubusercontent.com/41478239/218873248-787b5f92-1346-41fc-9449-874e5411df83.png)
 
 For example, placing a file at `content\sounds\ouch.ogg` in the mods folder will automatically copy to and overwrite `content\sounds\ouch.ogg` in the version folder. In this case, it replaces the death sound, which the old death sound preset does.
 
