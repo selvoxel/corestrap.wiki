@@ -13,6 +13,8 @@ Presets are how ReShade is configured to use shaders and textures. To select a p
 
 If you don't have any available, you can either enable the use of Extravi's ReShade presets through the Integrations menu, or add your own as detailed below.
 
+After you've selected a preset, you can use Shift + F6 as detailed above for toggling whether shaders should be enabled or not.
+
 ## Adding your own presets and shaders
 While Bloxstrap provides Extravi's ReShade presets as a great way to enhance Roblox's graphics, it also provides the ability to install custom shaders and presets.
 
