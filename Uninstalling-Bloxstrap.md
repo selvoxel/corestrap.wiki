@@ -8,7 +8,7 @@ If you need help uninstalling, this guide below applies for all versions of Wind
 
 ![image](https://user-images.githubusercontent.com/41478239/219320442-463d9018-5e0c-4971-b6c5-1b48a66d3e30.png)
 
-**2.** Search for 'uninstall' in the top right.
+**2.** Search for 'uninstall' in the top right search bar.
 
 ![image](https://user-images.githubusercontent.com/41478239/219320674-cbf03b5b-78a8-4ed8-96c4-55720cff69ea.png)
 
