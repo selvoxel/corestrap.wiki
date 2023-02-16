@@ -1,6 +1,6 @@
 To uninstall Bloxstrap, you simply uninstall it like how you would uninstall any other program on your computer. 
 
-If you had the original Roblox bootstrapper installed prior to installing Bloxstrap, there's no need to reinstall Roblox! Bloxstrap will automatically revert back to the original Roblox bootstrapper once it's uninstalled.
+If you had the original Roblox bootstrapper installed prior to installing Bloxstrap, there's no need to reinstall Roblox! Bloxstrap will automatically revert back to the original once it's uninstalled.
 
 If you need help uninstalling, this guide below applies for all versions of Windows.
 
