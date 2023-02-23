@@ -7,7 +7,7 @@
 | Take Screenshot | Print Screen      | Screenshots are saved to your Pictures folder.                                           |
 
 ## Selecting a shader preset
-Presets are how ReShade is configured to use shaders and textures, and it's what you use to pick which shader you want enabled. To select a preset, open the menu with Shift + Tab, and select the dropdown beneath the tabs to show all available presets to pick from. 
+Presets are how ReShade is configured to use shaders and textures, and it's what you use to pick how you want to enhance your graphics. To select a preset, open the menu with Shift + Tab, and select the dropdown beneath the tabs to show all available presets to pick from. 
 
 <img width="480" alt="RobloxPlayerBeta_0GKxSpHFF7" src="https://user-images.githubusercontent.com/41478239/218868315-ba2656b9-577a-4c14-8104-ff026fd4259a.png">
 
