@@ -21,8 +21,8 @@ Open a terminal, and set your location to the folder containing `Bloxstrap.sln`.
 To build for x86, change `Publish-x64` to `Publish-x86`.
 
 ## After you've finished building
-Navigate to the Bloxstrap folder (the one containing Bloxstrap.csproj), where the compiled binaries are located in `bin\net6.0-windows\publish`. From there, you can either run and install it fresh, or copy it into your Bloxstrap install location.
+Navigate to the Bloxstrap folder (the one containing Bloxstrap.csproj), where the compiled binaries are located in `bin\Release\net6.0-windows\publish`. From there, you can either run and install it fresh, or copy it into your Bloxstrap install location.
 
 ![image](https://user-images.githubusercontent.com/41478239/224980158-466c7fe0-555f-4e16-a776-78a175a3938c.png)
 
-If you've come this far to build Bloxstrap from scratch, you may also want to disable automatic updating for convenience.
+If you've come this far, you may also want to disable automatic updating for convenience.
