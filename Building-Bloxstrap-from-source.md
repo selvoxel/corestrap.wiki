@@ -2,9 +2,11 @@ These are instructions for people who want to compile and build the source code 
 
 First, download the source repository using your method of choice (git clone, GitHub Desktop, as a [zip archive](https://github.com/pizzaboxer/bloxstrap/archive/refs/heads/main.zip), etc). 
 
-From there, there's two ways to build the source code. Note that these instructions are for building a release binary. Otherwise, you can just use Visual Studio's debugging tools.
+From there, there's two ways to build the source code. If you don't already have Visual Studio installed, it's recommended to just [build with .NET CLI](#build-with-net-cli).
 
-## Build with Visual Studio (recommended)
+Note that these instructions are for building a release binary. Otherwise, you can just use Visual Studio's debugging tools.
+
+## Build with Visual Studio
 
 Open `Bloxstrap.sln` in Visual Studio, right-click the Bloxstrap project in the Solution Explorer, and select 'Publish'. Configure your build options if you need to (you shouldn't have to change anything), and click 'Publish'. You can change between compiling for x64 and x86 by changing the selected .pubxml config.
 
