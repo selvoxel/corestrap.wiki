@@ -15,3 +15,7 @@ For example, placing a file at `content\sounds\ouch.ogg` in the mods folder will
 When you remove a file, Bloxstrap restores the original version of the file the next time Roblox launches if it existed before.
 
 The folder is also used for handling mod presets and files for integrations like ReShade (dxgi.dll and ReShade.ini), so if you find any files or folders that already exist, you can safely ignore them.
+
+## What if I don't want to make my own?
+
+You don't have to! You can use any existing Roblox file mod packs with Bloxstrap. A good place to look would be on [GameBanana](https://gamebanana.com/games/2879), which is where most people choose to share their mods. Keep in mind that whatever files or folders you're guided to place into your version folder, you place into the mods folder instead.
