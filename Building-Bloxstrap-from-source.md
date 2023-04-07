@@ -1,5 +1,7 @@
 These are instructions for people who want to compile and build the source code for contributing, debugging, etc. If you simply just want to download and install Bloxstrap, see the [Installing section in the README](https://github.com/pizzaboxer/bloxstrap/blob/main/README.md#Installing).
 
+Note that this can only be done on Windows as this uses the .NET Desktop Runtime.
+
 First, download the source repository using your method of choice (git clone, GitHub Desktop, as a [zip archive](https://github.com/pizzaboxer/bloxstrap/archive/refs/heads/main.zip), etc). 
 
 From there, there's two ways to build the source code. If you don't already have Visual Studio installed, it's recommended to just [build with .NET CLI](#build-with-net-cli).
