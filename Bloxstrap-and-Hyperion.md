@@ -2,8 +2,8 @@ People are expressing concern over whether Bloxstrap is still fine to use with t
 
 Remember that Bloxstrap really does nothing more than launch Roblox. It in no way directly interacts with Roblox while it is running, like how rbxfpsunlocker or a script executor would. There's really no reason for this to be picked up as a threat by Roblox, as in the end, it does the exact same thing that the official Roblox bootstrapper does.
 
-If you've read v2.2.0's release notes, you'll see the effort I've made to ensure that Hyperion isn't a problem. ReShade does not work with Hyperion, and so you're forced to use a non-Hyperion version of Roblox that's still being published as part of A/B testing. 
+If you've read v2.2.0's release notes, you'll see the effort I've made to ensure that Hyperion isn't a problem. Making a workaround for ReShade by not using the Hyperion update at all, opting to replace rbxfpsunlocker for a more official and stable solution, ensuring that Bloxstrap doesn't accidentally set off Hyperion, etc.
 
-Additionally, if you're wondering about crashes on Hyperion being fixed, that's because Bloxstrap has to run in the background while Roblox is running depending on what options you have enabled. The way I was checking for when the Roblox process exited was causing Hyperion to trip, but that's been fixed now and everything works fine.
+About that last one, if you're wondering what's with that, it's because Bloxstrap has to run in the background while Roblox is running depending on what options you have enabled. The way I was checking for when the Roblox process exited was causing Hyperion to trip, but that's been fixed now and everything works fine.
 
 in short, it's really nothing you have to worry about.
