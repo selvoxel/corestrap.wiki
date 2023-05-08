@@ -1,0 +1,11 @@
+If you're encountering Roblox crashes, it's very likely not a Bloxstrap problem, but is a problem with Roblox itself.
+
+### Crashing only when minimizing Roblox
+This is because of a bug with Roblox's Vulkan renderer. There's a potential fix for it that you can enable by setting the flag `FFlagRenderVulkanFixMinimizeWindow` to `True` in ClientAppSettings.json, however this won't work for everyone. It's better to just avoid using Vulkan for now, and keep your rendering mode on Automatic. 
+
+### Crashing at complete random
+That's because of Roblox's new Hyperion/64-bit client update. Sudden crashes are a common problem with the new update with many people who don't use Bloxstrap. There's currently no way around it, and you'll just have to wait for Roblox to fix it. Here's some relevant Devforum threads below, showing how common this problem is.
+
+https://devforum.roblox.com/t/roblox-windows-crashes/2321961?u=xtremeguy2256
+https://devforum.roblox.com/t/roblox-player-crashing-instantly/2322845?u=xtremeguy2256
+https://devforum.roblox.com/t/roblox-games-load-for-about-3-seconds-then-instantly-crash/2309871?u=xtremeguy2256
