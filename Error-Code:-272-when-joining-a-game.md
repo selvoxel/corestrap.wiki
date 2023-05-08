@@ -1,3 +1,5 @@
+**This page only applies if you have Bloxstrap installed as your Roblox bootstrapper.**
+
 Back when the Hyperion/64-bit game client update was being rolled out to select users (between April 19th and May 4th), people opted into Roblox release channels that still had the 32-bit game client, so that they could get around any issues with the new update. 
 However, Roblox is now rejecting any connections made from 32-bit game clients, which is what that "Error Code: 272" message is about. If you're getting this error, you're still using a 32-bit game client, likely because you're still on one of those channels.
 
