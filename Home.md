@@ -1,5 +1,5 @@
 # <img src="https://github.com/pizzaboxer/bloxstrap/raw/main/Images/Bloxstrap.png" width="48"/> Welcome
-Welcome to the Bloxstrap wiki! This wiki contains help topics for using Bloxstrap and how to use it to its full potential, as well as any common questions or problems.
+Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstrap and how to use it to its full potential, as well as addressing any common problems or other information.
 
 Pages below marked with last updated dates are pages that are related to recent events and may be subject to change.
 
