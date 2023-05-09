@@ -12,8 +12,6 @@ Note that these instructions are for building a release binary. Otherwise, you c
 
 Open `Bloxstrap.sln` in Visual Studio, right-click the Bloxstrap project in the Solution Explorer, and select 'Publish'. Configure your build options if you need to (you shouldn't have to change anything), and click 'Publish'. 
 
-You can choose between compiling for x64 and x86 by changing the selected .pubxml config.
-
 ![image](https://user-images.githubusercontent.com/41478239/224970252-469512a9-d8fa-4bf4-ab68-1bb445d0608b.png)
 ![image](https://user-images.githubusercontent.com/41478239/224979003-24fbc3fc-6bc1-4da5-a8c1-273371260f67.png)
 
@@ -24,7 +22,6 @@ Open a terminal, and set your location to the folder containing `Bloxstrap.sln`.
 ```
 > dotnet publish /p:PublishProfile=Publish-x64
 ```
-To build for x86, change `Publish-x64` to `Publish-x86`.
 
 If you need to configure any build options, run `dotnet help publish` to learn how to configure options for publishing.
 
