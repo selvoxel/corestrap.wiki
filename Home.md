@@ -11,5 +11,4 @@ Pages below marked with last updated dates are pages that are related to recent 
 ### Help and Information
  - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - [Bloxstrap and Hyperion](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-and-Hyperion) (Updated April 29th 2023)
- - [Error Code 272 when joining a game](https://github.com/pizzaboxer/bloxstrap/wiki/Error-Code-272-when-joining-a-game) (Updated May 8th 2023)
  - [Information on Roblox crashes](https://github.com/pizzaboxer/bloxstrap/wiki/Information-on-Roblox-crashes) (Updated May 8th 2023)
