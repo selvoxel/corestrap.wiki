@@ -12,7 +12,7 @@ That's because of Roblox's new Hyperion/64-bit client update. Sudden crashes are
 
 There's one of two possible reasons for why this is happening to you.
 
-### Hyperion is detecting "badware" running in the background.
+### Hyperion is detecting "badware"
 
 In this case, "badware" is the name given to any software running on your system that Hyperion determines to potentially be malicious, and intentionally self-crashes if it ever detects it. Typically, Hyperion determines this if the two following conditions are met: 
 
