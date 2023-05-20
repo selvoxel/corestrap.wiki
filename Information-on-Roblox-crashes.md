@@ -21,7 +21,7 @@ In this case, "badware" is the name given to any software running on your system
 
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
-### Hyperion doesn't like some of your files
+### Hyperion doesn't like some of your cached files
 
 The first solution doesn't apply to you? Well, maybe this one does. [A lot of people have noticed](https://devforum.roblox.com/t/resolved-roblox-instantly-crashes-on-launch/2335822/6?u=xtremeguy2256) that clearing the Windows thumbnail cache turns out to fix any Hyperion related crashes. You can do this by opening Windows Disk Clean-up, choosing your Windows drive, and opting to clean up thumbnails.
 
