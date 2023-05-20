@@ -21,10 +21,10 @@ In this case, "badware" is the name given to any software running on your system
 
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
-### Hyperion is detecting random files on your disk
+### Hyperion doesn't like some files on your disk
 
 The first solution doesn't apply to you? Well, maybe this one does. A lot of people have noticed that clearing the Windows thumbnail cache fixes any Hyperion related crashes. You can do this by opening Windows Disk Clean-up, choosing your Windows drive, and opting to clear all files for thumbnails.
 
 <img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/b8eb5c71-f840-4ea0-8a98-1cc423e87e3b" width="320" />
 
-How and why does this happen? No idea, I'd really like to know too!
+How and why does this happen? No idea, I'd really like to know too! It's really not clear if Hyperion is actually detecting something, or if it's just being stupid. It's probably just being stupid.
