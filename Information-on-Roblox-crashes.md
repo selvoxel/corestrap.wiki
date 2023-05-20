@@ -23,7 +23,7 @@ It's a good idea to briefly examine any utility programs you have installed that
 
 ### Hyperion doesn't like some files on your disk
 
-The first solution doesn't apply to you? Well, maybe this one does. A lot of people have noticed that clearing the Windows thumbnail cache fixes any Hyperion related crashes. You can do this by opening Windows Disk Clean-up, choosing your Windows drive, and opting to clear all files for thumbnails.
+The first solution doesn't apply to you? Well, maybe this one does. A lot of people have noticed that clearing the Windows thumbnail cache fixes any Hyperion related crashes. You can do this by opening Windows Disk Clean-up, choosing your Windows drive, and opting to clean up thumbnails.
 
 <img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/b8eb5c71-f840-4ea0-8a98-1cc423e87e3b" width="320" />
 
