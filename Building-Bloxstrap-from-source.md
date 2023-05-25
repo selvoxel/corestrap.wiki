@@ -2,7 +2,7 @@ These are instructions for people who want to compile and build the source code 
 
 Note that this can only be done on Windows as this uses the .NET Desktop Runtime.
 
-First, download the source repository using your method of choice (git clone, GitHub Desktop, etc). Don't download it as a ZIP archive as you'll just run into problems without using git.
+First, download the source repository using either `git clone` or GitHub Desktop. Don't download it as a ZIP archive as you'll just run into problems without using git.
 
 From there, there's two ways to build the source code. If you don't already have Visual Studio installed, it's recommended to just [build with .NET CLI](#build-with-net-cli).
 
