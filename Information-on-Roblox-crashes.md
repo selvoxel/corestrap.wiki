@@ -28,3 +28,5 @@ The first solution doesn't apply to you? Well, maybe this one does. [A lot of pe
 <img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/b8eb5c71-f840-4ea0-8a98-1cc423e87e3b" width="320" />
 
 How and why does this happen? No idea, I'd really like to know too! It's really not clear if Hyperion is actually detecting something, or if it's just being stupid. It's probably just being stupid.
+
+If you can't find Disk Clean-up, try directly searching for `cleanmgr.exe`.
