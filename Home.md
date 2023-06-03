@@ -4,6 +4,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 Pages below marked with last updated dates are pages that are related to recent events and may be subject to change.
 
 ### Guides
+ - [Opening the Bloxstrap menu](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
  - [Adding custom mods](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods)
  - [Switching between Roblox and Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
  - [Building Bloxstrap from source](https://github.com/pizzaboxer/bloxstrap/wiki/Building-Bloxstrap-from-source)
