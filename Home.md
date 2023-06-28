@@ -13,4 +13,4 @@ Pages below marked with last updated dates are pages that are related to recent 
 
 ### Help and Information
  - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
- - [Information on Roblox crashes](https://github.com/pizzaboxer/bloxstrap/wiki/Information-on-Roblox-crashes) (Updated June 11th 2023)
+ - [Roblox crashes or does not launch](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch) (Updated June 28th 2023)
