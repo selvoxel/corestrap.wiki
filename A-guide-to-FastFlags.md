@@ -11,7 +11,7 @@ Roblox loads FastFlags via JSON. For manually overriden FastFlags, they're store
 
 Be sure to follow proper JSON syntax, or else your changes will not apply. Here's some tips:
  - Be sure that every entry is placed within the curly braces.
- - Be sure that entry entry, _**except the last one,**_ ends with a comma.
+ - Be sure that every entry, _**except the last one,**_ ends with a comma.
 
 ![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/4c269465-78b8-4395-ba77-b5316c8649b5)
 
