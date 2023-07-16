@@ -6,6 +6,7 @@ Pages below marked with last updated dates are pages that are related to recent 
 ### Guides
  - [Opening the Bloxstrap menu](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
  - [Adding custom mods](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods)
+ - [A guide to FastFlags](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
  - [Switching between Roblox and Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
  - [Building Bloxstrap from source](https://github.com/pizzaboxer/bloxstrap/wiki/Building-Bloxstrap-from-source)
  - [Uninstalling Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
