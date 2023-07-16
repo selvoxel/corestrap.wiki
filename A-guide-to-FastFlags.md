@@ -32,7 +32,7 @@ This preset is always enabled by default, and fixes the problem of Roblox's rend
 
 By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows you to change that cap, with setting a high value effectively uncapping it. Note that this may cause unintended rendering/input-related side effects. If that happens, set the framerate limit as 0 to set it back to defaults, and see if anything changes.
 
-### Preferred escape menu version
+### Escape menu version
 
 Fairly self explanatory. Since the 2020 menu has been abandoned for about three years, the controls may be buggy. Also, if you're wondering, here's what they all look like.
 
