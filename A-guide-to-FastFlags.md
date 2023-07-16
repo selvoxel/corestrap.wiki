@@ -36,7 +36,7 @@ By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows 
 
 Fairly self explanatory. Since the 2020 menu has been abandoned for about three years, the controls may be buggy. Also, if you're wondering, here's what they all look like.
 
-![Menu](https://github.com/pizzaboxer/bloxstrap/assets/41478239/a04fe3bb-c279-4850-b60a-83da32c242d6)
+[![Menu](https://github.com/pizzaboxer/bloxstrap/assets/41478239/a04fe3bb-c279-4850-b60a-83da32c242d6)](https://github.com/pizzaboxer/bloxstrap/assets/41478239/a04fe3bb-c279-4850-b60a-83da32c242d6)
 
 ### GUI hiding
 
@@ -52,4 +52,4 @@ This is a group-based FastFlag, therefore you must be in a Roblox group for it t
 
 Brings back the old material textures that were in use prior to 2022.
 
-![Materials](https://github.com/pizzaboxer/bloxstrap/assets/41478239/1a101216-1150-478c-85c8-51ad73b6d62d)
+[![Materials](https://github.com/pizzaboxer/bloxstrap/assets/41478239/1a101216-1150-478c-85c8-51ad73b6d62d)](https://github.com/pizzaboxer/bloxstrap/assets/41478239/1a101216-1150-478c-85c8-51ad73b6d62d)
