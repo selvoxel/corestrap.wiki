@@ -3,7 +3,7 @@
 
 FastFlags are Roblox's implementation of [feature flags](https://www.optimizely.com/optimization-glossary/feature-flags/). They allow you to alter how the Roblox game client functions, based on the flags that Roblox makes available. This page serves as a brief overview on how to add your own flags, as well as detail what each flag preset does.
 
-For a list of every FastFlag that Roblox makes available, see [this scraped list](https://gist.github.com/pizzaboxer/a627b8e9f41353fb251a54517378d662), and the [ClientSettings API](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient).
+For a list of every FastFlag that Roblox makes available, see [this scraped FastVariable list](https://gist.github.com/pizzaboxer/a627b8e9f41353fb251a54517378d662), and Roblox's official ClientSettings list ([browser](https://fflag.eryn.io)/[raw API](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient)).
 
 ## Managing your own flags
 
