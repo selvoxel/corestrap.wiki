@@ -40,13 +40,13 @@ Fairly self explanatory. Since the 2020 menu has been abandoned for about three 
 
 ### GUI hiding
 
-This is a group-based FastFlag, therefore you must be in a Roblox group for it to work. It can be made to work with any group you're currently in, but the easiest way to make it work is to just join the [Bloxstrap group](https://www.roblox.com/groups/32380007/Bloxstrap#!/about). Here are the following keyboard shortcuts it enables.
+This is a group-based FastFlag, therefore you must be in a Roblox group for it to work. It can be made to work with any group you're currently in, but the easiest way to make it work is to just join the [Bloxstrap group](https://www.roblox.com/groups/32380007/Bloxstrap#!/about). Here are the following keyboard shortcuts it provides for toggling the visibility of GUI elements.
 
-| Key combination   | Description                                              |
-| ----------------- | -------------------------------------------------------- |
-| Ctrl + Shift + B  | Hides GUIs in 3D space (BillboardGuis, SurfaceGuis, etc) |
-| Ctrl + Shift + C  | Hides game-defined ScreenGuis                            |
-| Ctrl + Shift + G  | Hides Roblox CoreGuis                                    |
+| Key combination   | Action                                                     |
+| ----------------- | ---------------------------------------------------------- |
+| Ctrl + Shift + B  | Toggles GUIs in 3D space (BillboardGuis, SurfaceGuis, etc) |
+| Ctrl + Shift + C  | Toggles game-defined ScreenGuis                            |
+| Ctrl + Shift + G  | Toggles Roblox CoreGuis                                    |
 
 ### Old material textures
 
