@@ -21,8 +21,7 @@ Bloxstrap provides a number of FastFlag presets, which are simplified functions 
 
 ### Exclusive Fullscreen
 
-This preset is always enabled by default, and allows you to use exclusive fullscreen in Direct3D by pressing Alt + Enter instead of F11. Vulkan will always use exclusive fullscreen regardless. You can verify if you're in exclusive fullscreen by using Alt + Tab to switch to another window on the same display. If Roblox flashes black momentarily, or un-fullscreens itse
-lf, then you were runnning in exclusive fullscreen.
+This preset is always enabled by default, and allows you to use exclusive fullscreen with Direct3D by pressing Alt + Enter instead of F11. Vulkan will always use exclusive fullscreen regardless. You can verify if you're in exclusive fullscreen by using Alt + Tab to switch to another window on the same display. If Roblox flashes black momentarily, or un-fullscreens itself, then you were runnning in exclusive fullscreen.
 
 ### DPI scaling fixes
 
