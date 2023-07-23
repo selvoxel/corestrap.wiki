@@ -25,7 +25,7 @@ By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows 
 
 ### Escape menu version
 
-Fairly self explanatory. Since the 2020 menu has been abandoned for about three years, the controls may be buggy. Also, if you're wondering, here's what they all look like.
+Fairly self explanatory. As the 2020 menu has been abandoned for about three years, some of the buttons and controls may not work properly. Also, if you're wondering, here's what they all look like.
 
 [![Menu](https://github.com/pizzaboxer/bloxstrap/assets/41478239/a04fe3bb-c279-4850-b60a-83da32c242d6)](https://github.com/pizzaboxer/bloxstrap/assets/41478239/a04fe3bb-c279-4850-b60a-83da32c242d6)
 
