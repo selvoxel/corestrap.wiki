@@ -1,7 +1,7 @@
 If you're encountering Roblox crashes, or Roblox just doesn't show when it should be launching, it's very likely not a Bloxstrap problem, but is a problem with Roblox itself. Nonetheless, this page should help detail potential solutions.
 
 ## Roblox launches, but crashes on window minimize
-This is because of a bug with Roblox's Vulkan renderer, and so only happens if you have your rendering mode set to Vulkan. There's a potential fix for it that you can enable by setting the flag `FFlagRenderVulkanFixMinimizeWindow` to `True` in ClientAppSettings.json, however this won't work for everyone. It's better to just avoid using Vulkan for now, and keep your rendering mode on Automatic. 
+This is because of a bug with Roblox's Vulkan renderer, and so only happens if you have your rendering mode set to Vulkan. If you're having problems with it, it's better to just avoid using Vulkan for now, and keep your rendering mode on Automatic. 
 
 ## Roblox crashes at launch, at complete random, or doesn't launch at all
 As of recently, Roblox has been releasing major updates that can make things more problematic. Sudden crashes are a common problem with many people who don't even use Bloxstrap. Here's some relevant DevForum threads below, showing how common this problem is.
