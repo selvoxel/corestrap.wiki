@@ -5,12 +5,15 @@ Pages below marked with last updated dates are pages that are related to recent 
 
 ### Guides
  - [Opening the Bloxstrap menu](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
+ - [Switching between Roblox and Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
+ - [Uninstalling Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
+
  - [Adding custom mods](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods)
  - [A guide to FastFlags](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
  - [What is activity tracking?](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F)
- - [Switching between Roblox and Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
+
+ - [Integrating Bloxstrap functionality into your game](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
  - [Building Bloxstrap from source](https://github.com/pizzaboxer/bloxstrap/wiki/Building-Bloxstrap-from-source)
- - [Uninstalling Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
 
 ### Help and Information
  - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
