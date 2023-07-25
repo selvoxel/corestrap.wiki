@@ -37,8 +37,4 @@ The following commands are made available:
 
 For reference, [these are the parts](https://github.com/pizzaboxer/bloxstrap/assets/41478239/1a064a8b-67d4-4d48-8968-34b922f0f874) of the rich presence that can be changed.
 
-## Games that use this
-
-- 
-
 Now that I think about it, it would've been a lot less confusing to just call this an RPC. Oh well.
