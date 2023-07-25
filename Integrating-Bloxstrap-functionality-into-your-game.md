@@ -32,8 +32,8 @@ Seriously, that's about all you need to do.
 
 The following commands are made available:
 
- - `SetPresenceStatus`: Sets the status text of the current player's Discord rich presence.
- - ...and that's it (for now). lol
+ - `SetPresenceStatus` - Sets the status text of the current player's Discord rich presence.
+ - ...and that's it (for now) lol
 
 For reference, [these are the parts](https://github.com/pizzaboxer/bloxstrap/assets/41478239/1a064a8b-67d4-4d48-8968-34b922f0f874) of the rich presence that can be changed.
 
