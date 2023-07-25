@@ -9,7 +9,7 @@ Using this feature, you can send a message from a Roblox script, in order to inv
 }
 ```
 
-This JSON is printed to the player's console as a string, prepended with '`[SendBloxstrapMessage]`'. Here's a basic example that should show you how this works.
+This JSON is printed to the player's output as a string, prepended with '`[SendBloxstrapMessage]`'. Here's a basic example that should show you how this works.
 
 ```lua
 print('[SendBloxstrapMessage] {"command":"SetPresenceStatus", "data":"Testing custom presence"}')
