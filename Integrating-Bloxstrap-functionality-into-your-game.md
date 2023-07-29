@@ -1,3 +1,5 @@
+## Notice: this feature is preliminary, and will be subject to heavy change. Be prepared to update your code if a new version releases.
+
 If you're a game developer on Roblox, you may be interested in utilizing the features that Bloxstrap has to offer - but how? Bloxstrap features the ability for one-way data communication between Roblox scripts and Bloxstrap, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). This feature is known as game messaging, and is fairly straightforward. Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what it can do, specifically setting a user's rich presence status [from in-game](https://www.roblox.com/games/13307536247/bloxstrap-message-testing).
 
 Using this feature, you can send a message from a Roblox script, in order to invoke a command inside Bloxstrap. The message is formatted as JSON, with the following structure:
