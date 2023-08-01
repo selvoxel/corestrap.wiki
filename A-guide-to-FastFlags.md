@@ -10,19 +10,19 @@ Bloxstrap provides a number of FastFlag presets, which are simplified functions 
 
 ### Exclusive Fullscreen
 
-Relevant flag(s): FFlagHandleAltEnterFullscreenManually
+Relevant flag(s): `FFlagHandleAltEnterFullscreenManually`
 
 This preset is always enabled by default, and allows you to use exclusive fullscreen with Direct3D by pressing Alt + Enter instead of F11. Vulkan will always use exclusive fullscreen regardless. You can verify if you're in exclusive fullscreen by switching to another window on the same display with Alt + Tab. If Roblox flashes black momentarily, or un-fullscreens itself, then you were running in exclusive fullscreen.
 
 ### DPI scaling fixes
 
-Relevant flag(s): DFFlagDisableDPIScale
+Relevant flag(s): `DFFlagDisableDPIScale`
 
 This preset is always enabled by default, and fixes the problem of Roblox's rendering quality decreasing when your display scaling is greater than 100%. Here's a [before](https://github.com/pizzaboxer/bloxstrap/assets/41478239/45523483-28be-4a9d-b206-dacf824ec4a5) and [after](https://github.com/pizzaboxer/bloxstrap/assets/41478239/0acb4153-309c-483f-b940-d2f3196596f7) for comparison, at 4K with 300% scaling.
 
 ### Framerate limit
 
-Relevant flag(s): FFlagHandleAltEnterFullscreenManually
+Relevant flag(s): `FFlagHandleAltEnterFullscreenManually`
 
 By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows you to change that cap, with setting a high value effectively uncapping it. Note that this may cause unintended rendering/input-related side effects. If that happens, set the framerate limit as 0 to set it back to defaults, and see if anything changes.
 
@@ -49,7 +49,7 @@ This is a group-based FastFlag, therefore you must be in a Roblox group for it t
 
 ### Old material textures
 
-Relevant flag(s): FStringPartTexturePackTable2022
+Relevant flag(s): `FStringPartTexturePackTable2022`
 
 Brings back the old material textures that were in use prior to 2022.
 
