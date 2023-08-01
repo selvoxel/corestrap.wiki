@@ -1,4 +1,4 @@
-If you're a game developer on Roblox, you may be interested in utilizing the features that Bloxstrap has to offer - but how? Bloxstrap features the ability for one-way data communication between Roblox scripts and Bloxstrap, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). 
+If you're a game developer on Roblox, you may be interested in utilizing the features that Bloxstrap has to offer - but how? Bloxstrap features the ability for one-way data communication between it and Roblox scripts, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). 
 
 This feature is known as BloxstrapRPC, and allows you to send a message from a Roblox script, in order to invoke a command inside Bloxstrap. Messages are ratelimited to one message per second.
 
