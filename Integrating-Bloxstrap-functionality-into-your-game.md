@@ -4,7 +4,7 @@ This feature is known as BloxstrapRPC, and allows you to send a message from a R
 
 Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what it can do, specifically setting a user's rich presence status [from in-game](https://www.roblox.com/games/13307536247/bloxstrap-message-testing).
 
-If you're looking to use it, you should use the [BloxstrapRPC Helper Module](https://www.roblox.com/library/14278970228/BloxstrapRPC-Helper-Module), which provides everything you'll need. You should also inspect the contents of the ModuleScript, so that you are aware of all the types and methods it makes available.
+If you're looking to use it, you should use the [BloxstrapRPC Helper Module](https://www.roblox.com/library/14278970228/BloxstrapRPC-Helper-Module), which provides everything you'll need. You should also inspect the contents of the ModuleScript, so that you are aware of all the types and methods it makes available. Be aware that any messages you send must be done from the client-side.
 
 ## Example usage
 
