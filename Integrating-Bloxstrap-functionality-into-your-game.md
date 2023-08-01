@@ -1,42 +1,46 @@
 ## Notice: this feature is preliminary, and will be subject to heavy change. Be prepared to update your code if a new version releases.
 
-If you're a game developer on Roblox, you may be interested in utilizing the features that Bloxstrap has to offer - but how? Bloxstrap features the ability for one-way data communication between Roblox scripts and Bloxstrap, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). This feature is known as game messaging, and is fairly straightforward. Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what it can do, specifically setting a user's rich presence status [from in-game](https://www.roblox.com/games/13307536247/bloxstrap-message-testing).
+If you're a game developer on Roblox, you may be interested in utilizing the features that Bloxstrap has to offer - but how? Bloxstrap features the ability for one-way data communication between Roblox scripts and Bloxstrap, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). 
 
-Using this feature, you can send a message from a Roblox script, in order to invoke a command inside Bloxstrap. The message is formatted as JSON, with the following structure:
+This feature is known as BloxstrapRPC, and allows you to send a message from a Roblox script, in order to invoke a command inside Bloxstrap. Messages are ratelimited to one message per second.
 
-```json
-{
-    "command": "<string>",
-    "data": "<string>"
-}
-```
+Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what it can do, specifically setting a user's rich presence status [from in-game](https://www.roblox.com/games/13307536247/bloxstrap-message-testing).
 
-This JSON is printed to the player's output as a string, prepended with '`[SendBloxstrapMessage]`'. Here's a basic example that should show you how this works.
+To use BloxstrapRPC, use the [BloxstrapRPC Helper Module](https://www.roblox.com/library/14278970228/BloxstrapRPC-Helper-Module), which provides everything you'll need. You should also inspect the contents of the ModuleScript, so that you are aware of all the types and methods it makes available.
+
+## Example usage
 
 ```lua
-print('[SendBloxstrapMessage] {"command":"SetPresenceStatus", "data":"Testing custom presence"}')
-```
+local BloxstrapRPC = require(game.ReplicatedStorage.BloxstrapRPC)
 
-Though, ideally you should be properly encoding a JSON string through HttpService.
+local timestamp = os.time()
 
-```lua
-local message = game:GetService("HttpService"):JSONEncode({
-    ["command"] = "SetPresenceStatus", 
-    ["data"] = "Testing custom presence"
+BloxstrapRPC.SetRichPresence({
+    details = "Example details value",
+    state = "Example state value",
+    timeStart = timestamp,
+    timeEnd = timestamp + 60,
+    largeImage = {
+        assetId = 3352655403,
+        hoverText = "Example hover text"
+    },
+    smallImage = {
+        assetId = 13409122839,
+        hoverText = "Example hover text"
+    }
 })
-	
-print('[SendBloxstrapMessage] ' .. message)
 ```
 
-Seriously, that's about all you need to do.
+## Additional information
 
-## Available commands
+When it comes to structuring a RichPresence type, here's what to keep in mind.
 
-The following commands are made available:
-
- - `SetPresenceStatus` - Sets the status text of the current player's Discord rich presence.
- - ...and that's it (for now) lol
-
-For reference, [these are the parts](https://github.com/pizzaboxer/bloxstrap/assets/41478239/1a064a8b-67d4-4d48-8968-34b922f0f874) of the rich presence that can be changed.
-
-Now that I think about it, it would've been a lot less confusing to just call this an RPC. Oh well.
+- A value of nil/no setting indicates that the field's current value on the rich presence should be preserved as what it already is.
+- The values for timeStart and timeEnd expect a UTC epoch timestamp in seconds, which can be obtained with 'os.time()'.
+- For erasing fields:
+  - string property types can be set as a blank string.
+  - number property types can be set as zero.
+  - RichPresenceImage property types can have their 'clear' property set to true.
+- For reverting fields to their defaults:
+  - string property types can be set as `"<reset>"`.
+  - RichPresenceImage property types can have their 'reset' property set to true.
