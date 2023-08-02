@@ -1,6 +1,6 @@
-If you're a game developer on Roblox, you may be interested in utilizing the features that Bloxstrap has to offer - but how? Bloxstrap features the ability for one-way data communication between it and Roblox scripts, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). 
+If you're a game developer on Roblox, you may be interested in utilizing the features that Bloxstrap has to offer - but how? 
 
-This feature is known as BloxstrapRPC, and allows you to send a message from a Roblox script, in order to invoke a command inside Bloxstrap. Messages are ratelimited to one message per second.
+Bloxstrap features the ability for one-way data communication between it and Roblox scripts, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). This feature is known as BloxstrapRPC, and allows you to send a message from a Roblox script, in order to invoke a command inside Bloxstrap. Messages are ratelimited to one message per second.
 
 Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what it can do, specifically setting a user's rich presence status [from in-game](https://www.roblox.com/games/13307536247/bloxstrap-message-testing).
 
