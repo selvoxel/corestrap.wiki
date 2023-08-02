@@ -51,9 +51,9 @@ RichPresenceImage {
 ```
 
 ### Functions
-```rust
-SendMessage(command: string, data: any)
-SetRichPresence(data: RichPresence)
+```lua
+SendMessage(command: string, data: any)   -- Used for sending an RPC message. You'll almost never have to use this.
+SetRichPresence(data: RichPresence)       -- Used for configuring the user's Discord rich presence activity.
 ```
 
 ## Additional information
