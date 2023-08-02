@@ -22,7 +22,7 @@ This preset is fixes the problem of Roblox's rendering quality decreasing when y
 
 ### Framerate limit
 
-Relevant flag(s): `FFlagHandleAltEnterFullscreenManually`
+Relevant flag(s): `DFIntTaskSchedulerTargetFps`
 
 By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows you to change that cap, with setting a high value effectively uncapping it. Note that this may cause unintended rendering/input-related side effects. If that happens, set the framerate limit as 0 to set it back to defaults, and see if anything changes.
 
