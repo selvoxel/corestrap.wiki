@@ -48,7 +48,6 @@ RichPresenceImage {
 	clear:       boolean?,
 	reset:       boolean?
 }
-
 ```
 
 ### Functions
