@@ -33,7 +33,7 @@ BloxstrapRPC.SetRichPresence({
 
 ### Types
 ```rust
-RichPresence = {
+RichPresence {
 	details:     string?,
 	state:       string?,
 	timeStart:   number?,
@@ -42,7 +42,7 @@ RichPresence = {
 	largeImage:  RichPresenceImage?
 }
 
-RichPresenceImage = {
+RichPresenceImage {
 	assetId:     number?,
 	hoverText:   string?,
 	clear:       boolean?,
