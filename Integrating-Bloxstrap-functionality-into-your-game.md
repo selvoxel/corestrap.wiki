@@ -29,6 +29,16 @@ BloxstrapRPC.SetRichPresence({
 })
 ```
 
+## Module exports
+
+```
+Type RichPresence
+Type RichPresenceImage
+
+Function SendMessage(command: string, data: any)
+Function SetRichPresence(data: RichPresence)
+```
+
 ## Additional information
 
 When it comes to structuring a RichPresence type, here's what to keep in mind.
