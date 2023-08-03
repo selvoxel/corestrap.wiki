@@ -2,7 +2,9 @@ FastFlags are Roblox's implementation of [feature flags](https://www.optimizely.
 
 For a list of every FastFlag that Roblox makes available, see [this scraped FastVariable list](https://gist.github.com/pizzaboxer/a627b8e9f41353fb251a54517378d662), or Roblox's official ClientSettings configuration list ([browser](https://fflag.eryn.io)/[raw API](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient)).
 
-Roblox loads FastFlags via JSON. For manually overriden FastFlags, they're stored in a file named ClientAppSettings.json, and Bloxstrap features a handy graphical editor in the menu to easily manage these overrides.
+Roblox loads FastFlags via JSON. For manually overriden FastFlags, they're stored in a file named ClientAppSettings.json, and Bloxstrap features a handy graphical editor in the menu to easily manage these overrides. 
+
+**Note: do not edit ClientAppSettings.json directly while Bloxstrap is open. Use the menu's FastFlag editor instad.**
 
 ## A further look at presets
 
