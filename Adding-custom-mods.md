@@ -4,6 +4,8 @@ The Roblox game client is stored in a version folder, which you may be already f
 
 [![image](https://user-images.githubusercontent.com/41478239/218873248-787b5f92-1346-41fc-9449-874e5411df83.png)](https://user-images.githubusercontent.com/41478239/218873248-787b5f92-1346-41fc-9449-874e5411df83.png)
 
+_[disclaimer: do not use reshade. it does not work anymore. this image is from february, i just dont feel like updating it.]_
+
 Whenever Roblox launches, all the files in the mods folder are copied to the version folder. For example, placing a file at `content\sounds\ouch.ogg` in the mods folder will automatically replace `content\sounds\ouch.ogg` in the version folder. In this case, it replaces the death sound. This replacement process is performed and checked every time that Roblox is launched.
 
 When you remove a file from the mods folder, Bloxstrap restores the original version of the file the next time Roblox launches, if there was an original version.
