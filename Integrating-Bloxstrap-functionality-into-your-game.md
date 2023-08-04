@@ -61,7 +61,7 @@ SetRichPresence(data: RichPresence)       -- Used for configuring the user's Dis
 When it comes to structuring a RichPresence type, here's what to keep in mind.
 
 - A value of nil/no setting indicates that the current value on the rich presence should be kept as what it already is.
-- The values for timeStart and timeEnd expect a UTC epoch timestamp in seconds, which can be obtained with 'os.time()'.
+- The values for timeStart and timeEnd expect a UTC epoch timestamp in seconds, which can be obtained with `os.time()`.
 - For erasing fields:
   - string property types can be set as a blank string.
   - number property types can be set as zero.
