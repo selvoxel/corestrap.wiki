@@ -2,7 +2,7 @@ If you're a game developer on Roblox, you may be interested in utilizing the fea
 
 Bloxstrap features the ability for one-way data communication between it and Roblox scripts, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). This feature is known as BloxstrapRPC, and allows you to send a message from a Roblox script, in order to invoke a command inside Bloxstrap. Messages are ratelimited to one message per second.
 
-Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what it can do, specifically setting a user's rich presence status [from in-game](https://www.roblox.com/games/13307536247/bloxstrap-message-testing). There's also a [demo place](https://www.roblox.com/games/476005980/BloxstrapRPC-Showcase) available for demonstrating rich presence configuration specifically, courtesy of [1011025m](https://github.com/1011025m).
+Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what it can do, specifically setting a user's rich presence status [from in-game](https://www.roblox.com/games/13307536247/bloxstrap-message-testing). There's also a [demo place](https://www.roblox.com/games/476005980/BloxstrapRPC-Showcase) for demonstrating rich presence configuration specifically, courtesy of [1011025m](https://github.com/1011025m).
 
 If you're looking to use it, you should use the [BloxstrapRPC Helper Module](https://www.roblox.com/library/14278970228/BloxstrapRPC-Helper-Module), which provides everything you'll need. You should also inspect the contents of the ModuleScript, so that you are aware of all the types and methods it makes available. Be aware that any messages you send must be done from the client-side.
 
