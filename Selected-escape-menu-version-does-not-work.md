@@ -1,4 +1,4 @@
-Are you stuck on the v4 escape menu when trying to select v1 or v2? To fix this, you just have to open the FastFlag editor and set the following flags to `False`:
+Are you stuck on the v4 escape menu when trying to select v1 or v2? To fix this, you just have to open the FastFlag editor and add these flags with their values set to `False`:
 
 ```
 FFlagEnableMenuControlsABTest
