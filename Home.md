@@ -16,6 +16,7 @@ Pages below marked with last updated dates are pages that are related to recent 
 ### Help and Information
  - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - [Roblox crashes or does not launch](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
+ - [Selected escape menu version does not work](https://github.com/pizzaboxer/bloxstrap/wiki/Selected-escape-menu-version-does-not-work) (August 10th 2023)
 
 ### Developers
  - [Integrating Bloxstrap functionality into your game](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
