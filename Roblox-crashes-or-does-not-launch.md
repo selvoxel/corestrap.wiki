@@ -1,5 +1,7 @@
 If you're encountering Roblox crashes, or Roblox just doesn't show when it should be launching, it's very likely not a Bloxstrap problem, but is a problem with Roblox itself. Nonetheless, this page should help detail potential solutions.
 
+**Keep the following in mind:** This page is not a definitive guide, but it merely outlines everything that I know. From what I have personally seen, these were the most common solutions that worked. It's possible that these solutions may not apply to you, in which case, I can't really help.
+
 ## Roblox launches, but crashes on window minimize
 This is because of a bug with Roblox's Vulkan renderer, and so only happens if you have your rendering mode set to Vulkan. If you're having problems with it, it's better to just avoid using Vulkan for now, and keep your rendering mode on Automatic. 
 
@@ -12,8 +14,6 @@ As of recently, Roblox has been releasing major updates that can make things mor
 - [Roblox games load for about 3 seconds then instantly crash - Bug Reports / Engine Bugs - DevForum | Roblox](https://devforum.roblox.com/t/roblox-games-load-for-about-3-seconds-then-instantly-crash/2309871?u=xtremeguy2256)
 
 There's several reasons for why this could be happening.
-
-**Keep the following in mind:** This page outlines everything that I know. From what I have personally seen, these were the most common solutions that worked. It's possible that these solutions may not apply to you, in which case, I can't really help.
 
 ### Some files stored in your cache are problematic
 
