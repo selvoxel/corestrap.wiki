@@ -1,10 +1,10 @@
-FastFlags are Roblox's implementation of [feature flags](https://www.optimizely.com/optimization-glossary/feature-flags/). They allow you to alter how the Roblox game client functions, based on the flags that Roblox makes available. This page serves as a brief overview on how to add your own flags, as well as detail what each flag preset does.
+FastFlags are Roblox's implementation of [feature flags](https://www.optimizely.com/optimization-glossary/feature-flags/), and their intention is for Roblox to easily alter how aspects of the game engine/client function remotely. They are essentially controlling how pre-defined sections of code in the Roblox game client function. Whether it's defining what values they work with, enabling a feature, or even skipping over them entirely, etc.
 
-For a list of every FastFlag that Roblox makes available, see [this scraped FastVariable list](https://gist.github.com/pizzaboxer/a627b8e9f41353fb251a54517378d662), or Roblox's official ClientSettings configuration list ([browser](https://fflag.eryn.io)/[raw API](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient)).
+While they are always loaded online, they can be manually overriden by the user, allowing for you to similarly alter how Roblox functions. Bloxstrap features the ability to easily do this through the handy FastFlag editor.
 
-Roblox loads FastFlags via JSON. For manually overriden FastFlags, they're stored in a file named ClientAppSettings.json, and Bloxstrap features a handy graphical editor in the menu to easily manage these overrides. 
+For a list of every FastFlag that Roblox makes available, see this [scraped FastVariable list](https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/roblox/FVariables.txt), or Roblox's official ClientSettings configuration list ([graphical browser](https://fflag.eryn.io)/[raw API](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient)).
 
-**Note: do not edit ClientAppSettings.json directly while Bloxstrap is open. Use the menu's FastFlag editor instad.**
+It's worth mentioning that you should only be configuring flags of which you know what they do, and that you have as few of them as possible. If you don't understand what something does, it's possible that you may encounter problems in regards to stability and other things.
 
 ## A further look at presets
 
