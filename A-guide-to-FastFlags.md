@@ -4,7 +4,7 @@ While they are always loaded online, they can be manually overriden by the user,
 
 For a list of every FastFlag that Roblox makes available, see this [scraped FastVariable list](https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/roblox/FVariables.txt), or Roblox's official ClientSettings configuration list ([graphical browser](https://fflag.eryn.io)/[raw API](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient)).
 
-It's worth mentioning that you should only be configuring flags of which you know what they do, and that you have as few of them as possible. If you don't understand what something does, it's possible that you may encounter problems in regards to stability and other things.
+It's worth mentioning that you should only be configuring flags of which you know what they do, and that you have as few of them as possible. If you don't fully understand what something does, it's possible that you may encounter problems in regards to stability, or other things that you may not be expecting.
 
 ## A further look at presets
 
