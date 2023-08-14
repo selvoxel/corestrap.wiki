@@ -42,7 +42,7 @@ Fairly self explanatory. As the 2020 menu has been abandoned for about three yea
 
 Relevant flag(s): `DFIntCanHideGuiGroupId`
 
-This is a group-based FastFlag, therefore you must be in a Roblox group for it to work. It can be made to work with any group you're currently in, but the easiest way to make it work is to just join the [Bloxstrap group](https://www.roblox.com/groups/32380007/Bloxstrap#!/about). Here are the following keyboard shortcuts it provides for toggling the visibility of GUI elements.
+This is a group-based FastFlag, therefore you must be in a Roblox group for it to work. It can be made to work with any group you're currently in, but if you don't feel like doing that, and want to avoid confusion, you can just join the [Bloxstrap group](https://www.roblox.com/groups/32380007/Bloxstrap#!/about). Here are the following keyboard shortcuts it provides for toggling the visibility of GUI elements.
 
 | Key combination   | Action                                                     |
 | ----------------- | ---------------------------------------------------------- |
