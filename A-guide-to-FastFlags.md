@@ -51,6 +51,8 @@ This is a group-based FastFlag, therefore you must be in a Roblox group for it t
 | Ctrl + Shift + G  | Toggles Roblox CoreGuis                                    |
 | Ctrl + Shift + N  | Toggles GUIs that are parented to a player's character     |
 
+Pro tip: Ctrl + Shift + G + C + N makes for a nice screenshot :D
+
 ### Old material textures
 
 Relevant flag(s): `FStringPartTexturePackTable2022`
