@@ -49,7 +49,7 @@ This is a group-based FastFlag, therefore you must be in a Roblox group for it t
 | Ctrl + Shift + B  | Toggles GUIs in 3D space (BillboardGuis, SurfaceGuis, etc) |
 | Ctrl + Shift + C  | Toggles game-defined ScreenGuis                            |
 | Ctrl + Shift + G  | Toggles Roblox CoreGuis                                    |
-| Ctrl + Shift + N  | Toggles GUIs that are parented to a player's character     |
+| Ctrl + Shift + N  | Toggles player names                                       |
 
 Pro tip: Ctrl + Shift + G + C + N makes for a nice screenshot :D
 
