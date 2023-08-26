@@ -14,6 +14,13 @@ An important thing to keep in mind is that you should disable any mod presets th
 
 If you're looking to mod something yourself, you should browse around Roblox's files and find what can potentially be replaced. To get to Roblox's version folder, just go up one folder from the mods folder, and you'll find it there.
 
+## Notable locations
+
+- Mouse cursors - located in `content\Textures\Cursors\KeyboardMouse\`
+- Humanoid sounds - located in `content\sounds\`
+- Fonts - located in `content\fonts\` - use this if you only want to replace one specific font
+- Avatar editor background - located at `ExtraContent\places\Mobile.rbxl` - any rbxl can be used, but it must be set up correctly for the avatar to load
+
 ## Using existing mod packs
 
 Bloxstrap already provides a number of mod presets, for functions that are typically the most common and useful, which do all of this work for you. Though, you can use any existing Roblox file mod packs with Bloxstrap. A good place to look would be on [GameBanana](https://gamebanana.com/games/2879), which is where most people choose to share their mods. 
