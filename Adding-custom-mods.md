@@ -16,7 +16,7 @@ If you're looking to mod something yourself, you should browse around Roblox's f
 
 ## Notable locations
 
-- Mouse cursors - located in `content\Textures\Cursors\KeyboardMouse\`
+- Mouse cursors - located in `content\textures\Cursors\KeyboardMouse\`
 - Humanoid sounds - located in `content\sounds\`
 - Fonts - located in `content\fonts\` - use this if you only want to replace one specific font
 - Avatar editor background - located at `ExtraContent\places\Mobile.rbxl` - any rbxl can be used, but it must be set up correctly for the avatar to load
