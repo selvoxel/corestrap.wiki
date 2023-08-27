@@ -19,7 +19,7 @@ BloxstrapRPC.SetRichPresence({
     timeStart = timestamp,
     timeEnd = timestamp + 60,
     largeImage = {
-        assetId = 3352655403,
+        assetId = 10630555127,
         hoverText = "Example hover text"
     },
     smallImage = {
