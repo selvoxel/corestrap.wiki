@@ -76,7 +76,7 @@ This section details how BloxstrapRPC is implemented on the application side. If
 
 BloxstrapRPC works by tracing Roblox's log file as it's running, looking for any print entries that are prefixed with `[BloxstrapRPC]`. After this identifier comes the actual message itself, provided in JSON form, with attributes for `command` and `data`. `command` is the name of the procedeure that should be executed, and `data` is the data it should use. Fairly straightforward.
 
-To better demonstrate, here's what the BloxstrapRPC Helper Module is essentially doing:
+This way, scripts are able to send data to external applications simply by just printing a string to the output. To better demonstrate, here's what the BloxstrapRPC Helper Module is essentially doing:
 
 ```lua
 print('[BloxstrapRPC] {"command": "SetRichPresence", "data": {"details": "hi"}}')
