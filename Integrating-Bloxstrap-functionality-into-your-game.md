@@ -73,7 +73,7 @@ When it comes to structuring a RichPresence type, here's what to keep in mind.
 
 ## Implementation
 
-This section details how BloxstrapRPC is implemented on the application side. If you're here as a game scripter, you can ignore this section.
+This section details how BloxstrapRPC is implemented on the application side. If you're looking to implement BloxstrapRPC (e.g. making a standalone cross-platform rich presence server), you should keep reading.
 
 BloxstrapRPC works by tracing Roblox's log file as it's running, looking for any print entries that are prefixed with `[BloxstrapRPC]`. After this identifier comes the actual message itself, provided in JSON form, with attributes for `command` and `data`. `command` is the name of the procedeure that should be executed, and `data` is the data it should use. Fairly straightforward.
 
