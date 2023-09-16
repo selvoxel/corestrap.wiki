@@ -17,6 +17,10 @@ As of recently, Roblox has been releasing major updates that can make things mor
 
 There's several reasons for why this could be happening.
 
+### You're using the Vulkan renderer
+
+Over time, Roblox's Vulkan implementation on PC has become more and more unstable. Fair enough, since it was only designed to be used on Android. Anyway, if you have it as your preferred rendering mode, chances are it's the reason why Roblox isn't launching. Set your rendering mode in the menu to Automatic, and see if that fixes it.
+
 ### Some files stored in your cache are problematic
 
 Is Roblox crashing instantly on startup, but the problem of running software doesn't seem to apply to you? Well, maybe this could be your fix. [A lot of people have noticed](https://devforum.roblox.com/t/resolved-roblox-instantly-crashes-on-launch/2335822/6?u=xtremeguy2256) that clearing the Windows thumbnail cache turns out to fix any Hyperion related crashes. You can do this by opening Windows Disk Clean-up (`cleanmgr.exe`), choosing your Windows drive, and opting to clean up thumbnails.
