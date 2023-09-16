@@ -19,7 +19,7 @@ There's several reasons for why this could be happening.
 
 ### You're using the Vulkan renderer
 
-Over time, Roblox's Vulkan implementation on PC has become more and more unstable. Fair enough, since it was only designed to be used on Android. Anyway, if you have it as your preferred rendering mode, chances are it's the reason why Roblox isn't launching. Set your rendering mode in the menu to Automatic, and see if that fixes it.
+Over time, Roblox's Vulkan implementation on PC has become more and more unstable. Fair enough, since it was only designed to be used on Android. Anyway, as of September 13th, it's come to the point where it can even prevent Roblox from launching completely. if you have it as your preferred rendering mode, chances are it's the reason why Roblox isn't launching. Set your rendering mode in the menu to Automatic, and see if that fixes it.
 
 ### Some files stored in your cache are problematic
 
