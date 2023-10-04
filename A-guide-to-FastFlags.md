@@ -30,6 +30,8 @@ By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows 
 
 ### Escape menu version
 
+**Notice:** If your selected version is not applying, please see [this informational page](https://github.com/pizzaboxer/bloxstrap/wiki/Selected-escape-menu-version-does-not-work).
+
 Relevant flag(s): `FFlagDisableNewIGMinDUA`, `FFlagEnableInGameMenuControls`
 
 Fairly self explanatory. As the 2020 menu has been abandoned for about three years, some of the buttons and controls may not work properly. Also, if you're wondering, here's what they all look like.
