@@ -1,3 +1,3 @@
 This is a problem that occurs when trying to download the files for the Roblox game client, during an installation or during an update. However, there's an unknown networking bug that causes download of large files to be corrupted. This isn't a problem with Bloxstrap, it happens with Roblox's official launcher too. It's just that it's an incredibly rare bug.
 
-The most common fix for it is simply restarting your computer, and then try and launch Roblox again. It should download the files successfully. If you're still running into problems after that, please [open an issue](https://github.com/pizzaboxer/bloxstrap/issues).
+The most common fix for it is simply restarting your computer, and then try and launch Roblox again. It should download the files successfully. If you're still running into problems after that, please [open an issue](https://github.com/pizzaboxer/bloxstrap/issues) and I'll help you the best that I can.
