@@ -37,8 +37,8 @@ It's a good idea to briefly examine any utility programs you have installed that
 
 - MacType - this can be avoided by adding `RobloxPlayerBeta.exe` to MacType's blacklist. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/7d96250c-a365-4faf-b623-b8393be5319f), [2](https://github.com/pizzaboxer/bloxstrap/assets/41478239/462738e2-bcc0-4616-8787-3e5539b05f95))
 - GPU tweaking tools, specifically RTSS or MSI Afterburner - this can be avoided by making sure they are not active when launching Roblox. They can be reopened after Roblox launches.
-- Magic Borderless - [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
-- Antivirus software - Currently the only known cause of this is Bitdefender. If you use it, be sure to disable "Advanced Threat Protection". [(source)](https://github.com/pizzaboxer/bloxstrap/issues/824#issuecomment-1780478079)
+- Magic Borderless. [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
+- Antivirus software. Currently the only known cause of this is Bitdefender. If you use it, be sure to disable "Advanced Threat Protection". [(source)](https://github.com/pizzaboxer/bloxstrap/issues/824#issuecomment-1780478079)
 
 ### Some files stored in your cache are problematic
 
