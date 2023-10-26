@@ -21,28 +21,27 @@ There's several reasons for why this could be happening.
 
 Over time, Roblox's Vulkan implementation on PC has become more and more unstable. Fair enough, since it was only designed to be used on Android. Anyway, as of September 13th, it's come to the point where it can even prevent Roblox from launching completely. if you have it as your preferred rendering mode, chances are it's the reason why Roblox isn't launching. Set your rendering mode in the menu to Automatic, and see if that fixes it.
 
-### Some files stored in your cache are problematic
-
-Is Roblox crashing instantly on startup, but the problem of running software doesn't seem to apply to you? Well, maybe this could be your fix. [A lot of people have noticed](https://devforum.roblox.com/t/resolved-roblox-instantly-crashes-on-launch/2335822/6?u=xtremeguy2256) that clearing the Windows thumbnail cache turns out to fix any Hyperion related crashes. You can do this by opening Windows Disk Clean-up (`cleanmgr.exe`), choosing your Windows drive, and opting to clean up thumbnails.
-
-<img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/b8eb5c71-f840-4ea0-8a98-1cc423e87e3b" width="320" />
 
 ### Software running on your computer is conflicting with Roblox 
 
 So far, there's two symptoms of this:
 
  - If Roblox is crashing instantly on startup, then it's likely that Hyperion is detecting what it thinks is a cheat. 
- - If Roblox is consistently crashing in the middle of playing, _**but not within the first minute of launching**_, then it's likely that Hyperion is suspicious of something, and self-crashes after some period of time.
+ - If Roblox is consistently crashing in the middle of playing, _**but not within the first minute of launching**_, then it's likely that Hyperion is suspicious of something, and self-crashes after some period of time. This only happens if:
+   - The application keeps a process handle open for the Roblox game client for **at least one minute**.
+   - The application is not code signed.
 
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
-In the case of the last symptom, it's only caused if an application running on your system meets these two conditions:
-- The application keeps a process handle open for the Roblox game client for **at least one minute**.
-- The application is not code signed.
-
-**Known cases**
+#### Known cases
 
 - MacType - this can be avoided by adding `RobloxPlayerBeta.exe` to MacType's blacklist. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/7d96250c-a365-4faf-b623-b8393be5319f), [2](https://github.com/pizzaboxer/bloxstrap/assets/41478239/462738e2-bcc0-4616-8787-3e5539b05f95))
 - GPU tweaking tools, specifically RTSS or MSI Afterburner - this can be avoided by making sure they are not active when launching Roblox. They can be reopened after Roblox launches.
 - Magic Borderless - [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
 - Antivirus software - Currently the only known cause of this is Bitdefender. If you use it, be sure to disable "Advanced Threat Protection". [(source)](https://github.com/pizzaboxer/bloxstrap/issues/824#issuecomment-1780478079)
+
+### Some files stored in your cache are problematic
+
+Is Roblox crashing instantly on startup, but the problem of running software doesn't seem to apply to you? Well, maybe this could be your fix. [A lot of people have noticed](https://devforum.roblox.com/t/resolved-roblox-instantly-crashes-on-launch/2335822/6?u=xtremeguy2256) that clearing the Windows thumbnail cache turns out to fix any Hyperion related crashes. You can do this by opening Windows Disk Clean-up (`cleanmgr.exe`), choosing your Windows drive, and opting to clean up thumbnails.
+
+<img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/b8eb5c71-f840-4ea0-8a98-1cc423e87e3b" width="320" />
