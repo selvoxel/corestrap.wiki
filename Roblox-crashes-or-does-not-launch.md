@@ -1,3 +1,8 @@
+# Notice
+As of October 25th, Roblox released an update that breaks a bunch of stuff. [Read about it here if you haven't](https://github.com/pizzaboxer/bloxstrap/issues/828).
+
+---
+
 If you're encountering Roblox crashes, or Roblox just doesn't show when it should be launching, it's very likely not a Bloxstrap problem, but is a problem with Roblox itself. Nonetheless, this page should help detail potential solutions.
 
 At the very least, if you're using Bloxstrap, you should first check to see if it's possibly being caused by that. You can do that by temporarily switching back to the [normal Roblox bootstrapper](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap). If your problem is only happening with Bloxstrap, then [please open an issue](https://github.com/pizzaboxer/bloxstrap/issues). Otherwise, it's very likely a problem with Roblox itself.
