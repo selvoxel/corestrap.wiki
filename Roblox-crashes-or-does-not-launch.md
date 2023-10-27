@@ -18,7 +18,7 @@ Over time, Roblox's Vulkan implementation on PC has become more and more unstabl
 
 So far, there's two symptoms of this:
 
- - If Roblox is crashing instantly on startup, then it's likely that Hyperion is detecting what it thinks is a cheat. 
+ - If Roblox is crashing instantly or hanging on startup, then it's likely that Hyperion is detecting what it thinks is a cheat. 
  - If Roblox is consistently crashing in the middle of playing, _**but not within the first minute of launching**_, then it's likely that Hyperion is suspicious of something, and self-crashes after some period of time. This only happens if:
    - The application keeps a process handle open for the Roblox game client for **at least one minute**.
    - The application is not code signed.
