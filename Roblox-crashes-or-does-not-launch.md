@@ -7,20 +7,7 @@ If you're encountering Roblox crashes, or Roblox just doesn't show when it shoul
 
 At the very least, if you're using Bloxstrap, you should first check to see if it's possibly being caused by that. You can do that by temporarily switching back to the [normal Roblox bootstrapper](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap). If your problem is only happening with Bloxstrap, then [please open an issue](https://github.com/pizzaboxer/bloxstrap/issues). Otherwise, it's very likely a problem with Roblox itself.
 
-**Keep the following in mind:** This page is not a definitive guide, but it merely outlines everything that I know. From what I have personally seen, these were the most common solutions that worked. It's possible that these solutions may not apply to you, in which case, I can't really help.
-
-## Roblox launches, but crashes on window minimize
-This is because of a bug with Roblox's Vulkan renderer, and so only happens if you have your rendering mode set to Vulkan. If you're having problems with it, it's better to just avoid using Vulkan for now, and keep your rendering mode on Automatic. 
-
-## Roblox crashes at launch, at complete random, or doesn't launch at all
-
-As of recently, Roblox has been releasing major updates that can make things more problematic. Sudden crashes are a common problem with many people who don't even use Bloxstrap. Here's some relevant DevForum threads below, showing how common this problem is.
-
-- [Roblox Windows Crashes - Bug Reports / Engine Bugs - DevForum | Roblox](https://devforum.roblox.com/t/roblox-windows-crashes/2321961?u=xtremeguy2256)
-- [Roblox Player crashing instantly - Help and Feedback / Platform Usage Support - DevForum | Roblox](https://devforum.roblox.com/t/roblox-player-crashing-instantly/2322845?u=xtremeguy2256)
-- [Roblox games load for about 3 seconds then instantly crash - Bug Reports / Engine Bugs - DevForum | Roblox](https://devforum.roblox.com/t/roblox-games-load-for-about-3-seconds-then-instantly-crash/2309871?u=xtremeguy2256)
-
-There's several reasons for why this could be happening.
+**Keep the following in mind:** This page is not a definitive guide, but it merely outlines everything that I know. From what I have personally seen, these were the most common solutions that worked. It's possible that these solutions may not apply to you, in which case, I can't really help. Though, there's several reasons for why this could be happening.
 
 ### You're using the Vulkan renderer
 
