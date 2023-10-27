@@ -9,12 +9,12 @@ At the very least, if you're using Bloxstrap, you should first check to see if i
 
 **Keep the following in mind:** This page is not a definitive guide, but it merely outlines everything that I know. From what I have personally seen, these were the most common solutions that worked. It's possible that these solutions may not apply to you, in which case, I can't really help. Though, there's several reasons for why this could be happening.
 
-### You're using the Vulkan renderer
+## You're using the Vulkan renderer
 
 Over time, Roblox's Vulkan implementation on PC has become more and more unstable. Fair enough, since it was only designed to be used on Android. Anyway, as of September 13th, it's come to the point where it can even prevent Roblox from launching completely. if you have it as your preferred rendering mode, chances are it's the reason why Roblox isn't launching. Set your rendering mode in the menu to Automatic, and see if that fixes it.
 
 
-### Software running on your computer is conflicting with Roblox 
+## Software running on your computer is conflicting with Roblox 
 
 So far, there's two symptoms of this:
 
@@ -25,14 +25,14 @@ So far, there's two symptoms of this:
 
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
-#### Known cases
+### Known cases
 
 - MacType - this can be avoided by adding `RobloxPlayerBeta.exe` to MacType's blacklist. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/7d96250c-a365-4faf-b623-b8393be5319f), [2](https://github.com/pizzaboxer/bloxstrap/assets/41478239/462738e2-bcc0-4616-8787-3e5539b05f95))
 - GPU tweaking tools, specifically RTSS or MSI Afterburner - this can be avoided by making sure they are not active when launching Roblox. They can be reopened after Roblox launches.
 - Magic Borderless. [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
 - Antivirus software. Currently the only known cause of this is Bitdefender. If you use it, be sure to disable "Advanced Threat Defense". [(source)](https://github.com/pizzaboxer/bloxstrap/issues/824#issuecomment-1780478079)
 
-### Some files stored in your cache are problematic
+## Some files stored in your cache are problematic
 
 Is Roblox crashing instantly on startup, but the problem of running software doesn't seem to apply to you? Well, maybe this could be your fix. [A lot of people have noticed](https://devforum.roblox.com/t/resolved-roblox-instantly-crashes-on-launch/2335822/6?u=xtremeguy2256) that clearing the Windows thumbnail cache turns out to fix any Hyperion related crashes. You can do this by opening Windows Disk Clean-up (`cleanmgr.exe`), choosing your Windows drive, and opting to clean up thumbnails.
 
