@@ -1,5 +1,5 @@
 # Notice
-As of October 25th, Roblox released an update that breaks a bunch of stuff. [Read about it here if you haven't](https://github.com/pizzaboxer/bloxstrap/issues/828).
+As of October 25th, Roblox released an update that breaks a bunch of stuff. [Read about it here if you haven't yet](https://github.com/pizzaboxer/bloxstrap/issues/828).
 
 ---
 
