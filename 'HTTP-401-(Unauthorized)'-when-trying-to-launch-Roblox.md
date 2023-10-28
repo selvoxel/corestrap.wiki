@@ -1,0 +1,1 @@
+Open the Bloxstrap Menu, go to the Behaviour tab, and set your channel to 'LIVE'. You may also have to set your channel change action to 'Never change'.
