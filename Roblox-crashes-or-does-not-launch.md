@@ -9,11 +9,6 @@ At the very least, if you're using Bloxstrap, you should first check to see if i
 
 **Keep the following in mind:** This page is not a definitive guide, but it merely outlines everything that I know. From what I have personally seen, these were the most common solutions that worked. It's possible that these solutions may not apply to you, in which case, I can't really help. Though, there's several reasons for why this could be happening.
 
-## You're using the Vulkan renderer
-
-Over time, Roblox's Vulkan implementation on PC has become more and more unstable (because it was only designed to work on android). With recent updates, it's come to the point where it can even prevent Roblox from launching completely. If you have it as your preferred rendering mode, chances are it's the reason why Roblox isn't launching. Set your rendering mode in the menu to Automatic, and see if that fixes it.
-
-
 ## Software running on your computer is conflicting with Roblox 
 
 So far, there's two symptoms of this:
