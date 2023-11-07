@@ -16,7 +16,7 @@ Relevant flag(s): `FFlagHandleAltEnterFullscreenManually`
 
 This preset is always enabled by default, and allows you to use exclusive fullscreen with Direct3D by pressing Alt + Enter instead of F11. Vulkan will always use exclusive fullscreen regardless. You can verify if you're in exclusive fullscreen by switching to another window on the same display with Alt + Tab. If Roblox flashes black momentarily, or un-fullscreens itself, then you were just in exclusive fullscreen.
 
-Please note that Exclusive Fullscreen won't fully work for everyone. For instance, with Direct3D, it may cap itself to an arbitrary framerate of its own, regardless of what you have chosen. For some people, the mouse cursor may not show properly. That's sort of just how it is. If you encounter that, and it noticeably impacts your gameplay, then you'll just have to not use it.
+Please note that Exclusive Fullscreen won't fully work for everyone. For instance, it may cap itself to an arbitrary framerate of its own regardless of what you have chosen, though disabling VSync in your GPU settings should fix that. For some people, the mouse cursor may not show properly. That's sort of just how it is. If you encounter that, and it noticeably impacts your gameplay, then you'll just have to not use it.
 
 ### DPI scaling fixes
 
