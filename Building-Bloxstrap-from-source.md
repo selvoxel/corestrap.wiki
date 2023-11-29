@@ -16,6 +16,8 @@ Note that these instructions are for building a release binary. Otherwise, you c
 
 ## Build with Visual Studio
 
+**Notice**: Building through VS is currently broken. I don't know why. Use the .NET CLI for now.
+
 Open `Bloxstrap.sln` in Visual Studio, right-click the Bloxstrap project in the Solution Explorer, and select 'Publish'. Configure your build options if you need to (you shouldn't have to change anything), and click 'Publish'. 
 
 ![image](https://user-images.githubusercontent.com/41478239/224970252-469512a9-d8fa-4bf4-ab68-1bb445d0608b.png)
