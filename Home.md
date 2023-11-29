@@ -17,7 +17,6 @@ Pages below marked with last updated dates are pages that are related to recent 
  - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - [Roblox crashes or does not launch](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
  - ["Signature does not match!" error when launching Roblox](https://github.com/pizzaboxer/bloxstrap/wiki/%22Signature-does-not-match!%22-error-when-launching-Roblox)
- - [Roblox gets stuck on the experience loading screen](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-gets-stuck-on-the-experience-loading-screen) - Updated September 10th 2023
 
 ### Developers
  - [Integrating Bloxstrap functionality into your game](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
