@@ -22,7 +22,7 @@ Please note that Exclusive Fullscreen won't fully work for everyone. For instanc
 
 Relevant flag(s): `DFFlagDisableDPIScale`
 
-This preset fixes the problem of Roblox's rendering quality decreasing when your display scaling is greater than 100%. Here's a [before](https://github.com/pizzaboxer/bloxstrap/assets/41478239/45523483-28be-4a9d-b206-dacf824ec4a5) and [after](https://github.com/pizzaboxer/bloxstrap/assets/41478239/0acb4153-309c-483f-b940-d2f3196596f7) for comparison, at 4K with 300% scaling. If you're more focused on performance, or battery life, you might not want to enable this.
+This preset fixes the problem of Roblox's rendering quality decreasing when your display scaling is greater than 100%. Here's a [before](https://i.imgur.com/CYdrG75.jpg) and [after](https://i.imgur.com/2gEzQbK.jpg) for comparison, at 4K with 300% scaling. If you're more focused on performance, or battery life, you might not want to enable this.
 
 ### Framerate limit
 
@@ -36,7 +36,7 @@ Relevant flag(s): `FFlagDisableNewIGMinDUA`, `FFlagEnableInGameMenuControls`
 
 Fairly self explanatory. As the 2020 menu has been abandoned for about three years, some of the buttons and controls may not work properly. Also, if you're wondering, here's what they all look like.
 
-[![Menu](https://github.com/pizzaboxer/bloxstrap/assets/41478239/a04fe3bb-c279-4850-b60a-83da32c242d6)](https://github.com/pizzaboxer/bloxstrap/assets/41478239/a04fe3bb-c279-4850-b60a-83da32c242d6)
+[![Menu](https://i.imgur.com/b3lwIW1.png)](https://i.imgur.com/b3lwIW1.png)
 
 ### GUI hiding
 
@@ -59,4 +59,4 @@ Relevant flag(s): `FStringPartTexturePackTable2022`
 
 Brings back the old material textures that were in use prior to 2022.
 
-[![Materials](https://github.com/pizzaboxer/bloxstrap/assets/41478239/1a101216-1150-478c-85c8-51ad73b6d62d)](https://github.com/pizzaboxer/bloxstrap/assets/41478239/1a101216-1150-478c-85c8-51ad73b6d62d)
+[![Materials](https://i.imgur.com/b3lwIW1.png)](https://i.imgur.com/gHQAMzm.jpg)
