@@ -2,7 +2,7 @@ FastFlags are Roblox's implementation of [feature flags](https://www.optimizely.
 
 While they are always loaded online, they can be manually overriden by the user, allowing for you to similarly alter how Roblox functions. Bloxstrap features the ability to easily do this through the handy FastFlag editor.
 
-For a list of every FastFlag that Roblox makes available, see this [scraped FastVariable list](https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/roblox/FVariables.txt), or Roblox's official ClientSettings configuration list ([graphical browser](https://fflag.eryn.io)/[raw API](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient)).
+For a list of every FastFlag that Roblox makes available, see this [scraped FastVariable list](https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/roblox/FVariables.txt), or Roblox's [official ClientSettings configuration list](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient).
 
 It's worth mentioning that **you should only be configuring flags of which you know what they do**, and that you **have as few of them as possible**. If you don't fully understand what something does, it's possible that you may encounter problems in regards to stability, or other things that you may not be expecting.
 
