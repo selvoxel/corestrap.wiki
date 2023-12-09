@@ -32,6 +32,9 @@ By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows 
 
 ### Escape menu version
 
+> [!IMPORTANT]
+> Roblox has started rolling out the [new Chrome UI](https://i.imgur.com/SFDD0iZ.png) for a select percentage of the userbase. If you have this new UI, the the Version 4 menu will be force enabled no matter what you choose to use. We are not yet aware of a way to get around this, sorry.
+
 Relevant flag(s): `FFlagDisableNewIGMinDUA`, `FFlagEnableInGameMenuControls`
 
 Fairly self explanatory. As the 2020 menu has been abandoned for about three years, some of the buttons and controls may not work properly. Also, if you're wondering, here's what they all look like.
