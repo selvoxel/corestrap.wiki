@@ -28,6 +28,6 @@ Is Roblox crashing instantly on startup, but the problem of running software doe
 
 <img src="https://i.imgur.com/i2w1F84.png" width="320" />
 
-## You have a custom font configured
+## [Bloxstrap only] You have a custom font configured
 
 If you've opted to use a custom font, try removing it. Roblox won't be compatible with all font files, and in some cases an incompatible font can even stop it from launching entirely. If you're running into this problem, your luck might be better using .otf fonts instead of .ttf fonts.
