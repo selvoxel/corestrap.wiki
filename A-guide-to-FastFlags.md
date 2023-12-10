@@ -62,4 +62,4 @@ Relevant flag(s): `FStringPartTexturePackTable2022`
 
 Brings back the old material textures that were in use prior to 2022.
 
-[![Materials](https://i.imgur.com/b3lwIW1.png)](https://i.imgur.com/gHQAMzm.jpg)
+[![Materials](https://i.imgur.com/gHQAMzm.jpg)](https://i.imgur.com/gHQAMzm.jpg)
