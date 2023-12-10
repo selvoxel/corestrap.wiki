@@ -19,7 +19,7 @@ Note that these instructions are for building a release binary. Otherwise, you c
 > [!IMPORTANT]
 > Building through VS is currently broken. I don't know why. Something dumb is happening with CsWin32/PInvoke. Stick to using the .NET CLI for now.
 
-Open `Bloxstrap.sln` in Visual Studio, right-click the Bloxstrap project in the Solution Explorer, and select 'Publish'. Configure your build options if you need to (you shouldn't have to change anything), and click 'Publish'. 
+Open `Bloxstrap.sln` in Visual Studio, right-click the Bloxstrap project in the Solution Explorer, and select 'Publish'. Configure your build options if you need to (though you shouldn't have to change anything), and click 'Publish'. 
 
 ![image](https://user-images.githubusercontent.com/41478239/224970252-469512a9-d8fa-4bf4-ab68-1bb445d0608b.png)
 ![image](https://user-images.githubusercontent.com/41478239/224979003-24fbc3fc-6bc1-4da5-a8c1-273371260f67.png)
