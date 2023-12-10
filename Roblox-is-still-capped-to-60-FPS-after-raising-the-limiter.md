@@ -11,7 +11,9 @@ If you don't [see the Bloxstrap launcher](https://github.com/pizzaboxer/bloxstra
 
 ## 3. Ensure that Bloxstrap is actually applying configured mods
 
-Bloxstrap will skip mod checking if Roblox is already running in the background. Open Task Manager, be sure you're looking at the full view by clicking "More details" at the bottom, and make sure that Roblox isn't running first. 
+Bloxstrap will skip mod checking if Roblox is already running in the background. Open Task Manager, be sure you're looking at the full view by clicking "More details" at the bottom if it's there, and make sure that Roblox isn't running. Close it if it is. Then, try launching Roblox.
+
+Yes, we know this kinda sucks. Don't worry, we're working on making this a lot better.
 
 ## 4. Make sure you're not using exclusive fullscreen
 
