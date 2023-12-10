@@ -1,3 +1,6 @@
+> [!NOTE]
+> This topic is open for discussion and feedback on the [corresponding DevForum article](https://devforum.roblox.com/t/add-custom-discord-rich-presence-to-your-game-with-bloxstraprpc/2565551).
+
 If you're a game developer on Roblox, you may be interested in utilizing the features that Bloxstrap has to offer - but how? 
 
 Bloxstrap features the ability for one-way data communication between it and Roblox scripts, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). This feature is known as BloxstrapRPC, and allows you to send a command from a Roblox script in order to invoke a command inside Bloxstrap. Commands are ratelimited to one command per second.
