@@ -4,19 +4,20 @@ If you have your framerate limit set to something higher than 60 FPS in the Blox
 
 This might sound a bit stupid, but some people have reported Roblox "not feeling like it's unlocked" when it actually is (lol). Just to make sure, press `Shift + F5`, which will open a framerate counter. Be sure you're looking at the 'FPS' stat. If it never goes any higher than 60, then keep reading.
 
-## 2. Make sure you're not using exclusive fullscreen
+
+## 2. Check to see if you're even using Bloxstrap
+
+If you don't [see the Bloxstrap launcher](https://github.com/pizzaboxer/bloxstrap/assets/41478239/dcfd0cdf-1aae-45bb-849a-f7710ec63b28) before Roblox starts, then Bloxstrap isn't even taking effect in the first place, and so your mods aren't being applied. To register Bloxstrap as Roblox's launch handler, see [this wiki page](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap).
+
+## 3. Ensure that Bloxstrap is actually applying configured mods
+
+Bloxstrap will skip mod checking if Roblox is already running in the background. Open Task Manager, be sure you're looking at the full view by clicking "More details" at the bottom, and make sure that Roblox isn't running first. 
+
+## 4. Make sure you're not using exclusive fullscreen
 
 If you don't know what exclusive fullscreen is, or you're not even playing Roblox in fullscreen, then skip this and move onto the next one.
 
 Exclusive fullscreen is the alternative form of fullscreen that's enabled through the `Alt + Enter` key combination. However, it typically enforces VSync, which will cap to your display's refresh rate. There isn't a reliable way to get around this, unfortunately. Exit exclusive fullscreen and see if your framerate is still capped. [See here for more information.](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#exclusive-fullscreen)
-
-## 3. Check to see if you're even using Bloxstrap
-
-If you don't [see the Bloxstrap launcher](https://github.com/pizzaboxer/bloxstrap/assets/41478239/dcfd0cdf-1aae-45bb-849a-f7710ec63b28) before Roblox starts, then Bloxstrap isn't even taking effect in the first place, and so your mods aren't being applied. To register Bloxstrap as Roblox's launch handler, see [this wiki page](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap).
-
-## 4. Ensure that Bloxstrap is actually applying configured mods
-
-Bloxstrap will skip mod checking if Roblox is already running in the background. Open Task Manager, be sure you're looking at the full view by clicking "More details" at the bottom, and make sure that Roblox isn't running first. 
 
 ## 5. If you're using a laptop, check your performance settings
 
