@@ -19,7 +19,7 @@ Yes, we know this kinda sucks. Don't worry, we're working on making this a lot b
 
 If you don't know what exclusive fullscreen is, or you're not even playing Roblox in fullscreen, then skip this and move onto the next one.
 
-Exclusive fullscreen is the alternative form of fullscreen that's enabled through the `Alt + Enter` key combination. However, it typically enforces VSync, which will cap to your display's refresh rate. There isn't a reliable way to get around this, unfortunately. Exit exclusive fullscreen and see if your framerate is still capped. [See here for more information.](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#exclusive-fullscreen)
+Exclusive fullscreen is the alternative form of fullscreen that's enabled through the `Alt + Enter` key combination. However, it typically enforces VSync, which will cap to your display's refresh rate. Exit exclusive fullscreen and see if your framerate is still capped. [See here for more information.](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#exclusive-fullscreen)
 
 ## 5. If you're using a laptop, check your performance settings
 
