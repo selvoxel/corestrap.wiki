@@ -14,6 +14,8 @@ An important thing to keep in mind is that you should disable any mod presets th
 
 If you're looking to mod something yourself, you should browse around Roblox's files and find what can potentially be replaced. To get to Roblox's version folder, just go up one folder from the mods folder, and you'll find it there.
 
+You will very likely need to create new folders in order to represent your file's location within the version folder.
+
 ## Notable locations
 
 - Mouse cursors - located in `content\textures\Cursors\KeyboardMouse\` - will appear invisible if too large, around 64x64 is recommended.
