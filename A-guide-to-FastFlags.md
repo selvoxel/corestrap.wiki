@@ -37,9 +37,11 @@ By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows 
 
 Relevant flag(s): `FFlagDisableNewIGMinDUA`, `FFlagEnableInGameMenuControls`
 
-Fairly self explanatory. As the 2020 menu has been abandoned for about three years, some of the buttons and controls may not work properly. Also, if you're wondering, here's what they all look like.
+Fairly self explanatory. Also, if you're wondering, here's what they all look like.
 
 [![Menu](https://i.imgur.com/b3lwIW1.png)](https://i.imgur.com/b3lwIW1.png)
+
+Keep in mind that Roblox does not maintain any menu versions older than 2023 anymore, so some of the buttons and controls may not work properly. Minor visual or usability problems with them are to be expected.
 
 ### GUI hiding
 
