@@ -11,7 +11,7 @@ Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what
 
 If you're looking to use it, you should use the **BloxstrapRPC SDK**, which provides everything you'll need. You should also inspect the contents of the ModuleScript, so that you are aware of all the types and methods it makes available. Be aware that any commands you send must be done from the client-side through a LocalScript.
 
-The BloxstrapRPC SDK is available on the [Roblox library](https://www.roblox.com/library/14278970228/BloxstrapRPC-SDK), [Wally](https://wally.run/package/pizzaboxer/bloxstrap-rpc-sdk), and [GitHub](https://github.com/bloxstraplabs/bloxstrap-rpc-sdk).
+The BloxstrapRPC SDK is available via the [Roblox library](https://www.roblox.com/library/14278970228/BloxstrapRPC-SDK), [Wally](https://wally.run/package/pizzaboxer/bloxstrap-rpc-sdk), and [GitHub](https://github.com/bloxstraplabs/bloxstrap-rpc-sdk).
 
 ## Example usage
 
