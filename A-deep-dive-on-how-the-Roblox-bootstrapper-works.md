@@ -53,6 +53,8 @@ How do you actually get these files? The files for every version GUID are stored
 
 The bootstrapper has a hardcoded table that records the associated extraction directory for each package. You can easily find these yourself using a hex editor or something. [You can check them all out here](https://github.com/pizzaboxer/bloxstrap/blob/607e93485f374f092617c916ea31a84d1d9763fc/Bloxstrap/PackageMap.cs#L24C24-L24C24).
 
+Roblox installations are stored in `%LOCALAPPDATA%\Roblox\Versions\<version GUID>\`. Downloaded packages are cached in `%LOCALAPPDATA%\Roblox\Downloads`. These are (or should be) regularly cleaned out after a period of time or whenever it's suitable to do so, such as after an update.
+
 In short, the bootstrapper will gather the list of packages to download from the package manifest, download them, and extract them accordingly. It's pretty simple.
 
 ### Installing WebView2
