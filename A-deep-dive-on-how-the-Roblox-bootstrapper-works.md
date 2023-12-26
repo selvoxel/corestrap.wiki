@@ -35,7 +35,7 @@ The bootstrapper uses the balanced one whenever it can. However, it will also us
 
 ### The self-updating mechanism
 
-You may have noticed that the latest version API supplies a version number for the bootstrapper itself. What's that about?
+You may have noticed that the latest version API supplies a version number for the bootstrapper. What's that about?
 
 Aside from updating Roblox, the bootstrapper can also update itself. The bootstrapper is always built and deployed alongside a Roblox version. When the bootstrapper is about to install a new version of Roblox, it checks that latest bootstrapper version number against its own, and updates itself if it needs to, before updating Roblox. 
 
