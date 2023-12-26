@@ -23,3 +23,4 @@ Pages below marked with last updated dates are pages that are related to recent 
 ### Developers
  - [Integrating Bloxstrap functionality into your game](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
  - [Building Bloxstrap from source](https://github.com/pizzaboxer/bloxstrap/wiki/Building-Bloxstrap-from-source)
+ - [A deep dive on how the Roblox bootstrapper works](https://github.com/pizzaboxer/bloxstrap/wiki/A-deep-dive-on-how-the-Roblox-bootstrapper-works)
