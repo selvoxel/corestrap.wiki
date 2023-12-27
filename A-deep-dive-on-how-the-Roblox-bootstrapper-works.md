@@ -61,7 +61,7 @@ In short, the bootstrapper will gather the list of packages to download from the
 
 One minor note: unlike every other package, `WebView2RuntimeInstaller.zip` is only extracted conditionally, based on if the WebView2 runtime is not installed. It checks for that according to [these registry keys](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution#detect-if-a-suitable-webview2-runtime-is-already-installed).
 
-If it's not installed, it extracts the package, which contains the runtime installer, and then runs it with the provided args of `/silent /install`, so it automatically installs quietly in the background, while the bootstrapper shows its own intermediate progress dialog.
+If it's not installed, it extracts the package, which contains the runtime installer, and then runs it with the provided args of `/silent /install`, so it automatically installs quietly in the background, while the bootstrapper shows its own indefinite progress dialog.
 
 ## Starting Roblox
 
