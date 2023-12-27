@@ -31,7 +31,7 @@ Roblox distributes the game client across several categorized .zip files called 
 | Cachefly | https://setup-cf.rbxcdn.com/ | A direct alias for the domain above on rbxcdn.com. |
 | Balanced | https://setup.rbxcdn.com/ | Preferred, CDN balancer that automatically chooses between Akamai and Cachefly. | 
 
-The bootstrapper uses the balanced one whenever it can. However, it will also used the other ones mentioned for redundancy in case setup.rbxcdn.com is inaccessible, because it's down or happens to be blocked or something.
+The bootstrapper uses the balanced one whenever it can. However, it will also used the other ones mentioned for redundancy in case setup.rbxcdn.com is inaccessible, if it's ever down or happens to be blocked or something.
 
 ### The self-updating mechanism
 
