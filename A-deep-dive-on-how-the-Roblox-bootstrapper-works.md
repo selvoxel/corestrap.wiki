@@ -69,7 +69,7 @@ If the bootstrapper is being launched standalone (e.g. by being ran directly or 
 
 ### Protocol/URI handling
 
-Roblox registers two protocols: `roblox` and `roblox-player`. The former is relatively new and used only for universal deeplinking, whereas the latter is more traditional and is used for everything else. Here's some examples of launch URIs that you can try out which use these protocols by pasting them into your browser's URL bar:
+Roblox registers two protocols: `roblox` and `roblox-player`. The former is relatively new and used only for universal deeplinking, whereas the latter is more traditional and is used for everything else. Here's some examples of launch URIs which use these protocols that you can try out by pasting them into your browser's URL bar:
 
 ```
 roblox-player:1+launchmode:app
