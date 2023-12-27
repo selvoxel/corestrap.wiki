@@ -124,7 +124,7 @@ You can see this for yourself by cracking open a Roblox log file, where you'll s
 2023-12-27T08:37:46.960Z,0.960281,792c,6,Info [FLog::UpdateController] Update thread: isUpdateRequired FALSE
 ```
 
-Fortunately for Bloxstrap, this check is completely skipped if RobloxPlayerInstaller doesn't exist in the game client's folder. Lucky me!
+Fortunately for Bloxstrap, this check is completely skipped if RobloxPlayerInstaller.exe doesn't exist in the game client's folder. Lucky me!
 
 If the game client was started with a launch URI, then it passes that URI back into the bootstrapper as an arg when starting it.
 
