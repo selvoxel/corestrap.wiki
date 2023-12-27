@@ -28,7 +28,7 @@ Roblox distributes the game client across several categorized .zip files called 
 | Amazon S3 | http://setup.roblox.com/ | A direct alias for S3 above. Avoid using this, HTTPS doesn't work properly on it. |
 | Akamai | https://setup-ak.rbxcdn.com/ | CDN mirror for S3 |
 | Cachefly | https://roblox-setup.cachefly.net/ | CDN mirror for S3 |
-| Cachefly | https://setup-cf.rbxcdn.com/ | A direct alias for the domain above on rbxcdn.com. |
+| Cachefly | https://setup-cfly.rbxcdn.com/ | A direct alias for the domain above on rbxcdn.com. |
 | Balanced | https://setup.rbxcdn.com/ | Preferred, CDN balancer that automatically chooses between Akamai and Cachefly. | 
 
 The bootstrapper uses the balanced one whenever it can. However, it will also used the other ones mentioned for redundancy in case setup.rbxcdn.com is inaccessible, if it's ever down or happens to be blocked or something.
