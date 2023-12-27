@@ -131,3 +131,5 @@ If the game client was started with a launch URI, then it passes that URI back i
 ----
 
 Thanks for reading. That's about all you need to know for how the Roblox bootstrapper works. Hopefully this isn't too long or too confusing, and that it's helped to clear up any questions you may have about it.
+
+My friend made a website for downloading Roblox client versions, which is essentially just an web implementation of the bootstrapper's client download system. You can find it at [rdd.latte.to](https://rdd.latte.to/). It's pretty cool, and sometimes very useful.
