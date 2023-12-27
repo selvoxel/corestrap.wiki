@@ -111,7 +111,7 @@ So, remember when I said earlier that the Roblox ***game client*** is what's reg
 
 Nonetheless, how the hell does that work? Well, when the game client is launched, it does the version check itself. Actually, it checks against the version number, not the version GUID. If there's an update available, then it launches the bootstrapper so an update can be carried about. 
 
-You can see this for yourself by cracking open a Roblox log file:
+You can see this for yourself by cracking open a Roblox log file, where you'll see this at the top:
 
 ```
 2023-12-27T08:37:46.538Z,0.538225,7544,6,Info [FLog::UpdateController] UpdateController: versionQueryUrl: https://clientsettingscdn.roblox.com/v2/client-version/WindowsPlayer/channel/zflag
@@ -123,6 +123,8 @@ You can see this for yourself by cracking open a Roblox log file:
 2023-12-27T08:37:46.959Z,0.959281,792c,6,Debug [FLog::UpdateController] version response: {"version":"0.605.3.6050660","clientVersionUpload":"version-48a28da848b7420d","bootstrapperVersion":"1, 6, 3, 6050660"}
 2023-12-27T08:37:46.960Z,0.960281,792c,6,Info [FLog::UpdateController] Update thread: isUpdateRequired FALSE
 ```
+
+Fortunately for Bloxstrap, this check is completely skipped if RobloxPlayerInstaller doesn't exist in the game client's folder. Lucky me!
 
 If the game client was started with a launch URI, then it passes that URI back into the bootstrapper as an arg when starting it.
 
