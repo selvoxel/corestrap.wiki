@@ -85,7 +85,7 @@ Brief disambiguation:
 
 I won't go in-depth on how Windows protocol handlers work. If you don't know how, it's fairly easy to grasp. If you have Roblox installed, just open the Registry editor, go to `HKEY_CURRENT_USER\SOFTWARE\Classes\roblox-player`, and examine how it's structured.
 
-Though, I'll explain this. Every protocol has an protocol handler, which is just an application. You can determine how the launch URI is fed to the protocol handler. in Windows, it's denoted as `%1`, if you look in `shell\open\command` under the protocol's registry key. From there, you can then process it. The Roblox game client is directly registered as the protocol handler, and is done whenever Roblox updates.
+Though, I'll explain this. Every protocol has a protocol handler, which is just an application. You can determine how the launch URI is fed to the protocol handler. in Windows, it's denoted as `%1`, if you look in `shell\open\command` under the protocol's registry key. From there, you can then process it. The Roblox game client is directly registered as the protocol handler, and is done whenever Roblox updates.
 
 When the bootstrapper starts Roblox, it passes the protocol string directly into RobloxPlayerBeta.exe as the first launch argument. You don't really need to do anything, unless you want to manipulate the data given so you can control Roblox to behave in a certain way.
 
