@@ -39,7 +39,7 @@ You may have noticed that the latest version API supplies a version number for t
 
 Aside from updating Roblox, the bootstrapper can also update itself. The bootstrapper is always built and deployed alongside a Roblox version. When the bootstrapper is about to install a new version of Roblox, it checks that latest bootstrapper version number against its own, and updates itself if it needs to, before updating Roblox. 
 
-You'll see this happening if you see a briefly-flashing "Please wait..." or "Getting the latest Roblox..." message when launching Roblox.
+You'll see this happening if you see a briefly-flashing "Please wait..." or "Getting the latest Roblox..." message when the bootstrapper is started.
 
 ### Downloading and assembling an installation
 
