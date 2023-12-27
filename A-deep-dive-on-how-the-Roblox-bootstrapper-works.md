@@ -76,7 +76,7 @@ roblox-player:1+launchmode:app
 roblox://experiences/start?placeId=1818
 ```
 
-This is how Roblox launches itself from your web browser.
+The first one will simply launch the desktop app, the second one will launch and join Crossroads. This is essentially how Roblox launches itself from your web browser.
 
 Brief disambiguation: 
   - The term "protocol" refers to protocol identifiers such as `roblox` and `roblox-player`
