@@ -128,4 +128,6 @@ Fortunately for Bloxstrap, this check is completely skipped if RobloxPlayerInsta
 
 If the game client was started with a launch URI, then it passes that URI back into the bootstrapper as an arg when starting it.
 
-That's about all you need to know for how the Roblox bootstrapper works. Hopefully that wasn't too long.
+----
+
+That's about all you need to know for how the Roblox bootstrapper works. Hopefully this isn't too long or too confusing, and that it's helped to clear up any questions you may have about it.
