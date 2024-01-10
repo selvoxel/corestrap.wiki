@@ -7,7 +7,7 @@ This might sound a bit stupid, but some people have reported Roblox "not feeling
 
 ## 2. Check to see if you're even using Bloxstrap
 
-If you don't [see the Bloxstrap launcher](https://github.com/pizzaboxer/bloxstrap/assets/41478239/dcfd0cdf-1aae-45bb-849a-f7710ec63b28) before Roblox starts, then Bloxstrap isn't even taking effect in the first place, and so your mods aren't being applied. To register Bloxstrap as Roblox's launch handler, see [this wiki page](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap).
+If you don't [see the Bloxstrap launcher](https://github.com/pizzaboxer/bloxstrap/assets/41478239/dcfd0cdf-1aae-45bb-849a-f7710ec63b28) before Roblox starts, then Bloxstrap isn't even taking effect in the first place, and so your mods aren't being applied. To register Bloxstrap as Roblox's launch handler, launch the "Play Roblox" shortcut that's on your desktop. See [this wiki page](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap) for more information.
 
 ## 3. Ensure that Bloxstrap is actually applying configured mods
 
