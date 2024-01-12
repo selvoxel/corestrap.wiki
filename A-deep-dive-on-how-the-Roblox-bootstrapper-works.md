@@ -78,6 +78,19 @@ roblox://experiences/start?placeId=1818
 
 The first one will simply launch the desktop app, the second one will launch and join Crossroads. This is essentially how Roblox launches itself from your web browser.
 
+The `roblox://experiences/start` deeplink supports the following parameters:
+```
+- gameInstanceId
+- accessCode
+- linkCode
+- launchData
+- joinAttemptId
+- joinAttemptOrigin
+- reservedServerAccessCode
+- callId
+- browserTrackerId
+```
+
 Brief disambiguation: 
   - The term "protocol" refers to protocol identifiers such as `roblox` and `roblox-player`
   - The term "launch URI" refers to the full string used for launching the application such as `roblox-player:1+blahblahblah`
