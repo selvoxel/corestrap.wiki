@@ -80,6 +80,7 @@ The first one will simply launch the desktop app, the second one will launch and
 
 The `roblox://experiences/start` deeplink supports the following parameters:
 ```
+- placeId
 - gameInstanceId
 - accessCode
 - linkCode
