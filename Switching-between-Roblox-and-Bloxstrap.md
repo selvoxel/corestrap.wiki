@@ -5,4 +5,8 @@ Roblox's bootstrapper has its own launch shortcut, titled "Roblox Player". Bloxs
 ![explorer_YPtZKJkGcs](https://i.imgur.com/ErcfOXH.png)
 ![image](https://i.imgur.com/pMTSiJS.png)
 
-To switch between either Roblox's bootstrapper or Bloxstrap, simply launch Roblox using the relevant shortcut. Doing this will also re-register the one you've launched as Roblox's default website launch handler, so don't forget to switch back after you're done.
+To switch between either Roblox's bootstrapper or Bloxstrap, simply launch Roblox using the relevant shortcut. 
+
+Launching Bloxstrap's shortcut will register Bloxstrap as the website launch handler.
+
+To register the Roblox bootstrapper as the website launch handler, right-click on its shortcut and open the file location for it (you may need to do this twice), then run RobloxPlayerLauncher.
