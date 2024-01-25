@@ -20,6 +20,7 @@ Please note that you will very likely run into issues using Exclusive Fullscreen
 - It may cap itself to an arbitrary framerate of its own regardless of what you have chosen (though disabling VSync in your GPU settings should fix that). 
 - Your mouse cursor may not be visible.
 - The embedded web browser (used for displaying server lists, etc) will not appear (in which case just exit it if you need to use it).
+
 That's sort of just how it is. If the issues you face with it affect you enough, then you'll just have to not use it.
 
 ### DPI scaling fixes
