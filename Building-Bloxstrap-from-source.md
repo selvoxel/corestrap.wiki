@@ -6,6 +6,7 @@ First, download the source repository using either `git clone` or GitHub Desktop
 
 ```
 > git clone https://github.com/pizzaboxer/bloxstrap.git
+> cd bloxstrap
 > git submodule init 
 > git submodule update
 ```
