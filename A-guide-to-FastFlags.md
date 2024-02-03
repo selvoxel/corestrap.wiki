@@ -3,7 +3,7 @@
 > 
 > If you choose to use the flag list editor, you should only configure flags of which you fully know what they do. 
 > 
-> We especially do not recommend importing any large flag lists, for all the reasons stated above.
+> We especially do not recommend importing any large lists of flags, for all the reasons stated above.
 
 ----
 
