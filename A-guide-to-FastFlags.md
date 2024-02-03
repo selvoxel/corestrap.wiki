@@ -1,10 +1,17 @@
+> [!CAUTION]
+> FastFlags are extremely powerful, being that they are intended to only be used by Roblox engineers. While they can be very useful, they can cause issues with stability and functionality if you don't know what you're doing.
+> 
+> If you choose to use the flag list editor, you should only configure flags of which you fully know what they do. 
+> 
+> We especially do not recommend importing any large flag lists, for all the reasons stated above.
+
+----
+
 FastFlags are Roblox's implementation of [feature flags](https://www.optimizely.com/optimization-glossary/feature-flags/), and their intention is for Roblox to remotely alter how aspects of the game engine/client function, without needing to push out a whole new client update every time. They are essentially controlling how pre-defined sections of code in the Roblox game client function. Whether it's defining what values they work with, enabling a feature, or even skipping over them entirely, etc.
 
 While they are always loaded online, they can be manually overriden by the user, allowing for you to similarly alter how Roblox functions. Bloxstrap features the ability to easily do this through the handy FastFlag editor.
 
 For a list of every FastFlag that Roblox makes available, see this [scraped FastVariable list](https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/roblox/FVariables.txt), or Roblox's [official ClientSettings configuration list](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient).
-
-It's worth mentioning that **you should only be configuring flags of which you know what they do**, and that you **have as few of them as possible**. If you don't fully understand what something does, it's possible that you may encounter problems in regards to stability, or other things that you may not be expecting.
 
 ## A further look at presets
 
