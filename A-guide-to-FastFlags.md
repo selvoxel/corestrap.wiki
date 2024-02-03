@@ -43,7 +43,7 @@ Relevant flag(s): `DFIntTaskSchedulerTargetFps`
 By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows you to change that cap.
 
 > [!CAUTION]
-> This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, namely in increased network latency, and possible crashes.
+> This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, namely in increased network latency, and possible crashes. It doesn't happen for everyone, but at least check if it happens for you.
 > 
 > Besides, some games may use your framerate for carefully timing stuff, which raising this higher than 60 can affect.
 >
