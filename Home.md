@@ -17,6 +17,7 @@ Pages below marked with last updated dates are pages that are related to recent 
  - [Roblox crashes or does not launch](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
  - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - [Roblox is still capped to 60 FPS after raising the limiter](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
+ - [Why can't I use ReShade\Roshade?](https://github.com/pizzaboxer/bloxstrap/wiki/Why-can't-I-use-ReShade%5CRoshade%3F)
 
 ### Known issues
 
