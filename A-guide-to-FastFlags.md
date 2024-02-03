@@ -60,7 +60,7 @@ A game can only be configured to use one technology. Developers will often choos
 > [!CAUTION]
 > A game's lighting design is specific to the lighting technology that they've chosen. Be aware that if you override it yourself, you may encounter issues with lighting (things being too bright, things being too dark, etc).
 >
-> In most cases, this isn't really an issue as things often work well enough. In some cases, really well. However, if you ever encounter this, keep this in mind and set the option back to "Chosen by game".
+> In most cases, this isn't really an issue as things often work well enough. In some cases, really well. However, if you ever encounter issues with game lighting like this, keep this in mind and set the option back to "Chosen by game".
 
 ### Escape menu version
 
