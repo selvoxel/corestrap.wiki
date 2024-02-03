@@ -4,28 +4,28 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 Pages below marked with last updated dates are pages that are related to recent events and may be subject to change.
 
 ## Guides
- - [Opening the Bloxstrap menu](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
- - [Switching between Roblox and Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
- - [Uninstalling Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
+ - Opening the Bloxstrap menu [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
+ - Switching between Roblox and Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
+ - Uninstalling Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
 
 ## Features
- - [Adding custom mods](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods)
- - [A guide to FastFlags](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
- - [What is activity tracking?](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F)
+ - Adding custom mods [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods)
+ - A guide to FastFlags [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
+ - What is activity tracking? [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F)
 
 ## Help and Information
- - [Roblox crashes or does not launch](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
- - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
- - [Roblox is still capped to 60 FPS after raising the limiter](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
- - [Why can't I use ReShade\Roshade?](https://github.com/pizzaboxer/bloxstrap/wiki/Why-can't-I-use-ReShade%5CRoshade%3F)
+ - Roblox crashes or does not launch [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
+ - Bloxstrap doesn't run when opening it [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
+ - Roblox is still capped to 60 FPS after raising the limiter [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
+ - Why can't I use ReShade\Roshade? [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Why-can't-I-use-ReShade%5CRoshade%3F)
 
 ## Known issues
 
- - [Addressing usability problems with Bloxstrap v2.5.4](https://github.com/pizzaboxer/bloxstrap/wiki/Addressing-usability-problems-with-Bloxstrap-v2.5.4)
- - ["Signature does not match!" error when launching Roblox](https://github.com/pizzaboxer/bloxstrap/wiki/%22Signature-does-not-match!%22-error-when-launching-Roblox)
- - ["Access to the path is denied" error when trying to reinstall Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
+ - Addressing usability problems with Bloxstrap v2.5.4 [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Addressing-usability-problems-with-Bloxstrap-v2.5.4)
+ - "Signature does not match!" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Signature-does-not-match!%22-error-when-launching-Roblox)
+ - "Access to the path is denied" error when trying to reinstall Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
 
 ## Developers
- - [Integrating Bloxstrap functionality into your game](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
- - [Building Bloxstrap from source](https://github.com/pizzaboxer/bloxstrap/wiki/Building-Bloxstrap-from-source)
- - [A deep dive on how the Roblox bootstrapper works](https://github.com/pizzaboxer/bloxstrap/wiki/A-deep-dive-on-how-the-Roblox-bootstrapper-works)
+ - Integrating Bloxstrap functionality into your game [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
+ - Building Bloxstrap from source [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Building-Bloxstrap-from-source)
+ - A deep dive on how the Roblox bootstrapper works [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/A-deep-dive-on-how-the-Roblox-bootstrapper-works)
