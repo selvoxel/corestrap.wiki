@@ -14,11 +14,11 @@ Pages below marked with last updated dates are pages that are related to recent 
  - [What is activity tracking?](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F)
 
 ### Help and Information
- - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - [Roblox crashes or does not launch](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
+ - [Bloxstrap doesn't run when opening it](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
+ - [Roblox is still capped to 60 FPS after raising the limiter](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
  - ["Signature does not match!" error when launching Roblox](https://github.com/pizzaboxer/bloxstrap/wiki/%22Signature-does-not-match!%22-error-when-launching-Roblox)
  - ["Access to the path is denied" error when trying to reinstall Bloxstrap](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
- - [Roblox is still capped to 60 FPS after raising the limiter](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
 
 ### Developers
  - [Integrating Bloxstrap functionality into your game](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
