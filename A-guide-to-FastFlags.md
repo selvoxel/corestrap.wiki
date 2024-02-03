@@ -45,7 +45,7 @@ By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows 
 > [!CAUTION]
 > This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, namely in increased network latency, and possible crashes.
 > 
-> Besides, some games may use your framerate for carefully timing stuff, which raising this higher than 60 can cause.
+> Besides, some games may use your framerate for carefully timing stuff, which raising this higher than 60 can affect.
 >
 > If you encounter any issues, set the framerate limit as 0 to set it back to defaults, and see if your issues are resolved.
 
