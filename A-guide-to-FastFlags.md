@@ -40,12 +40,14 @@ This preset fixes the problem of Roblox's rendering quality decreasing when your
 
 Relevant flag(s): `DFIntTaskSchedulerTargetFps`
 
-By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows you to change that cap, with setting a high value effectively uncapping it. Ignore the subtext in the menu, this ideally shouldn't be set to anything higher than 300.
+By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows you to change that cap.
 
 > [!CAUTION]
 > This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, namely in increased network latency, and possible crashes.
 > 
 > Besides, some games may use your framerate for carefully timing stuff, which raising this higher than 60 can affect.
+>
+> For these reasons, ignore the subtext in the menu, this ideally shouldn't be set to anything higher than 300.
 >
 > If you encounter any issues, set the framerate limit as 0 to set it back to defaults, and see if your issues are resolved.
 
