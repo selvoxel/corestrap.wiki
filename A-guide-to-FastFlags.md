@@ -53,7 +53,7 @@ By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows 
 
 ### Preferred lighting technology
 
-Roblox [offers a selection of lighting technologies for developers](https://create.roblox.com/docs/environment/lighting#technology) to use in their games. They have introduced a few over the years, with each phase typically looking better, but also more performance-heavy than the previous one.
+Roblox [offers a selection of lighting technologies for developers](https://create.roblox.com/docs/environment/lighting#technology) to use in their games. They have introduced them over the past years, with each phase typically looking better compared to their previous ones, at the cost of performance.
 
 A game can only be configured to use one technology. Developers will often choose an older lighting technology to accomodate players on less-performant hardware. If your hardware can handle it though, you may be interested in forcing a newer one to make things look better.
 
