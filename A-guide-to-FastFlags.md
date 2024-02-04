@@ -13,11 +13,11 @@ While they are always loaded online, they can be manually overriden by the user,
 
 For a list of every FastFlag that Roblox makes available, see this [scraped FastVariable list](https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/roblox/FVariables.txt), or Roblox's [official ClientSettings configuration list](https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient).
 
-## A further look at presets
+# A further look at presets
 
 Bloxstrap provides a number of FastFlag presets, which are simplified functions that handle the FastFlag management for you. This section provides additional information and context on what they do, and how to use them.
 
-### Exclusive Fullscreen
+## Exclusive Fullscreen
 
 Relevant flag(s): `FFlagHandleAltEnterFullscreenManually`
 
@@ -30,13 +30,13 @@ Please note that you will very likely run into issues using Exclusive Fullscreen
 
 That's sort of just how it is. If the issues you face with it affect you enough, then you'll just have to not use it.
 
-### DPI scaling fixes
+## DPI scaling fixes
 
 Relevant flag(s): `DFFlagDisableDPIScale`
 
 This preset fixes the problem of Roblox's rendering quality decreasing when your display scaling is greater than 100%. Here's a [before](https://i.imgur.com/CYdrG75.jpg) and [after](https://i.imgur.com/2gEzQbK.jpg) for comparison, at 4K with 300% scaling. If you're more focused on performance, or battery life, you might not want to enable this.
 
-### Framerate limit
+## Framerate limit
 
 Relevant flag(s): `DFIntTaskSchedulerTargetFps`
 
@@ -55,7 +55,7 @@ Bloxstrap will automatically configure it so it's adjusted to the fastest displa
 >
 > If you encounter any issues, set the framerate limit as 0 to set it back to defaults, and see if your issues are resolved.
 
-### Preferred lighting technology
+## Preferred lighting technology
 
 Roblox [offers a selection of lighting technologies for developers](https://create.roblox.com/docs/environment/lighting#technology) to use in their games. They have introduced them over the past years, with each phase typically looking better compared to their previous ones, at the cost of performance.
 
@@ -66,7 +66,7 @@ A game can only be configured to use one technology. Developers will often choos
 >
 > In most cases, this isn't really an issue as things often work well enough. In some cases, really well. However, if you ever encounter issues with game lighting like this, keep this in mind and set the option back to "Chosen by game".
 
-### Escape menu version
+## Escape menu version
 
 > [!IMPORTANT]
 > Roblox has started rolling out the [new Chrome UI](https://i.imgur.com/SFDD0iZ.png) for a select percentage of the userbase. If you have this new UI, the the Version 4 menu will be force enabled no matter what you choose to use. We are not yet aware of a way to get around this, sorry.
@@ -79,7 +79,7 @@ Fairly self explanatory. Also, if you're wondering, here's what they all look li
 
 Keep in mind that Roblox does not maintain any menu versions older than 2023 anymore, so some of the buttons and controls may not work properly. Minor visual or usability problems with them are to be expected.
 
-### GUI hiding
+## GUI hiding
 
 Relevant flag(s): `DFIntCanHideGuiGroupId`
 
@@ -94,7 +94,7 @@ This is a group-based FastFlag, therefore you must be in a Roblox group for it t
 
 Pro tip: Ctrl + Shift + G + C + N makes for a nice screenshot :D
 
-### Old material textures
+## Old material textures
 
 Relevant flag(s): `FStringPartTexturePackTable2022`
 
