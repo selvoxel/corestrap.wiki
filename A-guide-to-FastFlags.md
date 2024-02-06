@@ -51,7 +51,7 @@ Bloxstrap will automatically configure it so it's adjusted to the fastest displa
 > 
 > Besides, some games may use your framerate for carefully timing stuff, which raising this higher than 60 can affect.
 >
-> For these reasons, ignore the subtext in the menu, this ideally shouldn't be set to anything higher than 300.
+> For these reasons, ignore the subtext in the menu, this ideally shouldn't be set to anything higher than 240.
 >
 > If you encounter any issues, set the framerate limit as 0 to set it back to defaults, and see if your issues are resolved.
 
