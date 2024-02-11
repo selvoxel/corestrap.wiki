@@ -8,5 +8,5 @@ This should address all the major pain points before you start using it. Ignore 
    - Increased network latency
    - Crashes when teleporting between games
 
-   In which case, set it to zero. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit)
+   In which case, set it to zero, which will recap it at 60. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit)
 3. If you are choosing a preferred lighting technology, keep in mind that you may encounter lighting issues in games. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#preferred-lighting-technology)
