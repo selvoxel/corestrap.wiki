@@ -10,7 +10,7 @@ There are several variants of this issue that you can encounter when launching R
 - **(a)** The RobloxPlayerBeta process exits instantly after trying to launch it
 - **(b)** The RobloxPlayerBeta process stays running, but it just hangs around in the background and doesn't do anything
 - **(c)** Roblox opens, but crashes instantly after opening
-- **(d)** Roblox opens, but a crash happens sometime later, and this happens consistently
+- **(d)** Roblox opens fine, but a crash happens sometime later, and this happens consistently
 - **(e)** An error dialog saying 'Unapproved third-party applications or extensions detected' appears
 
 Each one of these have their unique traits (identified by the letters), and so each potential fix will be labelled accordingly. 
