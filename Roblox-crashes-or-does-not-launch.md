@@ -4,30 +4,40 @@ At the very least, if you're using Bloxstrap, you should first check to see if i
 
 **Keep the following in mind:** This page is not a definitive guide, but it merely outlines everything that I know. From what I have personally seen, these were the most common solutions that worked. It's possible that these solutions may not apply to you, in which case, I can't really help. Though, there's several reasons for why this could be happening.
 
-## Software running on your computer is conflicting with Roblox 
+There are several variants of this issue that you can encounter when launching Roblox:
+- (a) The RobloxPlayerBeta process exits instantly after trying to launch it
+- (b) The RobloxPlayerBeta process stays running, but it just hangs around in the background and doesn't do anything
+- (c) Roblox opens, but crashes instantly after opening
+- (d) Roblox opens, but a crash happens sometime later, and this happens consistently
+- (e) An error dialog saying 'Unapproved third-party applications or extensions detected' appears
 
-So far, there's two symptoms of this:
+Each one of these have their unique traits, and so each potential fix will be labelled accordingly. Identify which type of issue you're having, then carry on reading.
 
- - If Roblox is crashing instantly or hanging on startup, then it's likely that Hyperion is detecting what it thinks is a cheat. 
- - If Roblox is consistently crashing in the middle of playing, _**but not within the first minute of launching**_, then it's likely that Hyperion is suspicious of something, and self-crashes after some period of time. This only happens if:
+## (a) (b) (d) (e) Software running on your computer is conflicting with Roblox 
+
+There's a few potential links to this:
+
+ - (a) (b) - it's likely that Hyperion is detecting what it thinks is a cheat.
+   - Known cases include GPU tweaking tools, specifically RTSS or MSI Afterburner - this can be avoided by making sure they are not active when launching Roblox. They can be reopened after Roblox launches.
+
+ - (d) - If Roblox is crashing _**around one minute after launching**_, then it's likely that Hyperion is suspicious of something, and self-crashes after some period of time. This only happens if:
    - The application keeps a process handle open for the Roblox game client for **at least one minute**.
    - The application is not code signed.
 
+   Known cases of this include:
+   - MacType - this can be avoided by adding `RobloxPlayerBeta.exe` to MacType's blacklist. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/7d96250c-a365-4faf-b623-b8393be5319f), [2](https://github.com/pizzaboxer/bloxstrap/assets/41478239/462738e2-bcc0-4616-8787-3e5539b05f95))
+   - Magic Borderless. [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
+
+ - (e) - If you're getting this error dialog, something running in the background is trying to mess with Roblox. The most common case of this is games that use Easy Anticheat running in the background, like Fortnite.
+
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
-### Known cases
-
-- MacType - this can be avoided by adding `RobloxPlayerBeta.exe` to MacType's blacklist. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/7d96250c-a365-4faf-b623-b8393be5319f), [2](https://github.com/pizzaboxer/bloxstrap/assets/41478239/462738e2-bcc0-4616-8787-3e5539b05f95))
-- GPU tweaking tools, specifically RTSS or MSI Afterburner - this can be avoided by making sure they are not active when launching Roblox. They can be reopened after Roblox launches.
-- Magic Borderless. [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
-- Antivirus software. Currently the only known cause of this is Bitdefender. If you use it, be sure to disable "Advanced Threat Defense". [(source)](https://github.com/pizzaboxer/bloxstrap/issues/824#issuecomment-1780478079)
-
-## Some files stored in your cache are problematic
+## (c) Some files stored in your cache are problematic
 
 Is Roblox crashing instantly on startup, but the problem of running software doesn't seem to apply to you? Well, maybe this could be your fix. [A lot of people have noticed](https://devforum.roblox.com/t/resolved-roblox-instantly-crashes-on-launch/2335822/6?u=xtremeguy2256) that clearing the Windows thumbnail cache turns out to fix any Hyperion related crashes. You can do this by opening Windows Disk Clean-up (`cleanmgr.exe`), choosing your Windows drive, and opting to clean up thumbnails.
 
 <img src="https://i.imgur.com/i2w1F84.png" width="320" />
 
-## [Bloxstrap only] You have a custom font configured
+## (c) [Bloxstrap only] You have a custom font configured
 
 If you've opted to use a custom font, try removing it. Roblox won't be compatible with all font files, and in some cases an incompatible font can even stop it from launching entirely. If you're running into this problem, your luck might be better using .otf fonts instead of .ttf fonts.
