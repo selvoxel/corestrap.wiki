@@ -47,7 +47,11 @@ Setting it to zero will effectively disable the use of the option, and the stand
 Bloxstrap will automatically configure it so it's adjusted to the fastest display you have. Ideally, you do not need to change it unless you want to disable it as described above.
 
 > [!CAUTION]
-> This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, namely in increased network latency, and possible crashes. It doesn't happen for everyone, but at least check if it happens for you.
+> This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, including but not limited to: 
+> - increased network latency
+> - crashes when teleporting/joining games
+>
+> It doesn't happen for everyone, but at least check if it happens for you.
 > 
 > Besides, some games may use your framerate for carefully timing stuff, which raising this higher than 60 can affect.
 >
