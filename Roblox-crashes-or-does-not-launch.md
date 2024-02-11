@@ -33,7 +33,7 @@ There's a few potential links to this:
 
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
-## (c) Some files stored in your cache are problematic
+## (c) Some files stored in your cache may be problematic
 
 There may be some files in your cache that Roblox doesn't like, as [a lot of people have noticed](https://devforum.roblox.com/t/resolved-roblox-instantly-crashes-on-launch/2335822/6?u=xtremeguy2256) that clearing the Windows thumbnail cache turns out to fix any Hyperion related crashes. You can do this by opening Windows Disk Clean-up (`cleanmgr.exe`), choosing your Windows drive, and opting to clean up thumbnails.
 
