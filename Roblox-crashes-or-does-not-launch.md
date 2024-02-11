@@ -40,7 +40,7 @@ There's a few potential links to this:
    - MacType - this can be avoided by adding `RobloxPlayerBeta.exe` to MacType's blacklist. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/7d96250c-a365-4faf-b623-b8393be5319f), [2](https://github.com/pizzaboxer/bloxstrap/assets/41478239/462738e2-bcc0-4616-8787-3e5539b05f95))
    - Magic Borderless. [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
 
- - (e) - If you're getting this error dialog, something running in the background is trying to mess with Roblox. The most common case of this is games that use Easy Anticheat running in the background, like Fortnite.
+ - (e) - If you're getting this error dialog, something running in the background is trying to mess with Roblox. The most common case of this is games that use Easy AntiCheat running in the background, like Fortnite.
 
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
