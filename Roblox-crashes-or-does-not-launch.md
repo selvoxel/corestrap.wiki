@@ -4,14 +4,25 @@ At the very least, if you're using Bloxstrap, you should first check to see if i
 
 **Keep the following in mind:** This page is not a definitive guide, but it merely outlines everything that I know. From what I have personally seen, these were the most common solutions that worked. It's possible that these solutions may not apply to you, in which case, I can't really help. Though, there's several reasons for why this could be happening.
 
-There are several variants of this issue that you can encounter when launching Roblox:
-- (a) The RobloxPlayerBeta process exits instantly after trying to launch it
-- (b) The RobloxPlayerBeta process stays running, but it just hangs around in the background and doesn't do anything
-- (c) Roblox opens, but crashes instantly after opening
-- (d) Roblox opens, but a crash happens sometime later, and this happens consistently
-- (e) An error dialog saying 'Unapproved third-party applications or extensions detected' appears
+----
 
-Each one of these have their unique traits, and so each potential fix will be labelled accordingly. Identify which type of issue you're having, then carry on reading.
+There are several variants of this issue that you can encounter when launching Roblox:
+- **(a)** The RobloxPlayerBeta process exits instantly after trying to launch it
+- **(b)** The RobloxPlayerBeta process stays running, but it just hangs around in the background and doesn't do anything
+- **(c)** Roblox opens, but crashes instantly after opening
+- **(d)** Roblox opens, but a crash happens sometime later, and this happens consistently
+- **(e)** An error dialog saying 'Unapproved third-party applications or extensions detected' appears
+
+Each one of these have their unique traits, and so each potential fix will be labelled accordingly. 
+
+Identify which type of issue you're having, then navigate to a topic which describes your issue:
+
+- **(a) (b) (d) (e)** Software running on your computer is conflicting with Roblox [(→)](#a-b-d-e-software-running-on-your-computer-is-conflicting-with-roblox)
+- **(c)** Some files stored in your cache may be problematic [(→)](#c-some-files-stored-in-your-cache-may-be-problematic)
+- **(d)** [Bloxstrap only] Your configured framerate limit is causing issues [(→)](#d-bloxstrap-only-your-configured-framerate-limit-is-causing-issues)
+- **(c)** [Bloxstrap only] You have a custom font configured [(→)](#c-bloxstrap-only-you-have-a-custom-font-configured)
+
+---
 
 ## (a) (b) (d) (e) Software running on your computer is conflicting with Roblox 
 
