@@ -39,6 +39,10 @@ There may be some files in your cache that Roblox doesn't like, as [a lot of peo
 
 <img src="https://i.imgur.com/i2w1F84.png" width="320" />
 
+## (d) [Bloxstrap only] Your configured framerate limit is causing issues
+
+If Roblox is crashing when you're teleporting between games/servers, it could be [because of the framerate limit flag](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit). This is an incredibly rare issue, but it can happen. If you're encountering this, try setting your framerate limit to zero to effectively revert it to defaults. You'll unfortunately just have to stick with not uncapping your FPS if it happens to be the case.
+
 ## (c) [Bloxstrap only] You have a custom font configured
 
 If you've opted to use a custom font, try removing it. Roblox won't be compatible with all font files, and in some cases an incompatible font can even stop it from launching entirely. If you're running into this problem, your luck might be better using .otf fonts instead of .ttf fonts.
