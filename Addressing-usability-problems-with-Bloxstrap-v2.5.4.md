@@ -4,5 +4,9 @@ This should address all the major pain points before you start using it. Ignore 
 
 1. Don't touch the FastFlag Editor unless you know what you're doing. [(more info)
 ](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
-2. Don't set your framerate limit to anything higher than 240. Though you may still encounter issues (notably with excessive ping), in which case, set it to zero. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit)
+2. Don't set your framerate limit to anything higher than 240. Though you may still encounter issues, including but not limited to:
+   - Increased network latency
+   - Crashes when teleporting between games
+
+   In which case, set it to zero. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit)
 3. If you are choosing a preferred lighting technology, keep in mind that you may encounter lighting issues in games. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#preferred-lighting-technology)
