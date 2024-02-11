@@ -13,7 +13,7 @@ There are several variants of this issue that you can encounter when launching R
 - **(d)** Roblox opens, but a crash happens sometime later, and this happens consistently
 - **(e)** An error dialog saying 'Unapproved third-party applications or extensions detected' appears
 
-Each one of these have their unique traits, and so each potential fix will be labelled accordingly. 
+Each one of these have their unique traits (identified by the letters), and so each potential fix will be labelled accordingly. 
 
 Identify which type of issue you're having, then navigate to a topic which describes your issue:
 
