@@ -6,4 +6,4 @@ This should address all the major pain points before you start using it. Ignore 
 ](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
 2. Don't set your framerate limit to anything higher than 240. Though you may still encounter issues, including but not limited to: increased network latency, and crashes when teleporting between games. In which case, set it to zero, which will recap it at 60. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit)
 3. If you are choosing a preferred lighting technology, keep in mind that you may encounter lighting issues in games. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#preferred-lighting-technology)
-4. The option to use old material textures no longer works anymore. It'll be removed from a future version of Bloxstrap. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#old-material-textures)
+4. The option to use old material textures won't work unless you manually add a flag in the flag editor. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#old-material-textures)
