@@ -103,8 +103,7 @@ Pro tip: Ctrl + Shift + G + C + N makes for a nice screenshot :D
 Relevant flag(s): `FStringPartTexturePackTable2022`
 
 > [!CAUTION]
-> Roblox is planning to remove this flag, which will soon make this option unusable.
-> For now, you can temporarily re-enable it by adding the following JSON config in the flag editor:
+> Roblox is planning to remove this flag, which will soon make this option unusable. It was very recently made disabled by default. For now, you can temporarily re-enable it by adding the following JSON config in the flag editor:
 > ```json
 > {"FFlagMSRefactor4": "False"}
 > ```
