@@ -102,6 +102,14 @@ Pro tip: Ctrl + Shift + G + C + N makes for a nice screenshot :D
 
 Relevant flag(s): `FStringPartTexturePackTable2022`
 
+> [!CAUTION]
+> Roblox is planning to remove this flag, which will soon make this option unusable.
+> For now, you can temporarily re-enable it by adding the following JSON config in the flag editor:
+> ```json
+> {"FFlagMSRefactor4": "False"}
+> ```
+> This option will soon be removed from a future version of Bloxstrap.
+
 Brings back the old material textures that were in use prior to 2022.
 
 [![Materials](https://i.imgur.com/gHQAMzm.jpg)](https://i.imgur.com/gHQAMzm.jpg)
