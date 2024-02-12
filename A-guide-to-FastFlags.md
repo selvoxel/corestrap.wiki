@@ -100,8 +100,5 @@ Pro tip: Ctrl + Shift + G + C + N makes for a nice screenshot :D
 
 ## Old material textures
 
-Relevant flag(s): `FStringPartTexturePackTable2022`
-
-Brings back the old material textures that were in use prior to 2022.
-
-[![Materials](https://i.imgur.com/gHQAMzm.jpg)](https://i.imgur.com/gHQAMzm.jpg)
+> [!CAUTION]
+> The flag which handled this functionality was recently removed and so this option no longer works anymore. It'll be removed from a future version of Bloxstrap.
