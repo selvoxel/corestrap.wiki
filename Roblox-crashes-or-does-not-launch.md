@@ -19,6 +19,7 @@ Identify which type of issue you're having, then navigate to a topic which descr
 
 - **(a) (b) (d) (e)** Software running on your computer is conflicting with Roblox [(→)](#a-b-d-e-software-running-on-your-computer-is-conflicting-with-roblox)
 - **(c)** Some files stored in your cache may be problematic [(→)](#c-some-files-stored-in-your-cache-may-be-problematic)
+- **(a) (b)** (a) (b) You're using an Insider Preview version of Windows [(→)](#a-b-youre-using-an-insider-preview-version-of-windows)
 - **(d)** [Bloxstrap only] Your configured framerate limit is causing issues [(→)](#d-bloxstrap-only-your-configured-framerate-limit-is-causing-issues)
 - **(c)** [Bloxstrap only] You have a custom font configured [(→)](#c-bloxstrap-only-you-have-a-custom-font-configured)
 
