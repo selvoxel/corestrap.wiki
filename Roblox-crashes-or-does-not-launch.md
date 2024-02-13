@@ -50,6 +50,12 @@ There may be some files in your cache that Roblox doesn't like, as [a lot of peo
 
 <img src="https://i.imgur.com/i2w1F84.png" width="320" />
 
+## (a) (b) You're using an Insider Preview version of Windows
+
+The Roblox game client is very well known for not working well with Insider Preview versions of Windows. If you're opting to use one and Roblox isn't working for you, this could very likely be the reason as to why.
+
+To possibly resolve your issue, you would either have to wait and see if a future Insider Preview version releases and happens to have the issue fixed, or downgrade to either an older version, or just a stock version of Windows.
+
 ## (d) [Bloxstrap only] Your configured framerate limit is causing issues
 
 If Roblox is crashing when you're teleporting between games/servers, it could be [because of the framerate limit flag](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit). This is an incredibly rare issue, but it can happen. If you're encountering this, try setting your framerate limit to zero to effectively revert it to defaults. You'll unfortunately just have to stick with not uncapping your FPS if it happens to be the case.
