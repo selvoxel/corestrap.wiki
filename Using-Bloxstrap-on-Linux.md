@@ -3,9 +3,9 @@ While Bloxstrap only officially supports Windows, it's possible to get it to wor
 > [!WARNING]
 > We don't officially recommend doing this. We don't guarantee any stability, or that we will be able to help you with any issues you may encounter.
 > 
-> You'll be fairly limited in what you can do as you won't be able to launch Roblox from your web browser, only through the desktop app, and that only partially works. We suggest that you use something native like [Vinegar](https://github.com/vinegarhq/vinegar) instead.
->
-> Nonetheless, if you want to try and get Bloxstrap working on Linux, then this is for you.
+> You'll be fairly limited in what you can do as you won't be able to launch Roblox from your web browser, only through the desktop app, and that only partially works. 
+> 
+> We suggest that you use something native like [Vinegar](https://github.com/vinegarhq/vinegar) instead. Nonetheless, if you want to try and get Bloxstrap working on Linux, then this is for you.
 
 This guide will be making use of [Bottles](https://usebottles.com/), a wrapper for Wine. [Install it](https://usebottles.com/download/) if you don't yet have it.
 
