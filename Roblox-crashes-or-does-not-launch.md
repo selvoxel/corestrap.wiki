@@ -55,7 +55,7 @@ There may be some files in your cache that Roblox doesn't like, as [a lot of peo
 
 The Roblox game client is very well known for not working well with Insider Preview versions of Windows. If you're opting to use one and Roblox isn't working for you, this could very likely be the reason as to why.
 
-To possibly resolve your issue, you would either have to wait and see if a future Insider Preview version releases and happens to have the issue fixed, or downgrade to either an older version, or just a stock version of Windows.
+To possibly resolve your issue, you would either have to wait and see if a future Insider Preview version releases and happens to have the issue fixed, or downgrade to either an older version, or just stick to using a stock version of Windows.
 
 ## (d) [Bloxstrap only] Your configured framerate limit is causing issues
 
