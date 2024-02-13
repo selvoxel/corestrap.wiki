@@ -57,7 +57,7 @@ The Roblox game client is very well known for not working well with Insider Prev
 
 To possibly resolve your issue, you would either have to wait for a new build to release and see if the issue is fixed by then, or downgrade to an older build, or just stick to using a stable version of Windows.
 
-> [!INFORMATION]
+> [!IMPORTANT]
 >
 > As of February 12th, the newest Windows Insider build is known to be responsible for causing Roblox to not launch. [Microsoft is aware of this](https://answers.microsoft.com/en-us/xbox/forum/all/roblox-doesnt-work-in-windows-11-dev-build/ac83d337-7466-438f-b615-34145df0ed67) and will likely have it fixed by the next insider build.
 
