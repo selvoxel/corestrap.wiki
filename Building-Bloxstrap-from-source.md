@@ -18,7 +18,7 @@ Note that these instructions are for building a release binary. Otherwise, you c
 ## Build with Visual Studio
 
 > [!IMPORTANT]
-> Publishing through VS is currently broken on the main branch. It should be fixed on the version-2.6.0-contingency branch. If you're still having issues, open an issue please.
+> Publishing through VS is currently broken on the main branch. It should be fixed on the version-2.6.0-contingency branch. If you're still having problems, open an issue please.
 
 Open `Bloxstrap.sln` in Visual Studio, right-click the Bloxstrap project in the Solution Explorer, and select 'Publish'. Configure your build options if you need to (though you shouldn't have to change anything), and click 'Publish'. 
 
