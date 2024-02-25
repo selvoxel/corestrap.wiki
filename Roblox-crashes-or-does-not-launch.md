@@ -12,6 +12,7 @@ There are several variants of this issue that you can encounter when launching R
 - **(c)** Roblox opens, but crashes instantly after opening
 - **(d)** Roblox opens fine, but a crash happens sometime later, and this happens consistently
 - **(e)** An error dialog saying 'Unapproved third-party applications or extensions detected' appears
+- **(f)** An error dialog saying 'Roblox has timed out' appears
 
 Each one of these have their unique traits (identified by the letters), and so each potential fix will be labelled accordingly. 
 
@@ -60,6 +61,16 @@ To possibly resolve your issue, you would either have to wait for a new build to
 > [!IMPORTANT]
 >
 > As of February 12th, the newest Windows Insider build is known to be responsible for causing Roblox to not launch. [Microsoft is aware of this](https://answers.microsoft.com/en-us/xbox/forum/all/roblox-doesnt-work-in-windows-11-dev-build/ac83d337-7466-438f-b615-34145df0ed67) and will likely have it fixed by the next insider build.
+
+## (b) (d) (f) [Bloxstrap only] Your FastFlag configuration is unstable
+
+> [!IMPORTANT]
+>
+> Please read the warning at the top of '[A guide to FastFlags](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)' if you haven't yet.
+
+Please review what you have configured in the FastFlag editor (that shows the table list). By default, it is empty. If you have opted to add your own flag configurations, or you otherwise find that it is not empty, it is very likely that something in there is making Roblox unstable. Please remove all of them (using Ctrl+A to highlight all) and see if your issue goes away.
+
+You can back them up beforehand by opening the mods folder, and copying ClientSettings\ClientAppSettings.json somewhere else before you remove them. Afterwards, you can re-import it by opening it in a text editor, copying its contexts, and choosing to "Import JSON" in the editor.
 
 ## (d) [Bloxstrap only] Your configured framerate limit is causing issues
 
