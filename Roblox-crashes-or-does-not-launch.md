@@ -21,6 +21,7 @@ Identify which type of issue you're having, then navigate to a topic which descr
 - **(a) (b) (d) (e)** Software running on your computer is conflicting with Roblox [(→)](#a-b-d-e-software-running-on-your-computer-is-conflicting-with-roblox)
 - **(c)** Some files stored in your cache may be problematic [(→)](#c-some-files-stored-in-your-cache-may-be-problematic)
 - **(a) (b)** You're using an Insider Preview build of Windows [(→)](#a-b-youre-using-an-insider-preview-build-of-windows)
+- **(b) (d) (f) ** [Bloxstrap only] Your FastFlag configuration is unstable [(→)](#b-d-f-bloxstrap-only-your-fastflag-configuration-is-unstable)
 - **(d)** [Bloxstrap only] Your configured framerate limit is causing issues [(→)](#d-bloxstrap-only-your-configured-framerate-limit-is-causing-issues)
 - **(c)** [Bloxstrap only] You have a custom font configured [(→)](#c-bloxstrap-only-you-have-a-custom-font-configured)
 
@@ -69,6 +70,8 @@ To possibly resolve your issue, you would either have to wait for a new build to
 > Please read the warning at the top of '[A guide to FastFlags](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)' if you haven't yet.
 
 Please review what you have configured in the FastFlag editor (that shows the table list). By default, it is empty. If you have opted to add your own flag configurations, or you otherwise find that it is not empty, it is very likely that something in there is making Roblox unstable. Please remove all of them (using Ctrl+A to highlight all) and see if your issue goes away.
+
+**Again, we only advise you to use the editor if you know what you're doing. Do not use it to blindly paste in massive lists of flags.**
 
 You can back them up beforehand by opening the mods folder, and copying ClientSettings\ClientAppSettings.json somewhere else before you remove them. Afterwards, you can re-import it by opening it in a text editor, copying its contexts, and choosing to "Import JSON" in the editor.
 
