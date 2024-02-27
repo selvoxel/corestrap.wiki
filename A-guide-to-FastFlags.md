@@ -111,7 +111,7 @@ Relevant flag(s): `FStringPartTexturePackTable2022`
 > [!CAUTION]
 > Roblox is likely planning to remove this flag, which will soon make this option unusable. If old textures aren't working for you, try adding the adding the following JSON config in the flag editor:
 > ```json
-> {"FFlagMSRefactor4": "False"}
+> {"FFlagMSRefactor5": "False"}
 > ```
 > This option may soon be removed from a future version of Bloxstrap.
 
