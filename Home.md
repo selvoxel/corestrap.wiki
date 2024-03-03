@@ -5,7 +5,6 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Opening the Bloxstrap menu [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
  - Switching between Roblox and Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
  - Uninstalling Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
- - Using Bloxstrap on Linux [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Using-Bloxstrap-on-Linux)
 
 ## Features
  - Adding custom mods [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods)
