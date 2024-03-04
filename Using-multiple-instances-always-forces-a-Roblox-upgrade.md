@@ -9,10 +9,8 @@ This issue should hopefully be fixed soon in a future version. For now, you can 
 3. Ensure that these two specific settings are configured as follows:
 
 ```json
-{
     "Channel": "LIVE",
     "ChannelChangeMode": 2,
-}
 ```
 
 4. Save and close your text editor.
