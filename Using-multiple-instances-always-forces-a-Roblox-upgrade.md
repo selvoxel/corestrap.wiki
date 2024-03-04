@@ -1,0 +1,16 @@
+If you're encountering this issue, you may also encounter the fact that Bloxstrap doesn't apply any mods or changes to any new instances launched.
+
+This happens due to a collection of oversights in how Bloxstrap works. It happens if the accounts you're launching on are enrolled to different client channels, where a channel change will force an upgrade. Configured mods won't apply since they're supposed to be ignored if Roblox is already running, which it will be if you're launching multiple instances.
+
+This issue should hopefully be fixed soon in a future version. For now, you can temporarily fix it by doing the following:
+
+1. Open Bloxstrap's installation folder at `%localappdata%\Bloxstrap` or wherever you installed it
+2. Edit `Settings.json` in a text editor (just use Notepad if you don't have any)
+3. Ensure that these two specific settings are configured as follows:
+
+```json
+{
+    "Channel": "LIVE",
+    "ChannelChangeMode": 2,
+}
+```
