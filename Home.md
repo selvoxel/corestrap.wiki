@@ -23,6 +23,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Addressing usability problems with Bloxstrap v2.5.4 [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Addressing-usability-problems-with-Bloxstrap-v2.5.4)
  - "Signature does not match!" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Signature-does-not-match!%22-error-when-launching-Roblox)
  - "Access to the path is denied" error when trying to reinstall Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
+ - Using multiple instances always forces a Roblox upgrade [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Using-multiple-instances-always-forces-a-Roblox-upgrade)
 
 ## Developers
  - Integrating Bloxstrap functionality into your game [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
