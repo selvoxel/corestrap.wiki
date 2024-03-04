@@ -14,3 +14,7 @@ This issue should hopefully be fixed soon in a future version. For now, you can 
     "ChannelChangeMode": 2,
 }
 ```
+
+4. Save and close your text editor.
+
+From there, you shouldn't have any more issues with launching multiple instances.
