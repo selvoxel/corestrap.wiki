@@ -121,7 +121,7 @@ If you ever need to parse/modify the string, you don't need to do anything speci
 
 ### The bootstrapper isn't actually that relevant anymore
 
-So, remember when I said earlier that the Roblox ***game client*** is what's registered as the protocol handlers? That wasn't a typo, that's actually how it is - well, how it's recently been. Roblox did this in a effort to cut down on the time spent waiting for the game client to launch, by cutting out the bootstrapper completely from the launch process. Which is pretty clever, I won't deny. Good job client team!
+So, remember when I said earlier that the Roblox ***game client*** is what's registered as the protocol handlers? That wasn't a typo, that's actually how it is - well, how it's recently been. Roblox did this in a effort to cut down on the time spent waiting for the game client to launch, by cutting out the bootstrapper completely from the launch process. Which is pretty clever, I won't deny.
 
 Nonetheless, how the hell does that work? Well, when the game client is launched, it does the version check itself. Actually, it checks against the version number, not the version GUID. If there's an update available, then it launches the bootstrapper so an update can be carried about. 
 
