@@ -1,1 +1,0 @@
-ReShade hasn't worked with Roblox since May of last year. Stop trying to use it.
