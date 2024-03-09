@@ -104,6 +104,8 @@ This is a group-based FastFlag, therefore you must be in a Roblox group for it t
 
 Pro tip: Ctrl + Shift + G + C + N makes for a nice screenshot :D
 
+This option will show a freecam option in the menu. That option isn't supposed to actually work, so just ignore it.
+
 ## Old material textures
 
 Relevant flag(s): `FStringPartTexturePackTable2022`
