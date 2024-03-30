@@ -44,7 +44,7 @@ There's a few potential links to this:
    - MacType - this can be avoided by adding `RobloxPlayerBeta.exe` to MacType's blacklist. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/7d96250c-a365-4faf-b623-b8393be5319f), [2](https://github.com/pizzaboxer/bloxstrap/assets/41478239/462738e2-bcc0-4616-8787-3e5539b05f95))
    - Magic Borderless. [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
 
- - (e) - If you're getting this error dialog, something running in the background is trying to mess with Roblox. The most common case of this is games that use Easy AntiCheat running in the background, like Fortnite.
+ - (e) - If you're getting this error dialog, something running in the background is trying to mess with Roblox. The most common case of this are mutliplayer games running in the background, like Fortnite, as their anticheats interfere with Roblox.
 
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
@@ -59,10 +59,6 @@ There may be some files in your cache that Roblox doesn't like, as [a lot of peo
 The Roblox game client is very well known for not working well with Insider Preview builds of Windows. If you're using one and Roblox isn't working for you, this could very likely be the reason as to why.
 
 To possibly resolve your issue, you would either have to wait for a new build to release and see if the issue is fixed by then, or downgrade to an older build, or just stick to using a stable version of Windows.
-
-> [!IMPORTANT]
->
-> As of February 12th, the newest Windows Insider build is known to be responsible for causing Roblox to not launch. [Microsoft is aware of this](https://answers.microsoft.com/en-us/xbox/forum/all/roblox-doesnt-work-in-windows-11-dev-build/ac83d337-7466-438f-b615-34145df0ed67) and will likely have it fixed by the next insider build.
 
 ## (b) (d) (f) [Bloxstrap only] Your FastFlag configuration is unstable
 
