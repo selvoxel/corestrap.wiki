@@ -17,7 +17,7 @@ If you don't wish to see the ads, you can subscribe to Bloxstrap Premium and con
 
 **Bloxstrap Premium** provides the ability to identify players. If you're playing a game and you get frustrated at a player (they called you a noob, they killed you, etc), you can open the player identifier window and use the information provided to gain the upper hand. 
 
-This feature actually came at the request of our players, as shown below. If you'd like to see more features like this, feel free to suggest them, like this person did!
+This feature actually came at the request of our users, as shown below. If you'd like to see more features like this, feel free to suggest them, like this person did!
 
 ![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/593df9ed-e19a-415e-93cb-8eabec6ce84c)
 
