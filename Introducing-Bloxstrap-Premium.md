@@ -13,26 +13,6 @@ The free version of Bloxstrap will soon incorporate ads to help fund the project
 
 If you don't wish to see the ads, you can subscribe to Bloxstrap Premium and continue to experience Bloxstrap ad-free.
 
-## Player identification
-
-**Bloxstrap Premium** provides the ability to identify players. If you're playing a game and you get frustrated at a player (they called you a noob, they killed you, etc), you can open the player identifier window and use the information provided to gain the upper hand. 
-
-This feature actually came at the request of our users, as shown below. If you'd like to see more features like this, feel free to suggest them, like this person did!
-
-![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/593df9ed-e19a-415e-93cb-8eabec6ce84c)
-
-Here's a sneak preview on what the feature looks like, and how you use it. First, enable the option in the Integrations tab. Activity tracking is required to enable the option.
-
-<img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/9c4bbc47-36d0-4f68-9362-067375eba623" width="640" />
-
-Then, once you've joined a game, find the Bloxstrap Premium icon in the notification area, right-click it, and open the player identifier.
-
-![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/66714ea1-bf8a-4c03-b06d-3d2d8f1ac75e)
-
-From there, the only limit is your imagination.
-
-<img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/3ffe5fe5-05a5-4f23-b896-b38093edb3f5" width="640" />
-
 ## Immersive BloxstrapRPC capabilities
 
 Some of you may be already familiar with [BloxstrapRPC](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game). It's how games can communicate data with Bloxstrap. Currently, it's only used for allowing games to provide detailed rich presence information. Using **Bloxstrap Premium** provides capability extensions to BloxstrapRPC that allows for a greater degree of gameplay immersion.
@@ -64,6 +44,27 @@ Hav you had difficulty reading text when playing Roblox? Maybe you're dyslexic, 
 ![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/39b0b6c4-52f5-4c11-a45f-f6df3797b50f)
 
 When using **Bloxstrap Premium**, this option is always-enabled and cannot be turned off because of how it works.
+
+
+## Player identification
+
+**Bloxstrap Premium** provides the ability to identify players. If you're playing a game and you get frustrated at a player (they called you a noob, they killed you, etc), you can open the player identifier window and use the information provided to gain the upper hand. 
+
+This feature actually came at the request of our users, as shown below. If you'd like to see more features like this, feel free to suggest them, like this person did!
+
+![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/593df9ed-e19a-415e-93cb-8eabec6ce84c)
+
+Here's a sneak preview on what the feature looks like, and how you use it. First, enable the option in the Integrations tab. Activity tracking is required to enable the option.
+
+<img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/9c4bbc47-36d0-4f68-9362-067375eba623" width="640" />
+
+Then, once you've joined a game, find the Bloxstrap Premium icon in the notification area, right-click it, and open the player identifier.
+
+![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/66714ea1-bf8a-4c03-b06d-3d2d8f1ac75e)
+
+From there, the only limit is your imagination.
+
+<img src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/3ffe5fe5-05a5-4f23-b896-b38093edb3f5" width="640" />
 
 ## And more!
 
