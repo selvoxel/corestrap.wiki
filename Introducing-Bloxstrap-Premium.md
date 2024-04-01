@@ -72,4 +72,4 @@ From there, the only limit is your imagination.
 
 This isn't even showing all of what **Bloxstrap Premium** has to offer, as this is merely showcasing a snippet of all of its features. Preorders will be available soon, so keep an eye out!
 
-Special thanks to: echnobas, Skylan, donutowiec, fangthesniper
+Special thanks to: echnobas, Skylan, donutowiec, fangthesniper, cam1494
