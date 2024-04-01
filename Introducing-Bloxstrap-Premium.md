@@ -5,7 +5,7 @@
 
 Introducing **Bloxstrap Premium**, the edition of Bloxstrap that lets you get the most out of Roblox. Priced at £29.99/mo, it will soon be available for preorder. Take a look at the features it has to offer.
 
-## No ads
+## No ads!
 
 The free version of Bloxstrap will soon incorporate ads to help fund the project. What, did you think that my selfless act of spending my own time and providing support for thousands of people, all for free and completely unpaid, would last for much longer? Think again. Here's a look at what Bloxstrap will look like with ads in the next update:
 
