@@ -13,6 +13,18 @@ The free version of Bloxstrap will soon incorporate ads to help fund the project
 
 If you don't wish to see the ads, you can subscribe to Bloxstrap Premium and continue to experience Bloxstrap ad-free.
 
+## Windows Longhorn support
+
+With **Bloxstrap Premium**, you're paying for extra. We've got this far being free, so being paid, there's virtually no limits. That even includes supporting officially-unsupported versions of Windows! While applications are busy dropping support for Windows 7, we have decided to add support for Windows Longhorn.
+
+Porting to Windows Longhorn hasn't yet been finished, however here's a sneak preview of what it looks like so far:
+
+![vmware_oiL2ZBOQlu](https://github.com/pizzaboxer/bloxstrap/assets/41478239/98cec6fe-6c03-4705-802b-4d1a8eeea778)
+
+We're aiming for this to be done by the time Bloxstrap Premium first releases. We'd also like some help in regards to testers, as we can't find many for some reason. If you're eligible for testing, please contact us!
+
+
+
 ## Immersive BloxstrapRPC capabilities
 
 Some of you may be already familiar with [BloxstrapRPC](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game). It's how games can communicate data with Bloxstrap. Currently, it's only used for allowing games to provide detailed rich presence information. Using **Bloxstrap Premium** provides capability extensions to BloxstrapRPC that allows for a greater degree of gameplay immersion.
@@ -26,16 +38,6 @@ BloxstrapRPC.RunApplication(application: string, args: string, flags: any)   -- 
 An example use case of this is in horror games, where the game can control effects on your PC to help maximize tension, suspense, or shock, when suitable.
 
 [See the preview demo of what Immersive BloxstrapRPC capabilities can do.](https://www.youtube.com/watch?v=4MiHTbUHT2U)
-
-## Windows Longhorn support
-
-With **Bloxstrap Premium**, you're paying for extra. We've got this far being free, so being paid, there's virtually no limits. That even includes supporting officially-unsupported versions of Windows! While applications are busy dropping support for Windows 7, we have decided to add support for Windows Longhorn.
-
-Porting to Windows Longhorn hasn't yet been finished, however here's a sneak preview of what it looks like so far:
-
-![vmware_oiL2ZBOQlu](https://github.com/pizzaboxer/bloxstrap/assets/41478239/98cec6fe-6c03-4705-802b-4d1a8eeea778)
-
-We're aiming for this to be done by the time Bloxstrap Premium first releases. We'd also like some help in regards to testers, as we can't find many for some reason. If you're eligible for testing, please contact us!
 
 ## Enhanced text clarity & legibility
 
