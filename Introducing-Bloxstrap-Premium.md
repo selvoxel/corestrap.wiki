@@ -1,4 +1,7 @@
-# <img width="56" alt="premium" src="https://github.com/pizzaboxer/bloxstrap/assets/41478239/595ad5d6-d446-4042-bc6f-da826f216c16"> Bloxstrap Premium
+
+![logo](https://github.com/pizzaboxer/bloxstrap/assets/41478239/210e7732-fefe-4202-8b06-d3cd18b308aa)
+
+----
 
 Introducing **Bloxstrap Premium**, the edition of Bloxstrap that lets you get the most out of Roblox. Priced at £29.99/mo, it will soon be available for preorder. Take a look at the features it has to offer.
 
