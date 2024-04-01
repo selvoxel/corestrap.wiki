@@ -48,7 +48,7 @@ Have you had difficulty reading text when playing Roblox? Maybe you're dyslexic 
 When using **Bloxstrap Premium**, this option is always-enabled and cannot be turned off because of how it works.
 
 
-## Powerful player identification
+## Player identifier
 
 **Bloxstrap Premium** provides the ability to identify players. If you're playing a game and you get frustrated at a player (they called you a noob, they killed you, etc), you can open the player identifier window and use the information provided to gain the upper hand. 
 
