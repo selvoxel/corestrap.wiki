@@ -41,7 +41,7 @@ An example use case of this is in horror games, where the game can control effec
 
 ## Enhanced text clarity & legibility
 
-Hav you had difficulty reading text when playing Roblox? Maybe you're dyslexic, or something. With **Bloxstrap Premium**, you can make the text easier to read.
+Have you had difficulty reading text when playing Roblox? Maybe you're dyslexic or something like that. With **Bloxstrap Premium**, you can make the text easier on your eyes to read.
 
 ![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/39b0b6c4-52f5-4c11-a45f-f6df3797b50f)
 
