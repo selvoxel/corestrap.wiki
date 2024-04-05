@@ -17,4 +17,4 @@ We'd recommend trying both Google's DNS (preferred: `8.8.8.8`, alternate: `8.8.4
 
 Afterwards, flush the DNS cache by opening a Command Prompt window and entering this command: `ipconfig /flushdns`
 
-If it's still not working for you, we recommend you to wait a few days until this issue is globally resolved, or reach out to Roblox support.
+If it's still not working for you, we recommend you to wait a few days until this issue is globally resolved, or reach out to Roblox support (and if you do that, please only describe the use of the original launcher).
