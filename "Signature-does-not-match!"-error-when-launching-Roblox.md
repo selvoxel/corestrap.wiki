@@ -1,5 +1,3 @@
 This is a problem that occurs when Bloxstrap tries to download the files needed for the Roblox game client. However, there's an unknown OS/network-level bug that causes downloads of large files to be corrupted. Therefore, this isn't actually a problem with Bloxstrap, and it [happens with Roblox's official launcher too](https://devforum.roblox.com/search?q=roblox%20closing%20when%20installing). It's just that it's an incredibly rare but unknown bug.
 
 The most common fix for it is simply restarting your computer, and then try and launch Roblox again. It should download the files successfully. If you're still running into problems after that, it'll likely just fix itself soon. Otherwise, you'll just have to stick to the original Roblox launcher, if it even works.
-
-The good news is that we have a fix for this in the next upcoming version for v2.6.0. Will that be coming out anytime soon? I can't really say it will, but just know that it will be fixed eventually.
