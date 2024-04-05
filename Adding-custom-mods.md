@@ -14,7 +14,7 @@ An important thing to keep in mind is that you should disable any mod presets th
 
 If you're looking to mod something yourself, you should browse around Roblox's files and find what can potentially be replaced. To get to Roblox's version folder, just go up one folder from the mods folder, and you'll find it there.
 
-You will very likely need to create new folders in order to represent your file's location within the version folder.
+By default, the mods folder does not have the directory structure of the version folder. So, you will often need to create new folders in order to represent your file's location within the version folder.
 
 ## Locations of interest
 
