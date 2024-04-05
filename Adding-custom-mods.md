@@ -16,7 +16,7 @@ If you're looking to mod something yourself, you should browse around Roblox's f
 
 You will very likely need to create new folders in order to represent your file's location within the version folder.
 
-## Notable locations
+## Locations of interest
 
 - Mouse cursors - located in `content\textures\Cursors\KeyboardMouse\` - will appear invisible if too large, around 64x64 is recommended.
 - Humanoid sounds - located in `content\sounds\`
