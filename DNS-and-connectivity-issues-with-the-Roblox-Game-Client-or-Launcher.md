@@ -13,7 +13,7 @@ Recently, there has been a strange ongoing problem where the Roblox Game Client/
 
 The best advice we can give you is to simply change your DNS servers, but there's a slim chance of it resolving the problem. [Here's a quick and easy guide on how to do it on Windows](https://www.bitdefender.co.uk/consumer/support/answer/88225/). 
 
-We'd recommend trying both Google's DNS (preferred: `8.8.8.8`, alternate: `8.8.4.4`) and CloudFlare DNS (preferred: `1.1.1.1`, alternate: `1.0.0.1`). 
+We'd recommend trying both Google DNS (preferred: `8.8.8.8`, alternate: `8.8.4.4`) and Cloudflare DNS (preferred: `1.1.1.1`, alternate: `1.0.0.1`). 
 
 Afterwards, flush the DNS cache by opening a Command Prompt window and entering this command: `ipconfig /flushdns`
 
