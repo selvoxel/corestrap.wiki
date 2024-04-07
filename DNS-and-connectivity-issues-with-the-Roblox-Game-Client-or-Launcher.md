@@ -9,7 +9,9 @@ Recently, there has been a strange ongoing problem where the Roblox Game Client/
 
 </p>
 
-**This is an issue somewhere on Roblox's side**, or at the very least something relating to Roblox itself. We know this because Bloxstrap itself does similar connectivity checks to the Roblox website whenever it launches, and it can do them just fine. Besides, this issue has been occurring for people who don't use Bloxstrap too [[1]](https://devforum.roblox.com/t/bug-on-macos-preventing-users-from-opening-up-roblox/2911331) [[2]](https://devforum.roblox.com/t/dnsresolve-error/520878/6?u=xtremeguy2256).
+To confirm that this isn't being caused by some antivirus/antimalware messing with Bloxstrap, be sure to [try launching Roblox with the original boostrapper first](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap).
+
+Aside from that, **this is almost certainly an issue somewhere on Roblox's side**, or at the very least something relating to Roblox itself. We know this because Bloxstrap itself does similar connectivity checks to the Roblox website whenever it launches, and it can do them just fine. Besides, this issue has been occurring for people who don't use Bloxstrap too [[1]](https://devforum.roblox.com/t/bug-on-macos-preventing-users-from-opening-up-roblox/2911331) [[2]](https://devforum.roblox.com/t/dnsresolve-error/520878/6?u=xtremeguy2256).
 
 The best advice we can give you is to simply change your DNS servers, but there's a slim chance of it resolving the problem. [Here's a quick and easy guide on how to do it on Windows](https://www.bitdefender.co.uk/consumer/support/answer/88225/). 
 
