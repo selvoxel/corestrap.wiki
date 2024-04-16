@@ -1,10 +1,6 @@
 # <img src="https://github.com/pizzaboxer/bloxstrap/raw/main/Images/Bloxstrap.png" width="48"/> Welcome
 Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstrap and how to use it to its full potential, as well as addressing any common problems or other information.
 
-> [!IMPORTANT]
-> The following page describes a recent ongoing issue and may be relevant to you
-> - DNS and connectivity issues with the Roblox Game Client or Launcher [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/DNS-and-connectivity-issues-with-the-Roblox-Game-Client-or-Launcher)
-
 ## Guides
  - Opening the Bloxstrap menu [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
  - Switching between Roblox and Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
