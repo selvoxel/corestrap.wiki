@@ -24,3 +24,7 @@ Exclusive fullscreen is the alternative form of fullscreen that's enabled throug
 ## 5. If you're using a laptop, check your performance settings
 
 Laptops (especially gaming laptops) will often have measures in place that reduce rendering quality to increase battery life. One of these measures is to globally cap all games at 60 FPS (or even lower). Be sure you're plugged into wall power so that performance is favoured over power consumption. If that still doesn't work, check your system control software, where performance settings are often located. Windows has one, which you can find by searching "Choose a power plan" and selecting "High performance". If that doesn't work, gaming laptops will often have their own control software (e.g. Lenovo laptops have Lenovo Vantage, yours will have something similar), where you can check for settings too.
+
+## 6. If you're using an NVIDIA GPU, check the NVIDIA Control Panel
+
+Your framerate cap may be forced in the NVIDIA Control Panel. You can look for it under 'Manage 3D Settings' and under 'Max Frame Rate'.
