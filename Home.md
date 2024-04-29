@@ -16,6 +16,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Bloxstrap doesn't run when opening it [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - Roblox is still capped to 60 FPS after raising the limiter [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
  - Uploading your Bloxstrap configuration [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uploading-your-Bloxstrap-configuration)
+- "An error occurred trying to start process" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22An-error-occurred-trying-to-start-process%22-error-when-launching-Roblox)
 
 ## Known issues
 
