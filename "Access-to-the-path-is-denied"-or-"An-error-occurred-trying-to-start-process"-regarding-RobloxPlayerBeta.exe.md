@@ -8,6 +8,6 @@ or
 System.UnauthorizedAccessException: Access to the path 'C:\Users\xxxx\AppData\Local\Bloxstrap\Versions\xxxx\RobloxPlayerBeta.exe' is denied.
 ```
 
-Recently, for some unknown reason, certain antiviruses (especially Avast) have began falsely detecting Bloxstrap downloading Roblox as being malicious, resulting in the antivirus not allowing Bloxstrap to launch Roblox.
+Recently, for some unknown reason, certain antiviruses have began falsely detecting Bloxstrap downloading Roblox as being malicious, resulting in the antivirus not allowing Bloxstrap to launch Roblox.
 
 To fix this, you simply need to add Bloxstrap's installation folder as an exception. If you don't know how to do that, look up how to do it for your specific antivirus make.
