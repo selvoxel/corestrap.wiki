@@ -111,4 +111,5 @@ Enabling this will show a freecam option in the menu. That option isn't supposed
 Relevant flag(s): `FStringPartTexturePackTable2022`
 
 > [!CAUTION]
-> As of May 1st 2024, Roblox has inadverently removed the ability to configure this. It does not work anymore.
+> As of May 1st 2024, Roblox has removed the ability to configure this. It does not work anymore.
+> This flag was nullified due to Roblox's recent efforts in refactoring their material system internally.
