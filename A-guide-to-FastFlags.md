@@ -111,12 +111,4 @@ Enabling this will show a freecam option in the menu. That option isn't supposed
 Relevant flag(s): `FStringPartTexturePackTable2022`
 
 > [!CAUTION]
-> Roblox is likely planning to remove this flag, which will soon make this option unusable. If old textures aren't working for you, try adding the adding the following JSON config in the flag editor:
-> ```json
-> {"FFlagMSRefactor5": "False"}
-> ```
-> This option may soon be removed from a future version of Bloxstrap.
-
-Brings back the old material textures that were in use prior to 2022.
-
-[![Materials](https://i.imgur.com/gHQAMzm.jpg)](https://i.imgur.com/gHQAMzm.jpg)
+> As of May 1st 2024, Roblox has inadverently removed the ability to configure this. It does not work anymore.
