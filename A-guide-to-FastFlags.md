@@ -112,4 +112,4 @@ Relevant flag(s): `FStringPartTexturePackTable2022`
 
 > [!CAUTION]
 > As of May 1st 2024, Roblox has removed the ability to configure this. It does not work anymore.
-> This flag was nullified due to Roblox's recent efforts in refactoring their material system internally.
+> This flag was nullified due to Roblox's efforts in refactoring their material system internally.
