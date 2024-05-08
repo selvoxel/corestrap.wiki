@@ -27,6 +27,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 - "Attempted to teleport to a restriced place" error when using multiple instances [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Attempted-to-teleport-to-a-restriced-place%22-error-when-using-multiple-instances)
 - Bloxstrap gets stuck on "Connecting to Roblox..." for too long [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-gets-stuck-on-%22Connecting-to-Roblox...%22-for-too-long)
 - Bloxstrap stops working after renaming the user profile folder [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-stops-working-after-renaming-the-user-profile-folder)
+- "TwemojiMozilla.ttf being used by another process" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TwemojiMozilla.ttf-being-used-by-another-process%22-error-when-launching-Roblox)
 
 ## Developers
  - Integrating Bloxstrap functionality into your game [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
