@@ -6,4 +6,4 @@ For another, it just doesn't really make sense for Bloxstrap to have it? The ori
 
 Additionally, the reality is that most people are just using it to farm stuff in games across multiple accounts, and not for legitimate use cases like I intended. That's pretty big, and I'd rather not be associated with that.
 
-So, be warned. If you depend on this feature in some way, you will need to start using something else. There's a lot of other solutions available to accomplish this if you need.
+So, be warned. If you depend on this feature in some way, you will need to start using something else. There's a lot of other solutions available to accomplish this if you need, Bloxstrap certainly is not the only one, and it'll likely be better for you anyway.
