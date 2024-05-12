@@ -83,3 +83,5 @@ If you've enabled this options in the Mods section of the Bloxstrap Menu, it cou
 ## (c) [Bloxstrap only] You have a custom font configured
 
 If you've opted to use a custom font, try removing it. Roblox won't be compatible with all font files, and in some cases an incompatible font can even stop it from launching entirely. If you're running into this problem, your luck might be better using .otf fonts instead of .ttf fonts.
+
+Also, **be sure that you're actually applying the font correctly!** When you download a font online, it'll likely be in a zip archive that you need to extract first. Valid font files are .ttf or .otf files only. If you don't do this, it will break Roblox. If you're having to change the file browser filter from "Font files" to "All files" when choosing your font, you're doing something wrong.
