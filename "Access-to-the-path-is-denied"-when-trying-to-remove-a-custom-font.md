@@ -1,0 +1,1 @@
+To fix this, open the mods folder, then go to the content\fonts\ folder, find 'CustomFont.ttf', and delete it. Afterwards, reopen the Bloxstrap Menu.
