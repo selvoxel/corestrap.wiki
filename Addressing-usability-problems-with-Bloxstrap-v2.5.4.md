@@ -8,3 +8,4 @@ This should address all the major pain points before you start using it. Ignore 
 3. If you are choosing a preferred lighting technology, keep in mind that you may encounter lighting issues in games. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#preferred-lighting-technology)
 4. The option to use old material textures does not work anymore (same goes with any texture-removing configs). Please do not complain about it not working. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#old-material-textures)
 5. Multi-instance launching will be removed in the next version. Don't depend on it for anything. [(more info)](https://github.com/pizzaboxer/bloxstrap/wiki/Plans-to-remove-multi%E2%80%90instance-launching-from-Bloxstrap)
+6. Enabling the "disable desktop app" mod will result in a crash message being shown every time you try to exit Roblox through the in-game menu. This will be fixed in the next version.
