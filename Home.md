@@ -32,6 +32,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 - "TwemojiMozilla.ttf being used by another process" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TwemojiMozilla.ttf-being-used-by-another-process%22-error-when-launching-Roblox)
 - "Access to the path is denied" when trying to remove a custom font [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-when-trying-to-remove-a-custom-font)
 - Roblox crashes when leaving a game [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-when-leaving-a-game)
+- 403 (Forbidden) error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/403-(Forbidden)-error-when-launching-Roblox)
 
 ## Developers
  - Integrating Bloxstrap functionality into your game [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
