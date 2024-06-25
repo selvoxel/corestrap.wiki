@@ -21,6 +21,7 @@ It's incredibly difficult to have websites like those taken down given they simp
 - Will work on making the installation process/system a lot less terrible
 - Will also be focused around making the user experience a lot less terrible (I currently loathe how accessing the menu is done)
 - Making things more consistent (such as having Roblox install to a fixed path so other applications can easily find it, fixing inconsistent applications of mods)
+- Ironically, better support for multi-instance users in regards to the activity watcher (only one activity watcher will exist for all instances, instead of each instance having its own watcher)
 - Generally just removing a lot of inner jankiness
 
 # Bloxstrap v3.0.0
