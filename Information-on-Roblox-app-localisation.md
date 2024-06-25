@@ -7,3 +7,5 @@ However, Roblox only officially supports some of these languages. Those language
 This may not entirely be the case for all unsupported languages. If Roblox is working on adding support for a language but is not yet ready, you can choose to use it by enabling the "Allow use of unsupported Roblox languages" option under the "Behaviour" tab in the Bloxstrap Menu.
 
 Currently, this is known to only work for Russian.
+
+Keep in mind that these translations are **unfinished and are not ready**. While they may be unfinished and thus inaccurate, they may be better for people who struggle to understand English as easily.
