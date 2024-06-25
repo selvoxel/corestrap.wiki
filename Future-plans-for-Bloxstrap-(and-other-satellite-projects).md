@@ -19,7 +19,7 @@ It's incredibly difficult to have websites like those taken down given they simp
 # Bloxstrap v2.7.0
 - Will be focused around refactoring the entire thing to make the installation process/system a lot less terrible
 - Will also be focused around making the user experience a lot less terrible (I currently loathe how accessing the menu is done)
-- Making things more consistent (such as having Roblox install to a fixed path so other applications can easily find it)
+- Making things more consistent (such as having Roblox install to a fixed path so other applications can easily find it, fixing inconsistent applications of mods)
 - Generally just removing a lot of inner jankiness
 
 # Bloxstrap v3.0.0
