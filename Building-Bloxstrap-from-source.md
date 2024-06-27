@@ -13,7 +13,7 @@ First, download the source repository using either `git clone` or GitHub Desktop
 
 From there, there's two ways to build the source code. If you don't already have Visual Studio installed, it's recommended to just [build with .NET CLI](#build-with-net-cli).
 
-Note that these instructions are for building a release binary. Otherwise, you can just use Visual Studio's debugging tools.
+Note that these instructions are for building a release binary. Otherwise, you can just use the Visual Studio debugger.
 
 ## Build with Visual Studio
 
