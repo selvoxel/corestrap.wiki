@@ -22,17 +22,10 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 ## Known issues
 
- - Addressing usability problems with Bloxstrap v2.5.4 [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Addressing-usability-problems-with-Bloxstrap-v2.5.4)
  - "Access to the path is denied" error when trying to reinstall Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
  - "Signature does not match!" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Signature-does-not-match!%22-error-when-launching-Roblox)
- - Launching from different accounts always forces a Roblox upgrade [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Launching-from-different-accounts-always-forces-a-Roblox-upgrade)
-- "Attempted to teleport to a restriced place" error when using multiple instances [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Attempted-to-teleport-to-a-restriced-place%22-error-when-using-multiple-instances)
-- Bloxstrap gets stuck on "Connecting to Roblox..." for too long [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-gets-stuck-on-%22Connecting-to-Roblox...%22-for-too-long)
 - Bloxstrap stops working after renaming the user profile folder [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-stops-working-after-renaming-the-user-profile-folder)
 - "TwemojiMozilla.ttf being used by another process" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TwemojiMozilla.ttf-being-used-by-another-process%22-error-when-launching-Roblox)
-- "Access to the path is denied" when trying to remove a custom font [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-when-trying-to-remove-a-custom-font)
-- Roblox crashes when leaving a game [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-when-leaving-a-game)
-- 403 (Forbidden) error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/403-(Forbidden)-error-when-launching-Roblox)
 
 ## Developers
  - Integrating Bloxstrap functionality into your game [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
