@@ -77,6 +77,7 @@ A game can only be configured to use one technology. Developers will often choos
 > ```json
 > {
 >     "FFlagEnableInGameMenuChromeABTest2": "False",
+>     "FFlagEnableInGameMenuChromeABTest3": "False",
 >     "FFlagEnableReportAbuseMenuRoactABTest2": "False"
 > }
 > ```
