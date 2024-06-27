@@ -1,6 +1,6 @@
 ## 1. Check your Discord privacy settings
 
-Rich Presence only shows if you enable sharing of your detectd activities. Ensure that it is enabled.
+Rich Presence only shows if you enable sharing of your detected activities. Ensure that it is enabled.
 
 ![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/b327fde0-dde2-449e-9657-057f58ac8c72)
 
