@@ -19,4 +19,4 @@ If you are using Vencord, check your plugins and ensure that you do not have the
 
 ## Still not working?
 
-If rich presence still is not working, then [please open an issue](https://github.com/pizzaboxer/bloxstrap/issues).
+If Rich Presence still is not working, then [please open an issue](https://github.com/pizzaboxer/bloxstrap/issues).
