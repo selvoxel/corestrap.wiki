@@ -20,11 +20,10 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Uploading your Bloxstrap configuration [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uploading-your-Bloxstrap-configuration)
 - "Access to the path is denied" or "An error occurred trying to start process" regarding RobloxPlayerBeta.exe [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-or-%22An-error-occurred-trying-to-start-process%22-regarding-RobloxPlayerBeta.exe)
 - Why it's not reasonably possible for you to be banned by Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Why-it's-not-reasonably-possible-for-you-to-be-banned-by-Bloxstrap)
+- Bloxstrap is unable to download Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-is-unable-to-download-Roblox)
 
 ## Known issues
-
  - "Access to the path is denied" error when trying to reinstall Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
- - Bloxstrap is unable to download Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-is-unable-to-download-Roblox)
 - Bloxstrap stops working after renaming the user profile folder [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-stops-working-after-renaming-the-user-profile-folder)
 - "TwemojiMozilla.ttf being used by another process" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TwemojiMozilla.ttf-being-used-by-another-process%22-error-when-launching-Roblox)
 
