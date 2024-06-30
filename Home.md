@@ -6,7 +6,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Switching between Roblox and Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
  - Uninstalling Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
 
-## Features
+## Feature Documentation
  - Adding custom mods [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods)
  - A guide to FastFlags [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
  - What is activity tracking? [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F)
