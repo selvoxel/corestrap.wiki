@@ -3,7 +3,7 @@ You have just been automatically upgraded to Bloxstrap v2.7.0. Here's what's new
 Sorry about the dumpster fire that was v2.6, I had to rush the release of that on short notice, with no time for testing. It was a rough couple of weeks but things have cleared up now.
 
 ## Additions
-- Localization has been fully implemented, finally! By default it follows your system language, but you can manually choose one in the Bloxstrap Menu's appearance tab too. Massive thanks to all the translators who contributed.
+- Localization has been fully implemented, finally! By default it follows your system language, but you can manually choose one in the Bloxstrap Menu's appearance tab too. [Massive thank you to all the translators who contributed!](https://github.com/pizzaboxer/bloxstrap/assets/41478239/e1f71249-f8f9-4edb-9fa4-b21c604f735c)
 - In the flag editor, the JSON import utility now allows you to easily import from a file
 - Added the ability to easily disable the configuration of any Fast Flags (intended for troubleshooting purposes)
 - Added the ability to [use unsupported Roblox app languages](https://github.com/pizzaboxer/bloxstrap/wiki/Information-on-Roblox-app-localisation)
