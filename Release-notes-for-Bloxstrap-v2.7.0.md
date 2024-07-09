@@ -26,6 +26,7 @@ Hello! Sorry about the dumpster fire that was v2.6, I had to rush the release of
 - Fixed performance bug with the activity tracker (which was also contributing to the above issue)
 - Fixed bug with installation erroring if the given path had a lowercase drive letter (thank you @cryolithic!)
 - Fixed BloxstrapRPC not working under certain foreign system locales
+- Fixed bug with JSON exporter in the flag editor erroring when copying to the clipboard
 - Fully implemented flag editor validation, as I didn't do it properly last time, now validating flag types and values too.
 - Added handler for if a log file cannot be written (#2135)
 
