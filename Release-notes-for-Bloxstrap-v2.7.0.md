@@ -21,7 +21,6 @@ Hello! Sorry about the dumpster fire that was v2.6, I had to rush the release of
 - Scroll bars in the Bloxstrap Menu are now always shown
 
 ## Bug fixes
-- Fixed improper handling of connectivity errors, now showing a proper error message if the startup check fails
 - Fixed inconsistent handling of desktop app closing for "Don't exit to desktop app" integration
 - Fixed performance bug with the activity tracker (which was also contributing to the above issue)
 - Fixed bug with installation erroring if the given path had a lowercase drive letter (thank you @cryolithic!)
