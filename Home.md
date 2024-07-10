@@ -10,6 +10,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Adding custom mods [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods)
  - A guide to FastFlags [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
  - What is activity tracking? [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F)
+ - Information on Roblox app localisation [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Information-on-Roblox-app-localisation)
 
 ## Help and Information
  - Roblox crashes or does not launch [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
