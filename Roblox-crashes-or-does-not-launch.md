@@ -23,7 +23,6 @@ Identify which type of issue you're having, then navigate to a topic which descr
 - **(a) (b)** You're using an Insider Preview build of Windows [(→)](#a-b-youre-using-an-insider-preview-build-of-windows)
 - **(b) (d) (f)** [Bloxstrap only] Your FastFlag configuration is unstable [(→)](#b-d-f-bloxstrap-only-your-fastflag-configuration-is-unstable)
 - **(d)** [Bloxstrap only] Your configured framerate limit is causing issues [(→)](#d-bloxstrap-only-your-configured-framerate-limit-is-causing-issues)
-- **(d)** [Bloxstrap only] You have opted to disable the desktop app [(→)](#d-bloxstrap-only-you-have-opted-to-disable-the-desktop-app)
 - **(c)** [Bloxstrap only] You have a custom font configured [(→)](#c-bloxstrap-only-you-have-a-custom-font-configured)
 
 ---
@@ -77,12 +76,6 @@ You can back them up beforehand by opening the mods folder, and copying ClientSe
 
 If Roblox is crashing when you're teleporting between games/servers, it could be [because of the framerate limit flag](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit). This is an incredibly rare issue, but it can happen. If you're encountering this, try setting your framerate limit to zero to effectively revert it to defaults. You'll unfortunately just have to stick with not uncapping your FPS if it happens to be the case.
 
-## (d) [Bloxstrap only] You have opted to disable the desktop app
-
-If you've enabled this options in the Mods section of the Bloxstrap Menu, it could be causing your crashing issues. The way we currently handle desktop app disabling is a little weird, and we do plan on making it a lot less terrible. Try disabling the option if you have it enabled.
-
 ## (c) [Bloxstrap only] You have a custom font configured
 
 If you've opted to use a custom font, try removing it. Roblox won't be compatible with all font files, and in some cases an incompatible font can even stop it from launching entirely. If you're running into this problem, your luck might be better using .otf fonts instead of .ttf fonts.
-
-Also, **be sure that you're actually applying the font correctly!** When you download a font online, it'll likely be in a zip archive that you need to extract first. Valid font files are .ttf or .otf files only. If you don't do this, it will break Roblox. If you're having to change the file browser filter from "Font files" to "All files" when choosing your font, you're doing something wrong.
