@@ -72,21 +72,15 @@ A game can only be configured to use one technology. Developers will often choos
 
 ## Escape menu version
 
-> [!IMPORTANT]
-> Roblox has started rolling out the [new Chrome UI](https://i.imgur.com/SFDD0iZ.png) for a select percentage of the userbase. If you have this new UI, the the Version 4 menu will be force enabled no matter what you choose to use. To get rid of it, import this JSON config into the flag editor:
-> ```json
-> {
->     "FFlagEnableInGameMenuChromeABTest2": "False",
->     "FFlagEnableInGameMenuChromeABTest3": "False",
->     "FFlagEnableReportAbuseMenuRoactABTest2": "False"
-> }
-> ```
-
 Relevant flag(s): `FFlagDisableNewIGMinDUA`, `FFlagEnableInGameMenuControls`
 
 Fairly self explanatory. Also, if you're wondering, here's what they all look like.
 
 [![Menu](https://i.imgur.com/b3lwIW1.png)](https://i.imgur.com/b3lwIW1.png)
+
+The difference between the old and new UI (called the Chrome UI) for V4 looks like this:
+
+[![](https://i.imgur.com/SFDD0iZ.png)](https://i.imgur.com/SFDD0iZ.png)
 
 Keep in mind that Roblox does not maintain any menu versions older than 2023 anymore, so some of the buttons and controls may not work properly. Minor visual or usability problems with them are to be expected.
 
