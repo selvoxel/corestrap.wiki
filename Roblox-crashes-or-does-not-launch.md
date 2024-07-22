@@ -44,7 +44,7 @@ There's a few potential links to this:
    - Magic Borderless. [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
    - Stardock WindowBlinds. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/70be6218-c872-4809-83be-de76607de43c), [2](https://github.com/pizzaboxer/bloxstrap/issues/635#issuecomment-2156171693))
 
- - (e) - If you're getting this error dialog, something running in the background is trying to mess with Roblox. The most common case of this are mutliplayer games running in the background, like Fortnite, as their anticheats interfere with Roblox.
+ - (e) - If you're getting this error dialog, something running in the background is trying to mess with Roblox. The most common case of this are multiplayer games running in the background, like Fortnite, as their anticheats interfere with Roblox.
 
 It's a good idea to briefly examine any utility programs you have installed that are running in the background. If you find any, make sure they're not running and see if anything changes.
 
