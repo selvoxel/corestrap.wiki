@@ -40,11 +40,9 @@ This preset fixes the problem of Roblox's rendering quality decreasing when your
 
 Relevant flag(s): `DFIntTaskSchedulerTargetFps`
 
-By default, Roblox's frame rendering rate is capped to 60 FPS. This flag allows you to change that cap.
+This flag allows you to change the FPS cap to a specific value that Roblox may not let you be able to choose with the built-in capper.
 
-Setting it to zero will effectively disable the use of the option, and the standard 60 FPS cap will apply.
-
-Bloxstrap will automatically configure it so it's adjusted to the fastest display you have. Ideally, you do not need to change it unless you want to disable it as described above.
+Setting it to zero will effectively disable the use of the option, and the standard built-in capper will apply.
 
 > [!CAUTION]
 > This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, including but not limited to: 
@@ -54,8 +52,6 @@ Bloxstrap will automatically configure it so it's adjusted to the fastest displa
 > It doesn't happen for everyone, but at least check if it happens for you.
 > 
 > Besides, some games may use your framerate for carefully timing stuff, which raising this higher than 60 can affect.
->
-> For these reasons, ignore the subtext in the menu, this ideally shouldn't be set to anything higher than 240.
 >
 > If you encounter any issues, set the framerate limit as 0 to set it back to defaults, and see if your issues are resolved.
 
