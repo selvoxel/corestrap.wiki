@@ -1,3 +1,0 @@
-If you're using Bloxstrap to launch multiple Roblox instances, you'll likely encounter this error on any instance except the first that tries to teleport to another server.
-
-It doesn't happen to everyone, but this is a known issue regarding account authentication. If you're having this issue, it's recommended to simply use [Roblox Account Manager](https://github.com/ic3w0lf22/Roblox-Account-Manager) for now, as it handles authentication differently in a way that works.
