@@ -11,5 +11,3 @@ Furthermore, Roblox staff themselves understand this and have actually clarified
 https://devforum.roblox.com/t/welcoming-byfron-to-roblox/2018233/693?u=xtremeguy2256
 
 If you were banned from Roblox under the presumption of using exploits, it is certain to say that it was not because of Bloxstrap.
-
-![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/f0b565bc-bd7c-42d5-b6cb-afdd975ae008)
