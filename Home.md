@@ -23,6 +23,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 - Why it's not reasonably possible for you to be banned by Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Why-it's-not-reasonably-possible-for-you-to-be-banned-by-Bloxstrap)
 - Bloxstrap is unable to download Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-is-unable-to-download-Roblox)
 - "TaskCanceledException" when Bloxstrap launches [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TaskCanceledException%22-when-Bloxstrap-launches)
+- 403 (Forbidden) error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/403-(Forbidden)-error-when-launching-Roblox)
 
 ## Known issues
  - "Access to the path is denied" error when trying to reinstall Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
