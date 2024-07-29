@@ -32,7 +32,7 @@ Identify which type of issue you're having, then navigate to a topic which descr
 There's a few potential links to this:
 
  - (a) (b) - If Roblox just generally isn't opening, then it's likely that Hyperion is detecting what it thinks is a cheat. Known cases include:
-   - GPU tweaking tools, specifically RTSS or MSI Afterburner - this can be avoided by making sure they are not active when launching Roblox. They can be reopened after Roblox launches.
+   - GPU tweaking tools, specifically RivaTuner or MSI Afterburner - this can be avoided by making sure they are not active when launching Roblox. They can be reopened after Roblox launches.
    - Bad input devices/drivers - make sure that you have no other input devices (game controllers, [steering wheels](https://devforum.roblox.com/t/logitech-g923-crashes-roblox-upon-boot/2764057), etc) connected.
 
  - (d) - If Roblox is crashing _**around one minute after launching**_, then it's likely that Hyperion is suspicious of something, and self-crashes after some period of time. This only happens if:
