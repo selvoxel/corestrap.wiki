@@ -1,10 +1,20 @@
-This is directly addressing the banwave that occurred on May 9th 2024.
+This page directly addresses what happens in the event of banwaves, where Roblox collects detection vectors from users overtime, and then by surprise, wait and take action against every user who's been detected, all at once. This happens every month or so, rinse and repeat.
 
-Whenever Roblox does banwaves, they specifically target people who use exploiting software. Roblox detects people who use exploit software because they work by messing around with the Roblox game client while it's running, attaching to it and modifying memory. That is what they are detecting.
+Roblox does this in order to specifically combat exploiters and cheaters on the platform. They only have reason to target just that specific group of people, for obvious reasons.
 
-Bloxstrap doesn't do any of that. It does not touch Roblox ***at all*** while it is running. There is nothing for Roblox to detect. Activity tracking works by simply tracing Roblox's log file that it writes to while it's running. It's done 100% externally and is stupidly simple. All Bloxstrap does is make it easier to configure Roblox in ways not officially intended, but are naturally/officially available, to allow you to do useful things. That is all, nothing more.
+There's a really unfortunate ambiguation here: People that have been hit by a banwave will receive this moderation note, or something like it:
 
-Furthermore, Roblox staff themselves understand this and have actually clarified this, similarly stating there is no reason for Bloxstrap to be detected.
+![image](https://github.com/user-attachments/assets/d6d28e15-f2fd-4b08-9d75-7a3d0f745e01)
+
+When they say "third-party software to modify the client", they mean tampering with the Roblox Player process/executable. In other words, in the manner that exploits and cheats do. That's just how they formally describe it. It is a painfully vague message, but it is ***not*** referring to Bloxstrap or applications like it.
+
+Exploits "modify" the client by attaching to the Roblox Player process and invasively screwing around in its memory space, etc. ***This activity is what Roblox is looking for when they ban you, and Bloxstrap does not do it at all.***
+
+Bloxstrap can "modify" the client by just making it easier to replace local content files, for stuff like custom textures and sounds, etc. For clarity, the Fast Flag system is an official part of the client, and all flags are officially defined by Roblox. We just make it easier to use for us enthusiast players, and you cannot be banned for using it like this. [Read more about that here.](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
+
+Sure, you can both call them "modifying the client", but they are two completely different things. Bloxstrap does not at all do anything to the client that can get you banned. Roblox is not out to hunt down people who wanted to change their death sound or whatever.
+
+Furthermore, Roblox staff themselves understand this and have clarified this, similarly stating there is no reason for Bloxstrap to get you banned.
 
 ![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/60a36c4a-f389-4294-a1fb-8c55d4c57ff9)
 
