@@ -6,7 +6,7 @@ There's a really unfortunate ambiguation here. People that have been hit by a ba
 
 ![image](https://github.com/user-attachments/assets/d6d28e15-f2fd-4b08-9d75-7a3d0f745e01)
 
-When they say "third-party software to modify the client", they mean tampering with the Roblox Player process/executable. In other words, in the manner that exploits and cheats do. That's just how they formally describe it. It is a painfully vague message, but it is ***not*** referring to Bloxstrap or applications like it.
+When they say "third-party software to modify the client", they mean tampering with the Roblox Player process/executable. In other words, in the manner that exploits and cheats do. This is just how they formally describe it. It is a painfully vague message, but it is ***not*** referring to Bloxstrap or applications like it.
 
 Exploits "modify" the client by attaching to the Roblox Player process and invasively screwing around in its memory space, etc. ***This activity is what Roblox is looking for when they ban you, which Bloxstrap does not at all do.***
 
