@@ -2,7 +2,7 @@ This page directly addresses what happens in the event of banwaves, where Roblox
 
 Roblox does this in order to specifically combat exploiters and cheaters on the platform. They only have reason to target just that specific group of people, for obvious reasons.
 
-There's a really unfortunate ambiguation here: People that have been hit by a banwave will receive this moderation note, or something like it:
+There's a really unfortunate ambiguation here. People that have been hit by a banwave will receive this moderation note, or something like it:
 
 ![image](https://github.com/user-attachments/assets/d6d28e15-f2fd-4b08-9d75-7a3d0f745e01)
 
