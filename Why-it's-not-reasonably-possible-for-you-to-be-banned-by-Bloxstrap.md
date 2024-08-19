@@ -20,8 +20,8 @@ Furthermore, Roblox staff themselves understand this and have clarified this, si
 
 https://devforum.roblox.com/t/welcoming-byfron-to-roblox/2018233/693?u=xtremeguy2256
 
-If you were banned from Roblox under the presumption of using exploits, it is certain to say that it was not because of Bloxstrap.
+If you were banned from Roblox under the presumption of using exploits, it is certain to say that it was not because of Bloxstrap. Without fail, any person who comes to me claiming that Bloxstrap got them banned also happens to take an interest in exploit software.
 
-![image](https://github.com/user-attachments/assets/3cf3c01d-b572-46a0-bb9a-32fb849a325d)
+![image](https://github.com/user-attachments/assets/345c29dd-dd4d-408e-944d-eeef4693b92e)
 
-Don't be this guy.
+Don't be stupid.
