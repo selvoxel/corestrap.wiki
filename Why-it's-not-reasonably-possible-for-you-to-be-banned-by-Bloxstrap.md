@@ -8,7 +8,7 @@ There's a really unfortunate ambiguation here: People that have been hit by a ba
 
 When they say "third-party software to modify the client", they mean tampering with the Roblox Player process/executable. In other words, in the manner that exploits and cheats do. That's just how they formally describe it. It is a painfully vague message, but it is ***not*** referring to Bloxstrap or applications like it.
 
-Exploits "modify" the client by attaching to the Roblox Player process and invasively screwing around in its memory space, etc. ***This activity is what Roblox is looking for when they ban you, and Bloxstrap does not do it at all.***
+Exploits "modify" the client by attaching to the Roblox Player process and invasively screwing around in its memory space, etc. ***This activity is what Roblox is looking for when they ban you, which Bloxstrap does not at all do.***
 
 Bloxstrap can "modify" the client by just making it easier to replace local content files, for stuff like custom textures and sounds, etc. For clarity, the Fast Flag system is an official part of the client, and all flags are officially defined by Roblox. We just make it easier to use for us enthusiast players, and you cannot be banned for using it like this. [Read more about that here.](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
 
