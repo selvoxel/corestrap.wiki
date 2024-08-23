@@ -1,6 +1,6 @@
 If you're one of those people who are looking to get the highest framerate that you can, you may find that you can't go any higher than 240 FPS. This is Roblox capping the FPS at 240 FPS specifically, and you may also notice that Roblox's built-in framerate cap configurer has 240 FPS as the highest option. They do have a reason for doing this, and it's not completely arbitrary. 
 
-Roblox internally makes use of a task scheduler to govern the handling of constant real-time operations. This includes physics simulation, input handling, and network send/receive (i.e. replication). You can read more about that [here on the Creator Hub docs](https://create.roblox.com/docs/studio/microprofiler/task-scheduler#scheduler-priority).
+To govern the handling of constantly updating real-time operations, Roblox internally makes use of a task scheduler to handle how these operations run. It's responsible for handling the rate at which they run. This includes physics simulation, input handling, and network send/receive (i.e. replication). You can read more about that [here on the Creator Hub docs](https://create.roblox.com/docs/studio/microprofiler/task-scheduler#scheduler-priority).
 
 The rate at which all task scheduler jobs (except for physics simulation) run at is tied to your rendering framerate. Up until early 2024, the task scheduler was designed to target a maximum step rate of 60 Hz, therefore allowing a maximum rendering framerate of 60 FPS. Physics simulation runs at a constant rate of 240 Hz, independent of framerate.
 
