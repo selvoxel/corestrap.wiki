@@ -13,18 +13,25 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Information on Roblox app localisation [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Information-on-Roblox-app-localisation)
 
 ## Help and Information
+ - Uploading your Bloxstrap configuration [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uploading-your-Bloxstrap-configuration)
 - Why it's not reasonably possible for you to be banned by Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Why-it's-not-reasonably-possible-for-you-to-be-banned-by-Bloxstrap)
+- Why you can't (or shouldn't) go faster than 240 FPS [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Why-you-can't-(or-shouldn't)-go-faster-than-240-FPS)
+
+### Roblox Issues
  - Roblox crashes or does not launch [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
+ - Roblox is still capped to 60 FPS after raising the limiter [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
+
+### Bloxstrap Issues
  - Bloxstrap doesn't run when opening it [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - Bloxstrap doesn't launch with Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-launch-with-Roblox)
- - Roblox is still capped to 60 FPS after raising the limiter [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
  - Discord Rich Presence does not work [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Discord-Rich-Presence-does-not-work)
- - Uploading your Bloxstrap configuration [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uploading-your-Bloxstrap-configuration)
-- "Access to the path is denied" or "An error occurred trying to start process" regarding RobloxPlayerBeta.exe [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-or-%22An-error-occurred-trying-to-start-process%22-regarding-RobloxPlayerBeta.exe)
-- Bloxstrap is unable to download Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-is-unable-to-download-Roblox)
-- "TaskCanceledException" when Bloxstrap launches [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TaskCanceledException%22-when-Bloxstrap-launches)
-- 403 (Forbidden) error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/403-(Forbidden)-error-when-launching-Roblox)
-- "InvalidOperationException" when trying to open Roblox's log file [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22InvalidOperationException%22-when-trying-to-open-Roblox's-log-file)
+
+### Bloxstrap Exceptions
+ - "Access to the path is denied" or "An error occurred trying to start process" regarding RobloxPlayerBeta.exe [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-or-%22An-error-occurred-trying-to-start-process%22-regarding-RobloxPlayerBeta.exe)
+ - Bloxstrap is unable to download Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-is-unable-to-download-Roblox)
+ - "TaskCanceledException" when Bloxstrap launches [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TaskCanceledException%22-when-Bloxstrap-launches)
+ - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/403-(Forbidden)-error-when-launching-Roblox)
+ - "InvalidOperationException" when trying to open Roblox's log file [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22InvalidOperationException%22-when-trying-to-open-Roblox's-log-file)
 
 ## Known issues
  - "Access to the path is denied" error when trying to reinstall Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
