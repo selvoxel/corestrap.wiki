@@ -12,4 +12,4 @@ For example, back when Roblox was locked to 60 FPS and did not allow going any h
 
 With Roblox now ensuring support for task scheduler rates up to 240 Hz, that shouldn't be a problem anymore. However, similar issues can occur again if you try to push your framerate faster than 240 FPS.
 
-As to why they chose 240 Hz as the new limit, it was probably because they didn't think it was necessary to allow for framerates faster than the physics step rate. Can't say for certain though.
+As to why they chose 240 Hz as the new limit, it was probably because they didn't think there was much point for the framerate to exceed the physics step rate. Can't say for certain though.
