@@ -10,6 +10,6 @@ A problem is that Roblox needs to ensure the task scheduler and its tasks to be 
 
 For example, back when Roblox was locked to 60 FPS and did not allow going any higher than that by default, some people unlocking their FPS with Bloxstrap or rbxfpsunlocker faced issues relating to increased ping (e.g. [#1149](https://github.com/pizzaboxer/bloxstrap/issues/1149)). This happens because, as mentioned before, all task scheduler tasks (except for physics) are tied to the framerate. That includes network send/receive operations. It couldn't handle going faster than 60 Hz under some circumstances, and resulted in ping skyrocketing for some users. Granted, it was rare, but it did happen. 
 
-With Roblox now ensuring support for task scheduler rates up to 240 Hz, that shouldn't be a problem anymore. However, similar issues can occur again if you try to push your framerate faster than 240 FPS.
+With Roblox now ensuring support for task scheduler rates up to 240 Hz, that shouldn't be a problem anymore. However, similar issues can occur again if you try to push your framerate faster than 240 FPS. You can, but things aren't guaranteed to work correctly beyond it.
 
 As to why they chose 240 as the new limit, it was probably because they didn't think there was much point for the framerate to exceed the physics step rate. Can't say for certain though.
