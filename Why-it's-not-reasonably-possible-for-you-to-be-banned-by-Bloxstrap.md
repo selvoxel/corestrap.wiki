@@ -20,6 +20,8 @@ Furthermore, Roblox staff themselves understand this and have clarified this, si
 
 https://devforum.roblox.com/t/welcoming-byfron-to-roblox/2018233/693?u=xtremeguy2256
 
+Some exploits did use older versions of Bloxstrap to temporarily downgrade Roblox and make it possible for exploits to still work momentarily after a Roblox update. We have no business with them, and we don't intend on providing functionality to facilitate cheating. Besides, you wouldn't have been banned because Bloxstrap downgraded Roblox, you would've been banned because you ran a script executor afterwards.
+
 If you were banned from Roblox under the presumption of using exploits, it is certain to say that it was not because of Bloxstrap. Without fail, any person who comes to me claiming that Bloxstrap got them banned also happens to take an interest in exploit software.
 
 ![image](https://github.com/user-attachments/assets/345c29dd-dd4d-408e-944d-eeef4693b92e)
