@@ -13,6 +13,8 @@ We interact with **Roblox** for:
 
 We may interact with either **Amazon Web Services**, **Akamai**, or **Cachefly** for downloading the Roblox Game Client.
 
+We may interact with **Microsoft** for downloading the WebView2 runtime, if you choose to install it when prompted.
+
 We interact with **ipinfo.io** for providing you with a rough identification of your server's geographical location via its IP address. The only data we send to them is the IP address of the Roblox game server you're connected to. This only applies if you have enabled the option to use activity tracking.
 
 
