@@ -1,4 +1,4 @@
-This privacy policy outlines what data Bloxstrap may collect, what services it exchanges this data with, why these services are used, and how they are used.
+This privacy policy outlines what data Bloxstrap may collect, what services it uses and may exchange this data with, why these services are used, and how they are used.
 
 We do not collect any personally-identifiable or otherwise sensitive information, and all usage stated here is essential to the function of Bloxstrap and its features.
 
