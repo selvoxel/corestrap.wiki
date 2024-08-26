@@ -1,6 +1,8 @@
 # <img src="https://github.com/pizzaboxer/bloxstrap/raw/main/Images/Bloxstrap.png" width="48"/> Welcome
 Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstrap and how to use it to its full potential, as well as addressing any common problems or other information.
 
+- Privacy Policy [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Privacy-Policy)
+
 ## Guides
  - Opening the Bloxstrap menu [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
  - Switching between Roblox and Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
