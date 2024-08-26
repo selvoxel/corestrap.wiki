@@ -8,8 +8,8 @@ We interact with **GitHub** for:
 
 We interact with **Roblox** for:
 - Obtaining bootstrapper behaviour settings
-- Obtaining information about the game you're playing for Discord rich presence
 - Checking for updates to the Roblox Game Client
+- Obtaining information about the game you're playing for Discord rich presence
 
 We may interact with either **Amazon Web Services**, **Akamai**, or **Cachefly** for downloading the Roblox Game Client.
 
