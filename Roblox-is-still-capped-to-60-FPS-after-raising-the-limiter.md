@@ -1,4 +1,4 @@
-If you have your framerate limit set to something higher than 60 FPS in the Bloxstrap menu, but you're still capped at 60 FPS, there are several reasons for why it could be happening. Every possible problem or circumstance is covered here, so just take every step into account and you'll be fine.
+If you have your framerate limit set to something higher than 60 FPS in Roblox or the Bloxstrap Menu, but you're still capped at 60 FPS, there are several reasons for why it could be happening.
 
 If you're capped to 240 FPS, see [Why you can't (or shouldn't) go faster than 240 FPS](https://github.com/pizzaboxer/bloxstrap/wiki/Why-you-can't-(or-shouldn't)-go-faster-than-240-FPS).
 
