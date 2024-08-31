@@ -31,7 +31,6 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Discord Rich Presence does not work [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Discord-Rich-Presence-does-not-work)
 
 ### Bloxstrap Exceptions
- - "Access to the path is denied" or "An error occurred trying to start process" regarding RobloxPlayerBeta.exe [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-or-%22An-error-occurred-trying-to-start-process%22-regarding-RobloxPlayerBeta.exe)
  - "TaskCanceledException" when Bloxstrap launches [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TaskCanceledException%22-when-Bloxstrap-launches)
  - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/403-(Forbidden)-error-when-launching-Roblox)
  - "InvalidOperationException" when trying to open Roblox's log file [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22InvalidOperationException%22-when-trying-to-open-Roblox's-log-file)
@@ -40,6 +39,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - "Access to the path is denied" error when trying to reinstall Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
 - Bloxstrap stops working after renaming the user profile folder [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-stops-working-after-renaming-the-user-profile-folder)
 - "TwemojiMozilla.ttf being used by another process" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TwemojiMozilla.ttf-being-used-by-another-process%22-error-when-launching-Roblox)
+ - "Access to the path is denied" or "An error occurred trying to start process" regarding RobloxPlayerBeta.exe [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-or-%22An-error-occurred-trying-to-start-process%22-regarding-RobloxPlayerBeta.exe)
 
 ## Developers
  - Integrating Bloxstrap functionality into your game [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game)
