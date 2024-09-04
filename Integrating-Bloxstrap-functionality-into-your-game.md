@@ -36,34 +36,34 @@ BloxstrapRPC.SetRichPresence({
 })
 ```
 
-## Module exports
+## SDK Documentation
 
 ### Types
-```rust
-RichPresence {
-	details:     string?,
-	state:       string?,
-	timeStart:   number?,
-	timeEnd:     number?,
-	smallImage:  RichPresenceImage?,
-	largeImage:  RichPresenceImage?
-}
 
-RichPresenceImage {
-	assetId:     number?,
-	hoverText:   string?,
-	clear:       boolean?,
-	reset:       boolean?
-}
+#### RichPresence
+```yaml
+details:     string?
+state:       string?
+timeStart:   number?
+timeEnd:     number?
+smallImage:  RichPresenceImage?
+largeImage:  RichPresenceImage?
+```
+
+#### RichPresenceImage
+```yaml
+assetId:    number?
+hoverText:  string?
+clear:      boolean?
+reset:      boolean?
 ```
 
 ### Functions
-```lua
-SendMessage(command: string, data: any)   -- Used for sending an RPC message. Avoid using this, as every command available will have a dedicated function for it.
-SetRichPresence(data: RichPresence)       -- Used for configuring the user's Discord rich presence activity.
-```
 
-## Additional information
+```lua
+SetRichPresence(data: RichPresence)
+```
+Used for configuring the user's Discord rich presence activity.
 
 When it comes to structuring a RichPresence type, here's what to keep in mind.
 
