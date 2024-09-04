@@ -75,7 +75,7 @@ When it comes to structuring a RichPresence type, here's what to keep in mind.
 - For erasing fields:
   - string property types can be set as a blank string.
   - number property types can be set as zero.
-  - RichPresenceImage property types can have their 'clear' property set to true.
+  - RichPresenceImage property types can have their 'clear' property set to true. (you will need to reset it to have it show again)
 - For reverting fields to their defaults:
   - string property types can be set as `"<reset>"`.
   - RichPresenceImage property types can have their 'reset' property set to true.
