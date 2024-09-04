@@ -21,6 +21,7 @@ Identify which type of issue you're having, then navigate to a topic which descr
 - **(a) (b) (d) (e)** Software running on your computer is conflicting with Roblox [(→)](#a-b-d-e-software-running-on-your-computer-is-conflicting-with-roblox)
 - **(c)** Some files stored in your cache may be problematic [(→)](#c-some-files-stored-in-your-cache-may-be-problematic)
 - **(a) (b)** You're using an Insider Preview build of Windows [(→)](#a-b-youre-using-an-insider-preview-build-of-windows)
+- **(a)** You're using a heavily altered version of Windows (Tiny11, AtlasOS, etc)
 - **(b) (d) (f)** [Bloxstrap only] Your FastFlag configuration is unstable [(→)](#b-d-f-bloxstrap-only-your-fastflag-configuration-is-unstable)
 - **(c)** [Bloxstrap only] You have a custom font configured [(→)](#c-bloxstrap-only-you-have-a-custom-font-configured)
 
@@ -58,6 +59,12 @@ There may be some files in your cache that Roblox doesn't like, as [a lot of peo
 The Roblox game client is very well known for not working well with Insider Preview builds of Windows. If you're using one and Roblox isn't working for you, this could very likely be the reason as to why.
 
 To possibly resolve your issue, you would either have to wait for a new build to release and see if the issue is fixed by then, or downgrade to an older build, or just stick to using a stable version of Windows.
+
+## (a) You're using a heavily altered version of Windows (Tiny11, AtlasOS, etc)
+
+It should be no surprise that Roblox's anticheat is very picky about the integrity of your system. If you're using a Windows mod that introduces very severe modifications (like Tiny11 or AtlasOS), then it's probably the cause of your troubles. It could be due to missing system files, alterations to system behaviour, etc.
+
+In Tiny11's case, you might be able to restore some files needed by Roblox by [installing Microsoft Edge](https://www.microsoft.com/en-us/edge/download?form=MA13FJ).
 
 ## (b) (d) (f) [Bloxstrap only] Your FastFlag configuration is unstable
 
