@@ -68,7 +68,7 @@ In Tiny11's case, you might be able to restore some files needed by Roblox by [i
 
 If nothing else works, you'll have to bite the bullet and just install a stock version of Windows.
 
-Pro tip: if you really care about bloat, just install [Windows IoT Enterprise LTSC](https://massgrave.dev/windows_ltsc_links). It's official, stable, and doesn't have any of the extra software that probably made you want to install that Windows mod.
+Pro tip: if you really care about "bloat", just install [Windows IoT Enterprise LTSC](https://massgrave.dev/windows_ltsc_links). It's official, stable, and doesn't have most of the crap that probably made installing that Windows mod so alluring.
 
 ## (b) (d) (f) [Bloxstrap only] Your FastFlag configuration is unstable
 
