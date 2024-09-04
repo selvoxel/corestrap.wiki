@@ -22,7 +22,6 @@ Identify which type of issue you're having, then navigate to a topic which descr
 - **(c)** Some files stored in your cache may be problematic [(→)](#c-some-files-stored-in-your-cache-may-be-problematic)
 - **(a) (b)** You're using an Insider Preview build of Windows [(→)](#a-b-youre-using-an-insider-preview-build-of-windows)
 - **(b) (d) (f)** [Bloxstrap only] Your FastFlag configuration is unstable [(→)](#b-d-f-bloxstrap-only-your-fastflag-configuration-is-unstable)
-- **(d)** [Bloxstrap only] Your configured framerate limit is causing issues [(→)](#d-bloxstrap-only-your-configured-framerate-limit-is-causing-issues)
 - **(c)** [Bloxstrap only] You have a custom font configured [(→)](#c-bloxstrap-only-you-have-a-custom-font-configured)
 
 ---
@@ -71,10 +70,6 @@ Please review what you have configured in the FastFlag editor (that shows the ta
 **Again, we only advise you to use the editor if you know what you're doing. Do not use it to blindly paste in massive lists of flags.**
 
 You can back them up beforehand by opening the mods folder, and copying ClientSettings\ClientAppSettings.json somewhere else before you remove them. Afterwards, you can re-import it by opening it in a text editor, copying its contents, and choosing to "Import JSON" in the editor.
-
-## (d) [Bloxstrap only] Your configured framerate limit is causing issues
-
-If Roblox is crashing when you're teleporting between games/servers, it could be [because of the framerate limit flag](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags#framerate-limit). This is an incredibly rare issue, but it can happen. If you're encountering this, try setting your framerate limit to zero to effectively revert it to defaults. You'll unfortunately just have to stick with not uncapping your FPS if it happens to be the case.
 
 ## (c) [Bloxstrap only] You have a custom font configured
 
