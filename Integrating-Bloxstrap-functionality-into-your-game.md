@@ -13,7 +13,48 @@ The **BloxstrapRPC SDK** is what you use to interact with BloxstrapRPC from insi
 
 You should be aware of all the types and methods that it makes available. Luau and Typescript linting should help you out, but they're also listed down below for your reference.
 
-## Example usage
+## SDK Documentation
+
+### Type: RichPresence
+```yaml
+details:     string?
+state:       string?
+timeStart:   number?
+timeEnd:     number?
+smallImage:  RichPresenceImage?
+largeImage:  RichPresenceImage?
+```
+
+### Type: RichPresenceImage
+```yaml
+assetId:    number?
+hoverText:  string?
+clear:      boolean?
+reset:      boolean?
+```
+
+### Function: SetRichPresence
+```lua
+SetRichPresence(data: RichPresence)
+```
+Used for configuring the user's Discord rich presence activity.
+
+When it comes to structuring a RichPresence type, here's what to keep in mind.
+
+- A value of nil/no setting indicates that the current value on the rich presence should be kept as what it already is.
+- Therefore, by default, field values will persist. So. **you don't need to re-set the entire presence just to update one field**.
+- The values for timeStart and timeEnd expect a UTC epoch timestamp in seconds, which can be obtained with `os.time()`.
+  - If 'timeEnd' is not specified, then the presence will show the time elapsed since 'timeStart'. 
+  - Else, it will show time remaining until 'timeEnd'.
+- For erasing fields:
+  - string property types can be set as a blank string.
+  - number property types can be set as zero.
+  - RichPresenceImage property types can have their 'clear' property set to true. (you will need to reset it to have it show again)
+- For reverting fields to their defaults:
+  - string property types can be set as `"<reset>"`.
+  - RichPresenceImage property types can have their 'reset' property set to true.
+
+Example usage:
 
 ```lua
 local BloxstrapRPC = require(game.ReplicatedStorage.BloxstrapRPC)
@@ -36,57 +77,13 @@ BloxstrapRPC.SetRichPresence({
 })
 ```
 
-## SDK Documentation
-
-### Types
-
-#### RichPresence
-```yaml
-details:     string?
-state:       string?
-timeStart:   number?
-timeEnd:     number?
-smallImage:  RichPresenceImage?
-largeImage:  RichPresenceImage?
-```
-
-#### RichPresenceImage
-```yaml
-assetId:    number?
-hoverText:  string?
-clear:      boolean?
-reset:      boolean?
-```
-
-### Functions
-
-```lua
-SetRichPresence(data: RichPresence)
-```
-Used for configuring the user's Discord rich presence activity.
-
-When it comes to structuring a RichPresence type, here's what to keep in mind.
-
-- A value of nil/no setting indicates that the current value on the rich presence should be kept as what it already is.
-- Therefore, by default, field values will persist. So. **you don't need to re-set the entire presence just to update one field**.
-- The values for timeStart and timeEnd expect a UTC epoch timestamp in seconds, which can be obtained with `os.time()`.
-  - If 'timeEnd' is not specified, then the presence will show the time elapsed since 'timeStart'. 
-  - Else, it will show time remaining until 'timeEnd'.
-- For erasing fields:
-  - string property types can be set as a blank string.
-  - number property types can be set as zero.
-  - RichPresenceImage property types can have their 'clear' property set to true. (you will need to reset it to have it show again)
-- For reverting fields to their defaults:
-  - string property types can be set as `"<reset>"`.
-  - RichPresenceImage property types can have their 'reset' property set to true.
-
 ## Implementation
 
 This section details how BloxstrapRPC is implemented on the application side. If you're looking to implement BloxstrapRPC (e.g. making a standalone cross-platform rich presence server), you should keep reading.
 
 BloxstrapRPC works by tracing Roblox's log file as it's running, looking for any print entries that are prefixed with `[BloxstrapRPC]`. After this identifier comes the actual message itself, provided in JSON form, with attributes for `command` and `data`. `command` is the name of the procedeure that should be executed, and `data` is the data it should use. Fairly straightforward.
 
-This way, scripts are able to send data to external applications simply by just printing a string to the output. To better demonstrate, here's what the BloxstrapRPC Helper Module is essentially doing:
+This way, scripts are able to send data to external applications simply by just printing a string to the output. To better demonstrate, here's what the SDK is essentially doing whenever you send a message:
 
 ```lua
 print('[BloxstrapRPC] {"command": "SetRichPresence", "data": {"details": "hi"}}')
