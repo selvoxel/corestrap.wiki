@@ -7,13 +7,17 @@ If you're a game developer on Roblox, you may be interested in utilizing the fea
 
 Bloxstrap features the ability for one-way data communication between it and Roblox scripts, thanks to [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F). This feature is known as BloxstrapRPC, and allows you to send a command from a Roblox script in order to invoke a function inside Bloxstrap. Communication is ratelimited to one command per second.
 
-Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating what it can do, specifically setting a user's rich presence status [from in-game](https://www.roblox.com/games/13307536247/bloxstrap-message-testing). There's also a [demo place](https://www.roblox.com/games/476005980/BloxstrapRPC-Showcase) for demonstrating rich presence configuration specifically, courtesy of [1011025m](https://github.com/1011025m).
+Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating how it can be used to set a user's rich presence status from in-game. 
+
+If you want to play around with this yourself, see the following places:
+- [Bloxstrap Testing Place](https://www.roblox.com/games/13307536247/Bloxstrap-Test-Place) by me
+- [BloxstrapRPC Showcase](https://www.roblox.com/games/476005980/BloxstrapRPC-Showcase) by [1011025m](https://github.com/1011025m).
 
 The **BloxstrapRPC SDK** is what you use to interact with BloxstrapRPC from inside of your scripts. It's a script module that provides everything that you will need. Though, be aware that any commands you send must be done from the client-side through a LocalScript. You can download it via [the Roblox marketplace](https://www.roblox.com/library/14278970228/BloxstrapRPC-SDK), [roblox-ts](https://www.npmjs.com/package/@rbxts/bloxstrap-rpc-sdk), [Wally](https://wally.run/package/pizzaboxer/bloxstrap-rpc-sdk), or [GitHub](https://github.com/bloxstraplabs/bloxstrap-rpc-sdk/releases/latest).
 
 You should be aware of all the types and methods that it makes available. Luau and Typescript linting should help you out, but they're also listed down below for your reference.
 
-## SDK Documentation
+## BloxstrapRPC SDK Documentation
 
 ### Type: RichPresence
 ```yaml
