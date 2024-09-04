@@ -21,7 +21,7 @@ Identify which type of issue you're having, then navigate to a topic which descr
 - **(a) (b) (d) (e)** Software running on your computer is conflicting with Roblox [(→)](#a-b-d-e-software-running-on-your-computer-is-conflicting-with-roblox)
 - **(c)** Some files stored in your cache may be problematic [(→)](#c-some-files-stored-in-your-cache-may-be-problematic)
 - **(a) (b)** You're using an Insider Preview build of Windows [(→)](#a-b-youre-using-an-insider-preview-build-of-windows)
-- **(a)** You're using a heavily altered version of Windows (Tiny11, AtlasOS, etc)
+- **(a)** You're using a heavily altered version of Windows (Tiny11, AtlasOS, etc) [(→)](#a-youre-using-a-heavily-altered-version-of-windows-tiny11-atlasos-etc)
 - **(b) (d) (f)** [Bloxstrap only] Your FastFlag configuration is unstable [(→)](#b-d-f-bloxstrap-only-your-fastflag-configuration-is-unstable)
 - **(c)** [Bloxstrap only] You have a custom font configured [(→)](#c-bloxstrap-only-you-have-a-custom-font-configured)
 
