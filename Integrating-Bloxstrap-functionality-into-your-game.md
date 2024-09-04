@@ -10,8 +10,8 @@ Bloxstrap features the ability for one-way data communication between it and Rob
 Here's a [video](https://www.youtube.com/watch?v=8yGinJMO1Ms) demonstrating how it can be used to set a user's rich presence status from in-game. 
 
 If you want to play around with this yourself, see the following places:
-- [Bloxstrap Testing Place](https://www.roblox.com/games/13307536247/Bloxstrap-Test-Place) by me
-- [BloxstrapRPC Showcase](https://www.roblox.com/games/476005980/BloxstrapRPC-Showcase) by [1011025m](https://github.com/1011025m).
+- [Bloxstrap Test Place](https://www.roblox.com/games/13307536247/Bloxstrap-Test-Place), by me
+- [BloxstrapRPC Showcase](https://www.roblox.com/games/476005980/BloxstrapRPC-Showcase), by [1011025m](https://github.com/1011025m)
 
 The **BloxstrapRPC SDK** is what you use to interact with BloxstrapRPC from inside of your scripts. It's a script module that provides everything that you will need. Though, be aware that any commands you send must be done from the client-side through a LocalScript. You can download it via [the Roblox marketplace](https://www.roblox.com/library/14278970228/BloxstrapRPC-SDK), [roblox-ts](https://www.npmjs.com/package/@rbxts/bloxstrap-rpc-sdk), [Wally](https://wally.run/package/pizzaboxer/bloxstrap-rpc-sdk), or [GitHub](https://github.com/bloxstraplabs/bloxstrap-rpc-sdk/releases/latest).
 
