@@ -58,7 +58,7 @@ In short, the bootstrapper will gather the list of packages to download from the
 
 ### Installing WebView2
 
-Unlike every other package, `WebView2RuntimeInstaller.zip` is only extracted on the condition that the WebView2 runtime is not installed. It checks for that according to [these registry keys](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution#detect-if-a-suitable-webview2-runtime-is-already-installed).
+Unlike every other package, `WebView2RuntimeInstaller.zip` is only extracted on the condition that the WebView2 runtime is not installed. It checks for that according to [these registry keys](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution?tabs=dotnetcsharp#detect-if-a-webview2-runtime-is-already-installed).
 
 The package contains an online runtime installer. If the bootstrapper finds it's not installed, it extracts the package, and then runs the installer with the provided args of `/silent /install`. It automatically installs quietly in the background, while the bootstrapper shows its own indefinite progress state waiting for it to finish.
 
