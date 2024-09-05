@@ -95,7 +95,7 @@ Brief disambiguation:
 
 Registering protocols is pretty simple. If you don't understand how they work, just open the Registry editor, go to `HKEY_CURRENT_USER\SOFTWARE\Classes\roblox-player`, and examine how it's structured. The protocol handler is registered under `shell\open\command`, where the '%1' token gets substituted with the launch URI.
 
-When the bootstrapper starts Roblox, it passes the protocol string directly into RobloxPlayerBeta.exe as the first launch argument. You don't really need to do anything, unless you want to manipulate the data given so you can control Roblox to behave in a certain way.
+RobloxPlayerBeta is registered as the protocol handler, and has the protocol string passed directly into it. More on that down below. You don't really need to do anything, unless you want to manipulate the data given so you can control Roblox to behave in a certain way.
 
 #### Parsing roblox-player protocol URIs
 
@@ -119,7 +119,7 @@ As of March 2024, Roblox has made drastic changes to how the launch process work
 
 - RobloxPlayerLauncher.exe gets registered as the handler for the protocols and 'Roblox Player' shortcut
 - When launched, it checks for client updates, and carries out an upgrade if needed
-- After that, it then parses the launch URI string into launch flags for RobloxPlayerBeta.exe and starts it
+- After that, it then [parses the launch URI string into launch flags](https://github.com/pizzaboxer/bloxstrap/blob/581cb5055155b126e8b2980cc7729ac72b4e062d/Bloxstrap/ProtocolHandler.cs#L13) for RobloxPlayerBeta.exe and starts it
 - It waits for it to signal a start event, then closes.
 
 In practice:
