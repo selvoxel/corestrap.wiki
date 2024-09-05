@@ -49,7 +49,7 @@ The files for every version are stored at the root of the base URL, with their f
 
 `rbxPkgManifest.txt` records information of every single downloadable package, with data being grouped four lines at a time. It records compressed size, uncompressed size, and MD5 hash. File sizes are recorded as number of bytes. You can use this manifest for identifying what packages you need to download, or for determining how much disk space is needed to install/update Roblox.
 
-The bootstrapper has a hardcoded table that records the associated extraction directory for each package. You can easily find these yourself using a hex editor or something. [You can check them all out here](https://github.com/pizzaboxer/bloxstrap/blob/607e93485f374f092617c916ea31a84d1d9763fc/Bloxstrap/PackageMap.cs#L24C24-L24C24).
+The bootstrapper has a hardcoded table that maps the associated extraction directory for each package. You can easily find these yourself using a hex editor or something. [You can check them all out here](https://github.com/pizzaboxer/bloxstrap/blob/607e93485f374f092617c916ea31a84d1d9763fc/Bloxstrap/PackageMap.cs#L24C24-L24C24).
 
 Roblox installations are stored in `%LOCALAPPDATA%\Roblox\Versions\<version GUID>\`. Downloaded packages are cached in `%LOCALAPPDATA%\Roblox\Downloads`. These are (or should be) regularly cleaned out after a period of time or whenever it's suitable to do so, such as after an update.
 
