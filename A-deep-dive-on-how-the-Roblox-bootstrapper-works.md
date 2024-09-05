@@ -129,7 +129,7 @@ In practice:
 
 Since then, the new model works like this:
 
-- RobloxPlayerLauncher.exe itself gets registered as the handler for the protocols and 'Roblox Player' shortcut
+- RobloxPlayerBeta.exe itself gets registered as the handler for the protocols and 'Roblox Player' shortcut
 - When launched, it checks for client updates. 
 - If an upgrade is needed, it launches RobloxPlayerInstaller.exe with the same launch URI
   - which will then afterwards launch the new `RobloxPlayerBeta.exe` with the same launch URI.
