@@ -14,6 +14,7 @@ You can also let people join your server through your profile (only available fo
 
 ![image](https://github.com/user-attachments/assets/3fbf98ee-eaf9-46bb-9751-f160ac2cc68b)
 
+If it's not working, see [Discord Rich Presence does not work](https://github.com/pizzaboxer/bloxstrap/wiki/Discord-Rich-Presence-does-not-work).
 
 ## Server location querying
 
