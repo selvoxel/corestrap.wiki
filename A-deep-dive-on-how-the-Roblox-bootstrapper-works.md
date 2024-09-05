@@ -42,7 +42,7 @@ You'll see this happening if you see a briefly-flashing "Please wait..." or "Get
 
 ### Downloading and assembling an installation
 
-Now, we'll get to actually downloading files. Alongside the packages, there are also files that contain manifest data, named `rbxManifest.txt`, `rbxPkgManifest.txt`.
+Now, we'll get to actually downloading files. Alongside the packages, there are also files that contain manifest data, named `rbxManifest.txt` and `rbxPkgManifest.txt`.
 
 The files for every version are stored at the root of the base URL, with their file names being prefixed with the version GUID. For example, `rbxPkgManifest.txt` for `version-824aa25849794d67` on the CDN balancer will be located at https://setup.rbxcdn.com/version-824aa25849794d67-rbxPkgManifest.txt.
 
