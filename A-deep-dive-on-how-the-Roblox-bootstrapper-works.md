@@ -1,12 +1,10 @@
-Bloxstrap essentially works by mimicking the behaviour of the official Roblox bootstrapper, and then expanding on it to provide additional useful functionality, much of which would not be possible otherwise. Thus, I would like to provide useful information on how the Roblox bootstrapper works, as I think it would be useful to many people.
+Bloxstrap essentially works by mimicking the behaviour of the official Roblox bootstrapper, and then expanding on it to provide additional useful functionality, much of which would not be possible otherwise. Other people would probably benefit from understanding how that works, so here it is.
 
-I won't touch on history too much here unless necessary (which there is lots of, it dates back to 2008 after all). This will simply focus on the current state of how it functions.
-
-This will also only concern Windows, as I actually have no idea how it works on Mac. I don't own a Mac. lol.
+This will also only concern Windows, as I actually have no idea how it works on Mac. I don't own a Mac.
 
 ## Bootstrapper installation
 
-Roblox installs to `%LOCALAPPDATA%\Roblox`, under a single user account only. It used to support being installed system-wide as Administrator, but not anymore, as it results in a lot of mess relating to permissions and stuff. I will only talk about functionality in the context of it being installed and ran in single-user mode only.
+Roblox installs to `%LOCALAPPDATA%\Roblox`, under a single user account only. It used to support being installed system-wide as Administrator, but not anymore, as it results in a lot of mess relating to permissions and stuff. So, this page will only be relevant to functionality in the context of it being installed and ran in single-user mode only.
 
 ## Installing/Updating Roblox
 
@@ -35,9 +33,9 @@ The bootstrapper uses the balanced one whenever it can. However, it will also us
 
 ### The self-updating mechanism
 
-You may have noticed that the latest version API supplies a version number for the bootstrapper. What's that about?
+You may have noticed that the latest version API supplies a version number for the bootstrapper.
 
-Aside from updating Roblox, the bootstrapper can also update itself. The bootstrapper is always built and deployed alongside a Roblox version. When the bootstrapper is about to install a new version of Roblox, it checks that latest bootstrapper version number against its own, and updates itself if it needs to, before updating Roblox. 
+Aside from updating Roblox, the bootstrapper can also update itself. The bootstrapper is always built and deployed alongside a Roblox version. When the bootstrapper is about to install a new version of Roblox, it checks that latest bootstrapper version number against its own, and updates itself if it needs to, before updating Roblox.
 
 You'll see this happening if you see a briefly-flashing "Please wait..." or "Getting the latest Roblox..." message when the bootstrapper is started.
 
@@ -45,7 +43,7 @@ You'll see this happening if you see a briefly-flashing "Please wait..." or "Get
 
 Now, we'll get to actually downloading files. Alongside the packages, there are also files that contain manifest data, named `rbxManifest.txt`, `rbxPkgManifest.txt`.
 
-How do you actually get these files? The files for every version GUID are stored at the root of the base URL, with their file names being prefixed with the version GUID. For example, `rbxPkgManifest.txt` for `version-824aa25849794d67` on the CDN balancer will be located at https://setup.rbxcdn.com/version-824aa25849794d67-rbxPkgManifest.txt.
+The files for every version are stored at the root of the base URL, with their file names being prefixed with the version GUID. For example, `rbxPkgManifest.txt` for `version-824aa25849794d67` on the CDN balancer will be located at https://setup.rbxcdn.com/version-824aa25849794d67-rbxPkgManifest.txt.
 
 `rbxManifest.txt` records information of every single game client file, with data being grouped two lines at a time. It really just records the MD5 hash. As far as I'm aware, this is no longer used. At one point, it was used for checking the integrity of a Roblox installation, but the bootstrapper hasn't appeared to do that for years. Regardless, the file is still generated for new version deployments.
 
@@ -59,13 +57,11 @@ In short, the bootstrapper will gather the list of packages to download from the
 
 ### Installing WebView2
 
-One minor note: unlike every other package, `WebView2RuntimeInstaller.zip` is only extracted conditionally, based on if the WebView2 runtime is not installed. It checks for that according to [these registry keys](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution#detect-if-a-suitable-webview2-runtime-is-already-installed).
+Unlike every other package, `WebView2RuntimeInstaller.zip` is only extracted on the condition that the WebView2 runtime is not installed. It checks for that according to [these registry keys](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution#detect-if-a-suitable-webview2-runtime-is-already-installed).
 
-If it's not installed, it extracts the package, which contains the runtime installer, and then runs it with the provided args of `/silent /install`, so it automatically installs quietly in the background, while the bootstrapper shows its own indefinite progress dialog.
+The package contains an online runtime installer. If the bootstrapper finds it's not installed, it extracts the package, and then runs the installer with the provided args of `/silent /install`. It automatically installs quietly in the background, while the bootstrapper shows its own indefinite progress state waiting for it to finish.
 
 ## Starting Roblox
-
-If the bootstrapper is being launched standalone (e.g. by being ran directly or through the 'Roblox Player' shortcut), Roblox will be started only with the `--app` argument to indicate a desktop app launch.
 
 ### Protocol/URI handling
 
@@ -76,7 +72,7 @@ roblox-player:1+launchmode:app
 roblox://experiences/start?placeId=1818
 ```
 
-The first one will simply launch the desktop app, the second one will launch and join Crossroads. This is essentially how Roblox launches itself from your web browser.
+The first one will simply launch the desktop app, the second one will launch and join Crossroads. This is how Roblox launches itself from your web browser.
 
 The `roblox://experiences/start` deeplink supports the following parameters:
 ```
@@ -97,21 +93,19 @@ Brief disambiguation:
   - The term "launch URI" refers to the full string used for launching the application such as `roblox-player:1+blahblahblah`
   - The term "protocol handler" refers to the application that's launched to handle the protocol
 
-I won't go in-depth on how Windows protocol handlers work. If you don't know how, it's fairly easy to grasp. If you have Roblox installed, just open the Registry editor, go to `HKEY_CURRENT_USER\SOFTWARE\Classes\roblox-player`, and examine how it's structured.
-
-Though, I'll explain this. Every protocol has a protocol handler, which is just an application. You can determine how the launch URI is fed to the protocol handler. in Windows, it's denoted as `%1`, if you look in `shell\open\command` under the protocol's registry key. From there, you can then process it. The Roblox game client is directly registered as the protocol handler, and is done whenever Roblox updates.
+Registering protocols is pretty simple. If you don't understand how they work, just open the Registry editor, go to `HKEY_CURRENT_USER\SOFTWARE\Classes\roblox-player`, and examine how it's structured. The protocol handler is registered under `shell\open\command`, where the '%1' token gets substituted with the launch URI.
 
 When the bootstrapper starts Roblox, it passes the protocol string directly into RobloxPlayerBeta.exe as the first launch argument. You don't really need to do anything, unless you want to manipulate the data given so you can control Roblox to behave in a certain way.
 
 #### Parsing roblox-player protocol URIs
 
-On that topic, I'd like to briefly mention something about how the `roblox-player` protocol is handled. Here's a longer example URI:
+Here's a quick tip to parsing `roblox-player` URIs. Take a longer one for example:
 
 ```
 roblox-player:1+launchmode:play+robloxLocale:en_us+gameLocale:en_us+LaunchExp:InApp
 ```
 
-If you look closely at this, you may notice that this is designed to cleverly form a stream of key-value pairs, all delimited by '+' symbols. Even the protocol identifier itself is part of it! If we serialized this to JSON form for the sake of clarity, it would look something like this:
+If you look closely at this, you may notice that this is designed to cleverly form a stream of key-value pairs, all delimited by '+' symbols. Even the protocol identifier itself is part of it. For the sake of clarity, it would look something like this if you serialized it to JSON form:
 
 ```json
 {"roblox-player": 1, "launchmode": "play", "robloxLocale": "en_us", "gameLocale": "en_us", "LaunchExp": "InApp"}
@@ -119,31 +113,39 @@ If you look closely at this, you may notice that this is designed to cleverly fo
 
 If you ever need to parse/modify the string, you don't need to do anything special or complicated, it's really simple.
 
-### The bootstrapper isn't actually that relevant anymore
+### How this all fits together
 
-So, remember when I said earlier that the Roblox ***game client*** is what's registered as the protocol handlers? That wasn't a typo, that's actually how it is - well, how it's recently been. Roblox did this in a effort to cut down on the time spent waiting for the game client to launch, by cutting out the bootstrapper completely from the launch process. Which is pretty clever, I won't deny.
+As of March 2024, Roblox has made drastic changes to how the launch process works. The old model used to work like this:
 
-Nonetheless, how the hell does that work? Well, when the game client is launched, it does the version check itself. Actually, it checks against the version number, not the version GUID. If there's an update available, then it launches the bootstrapper so an update can be carried about. 
+- RobloxPlayerLauncher.exe gets registered as the handler for the protocols and 'Roblox Player' shortcut
+- When launched, it checks for client updates, and carries out an upgrade if needed
+- After that, it then parses the launch URI string into launch flags for RobloxPlayerBeta.exe and starts it
+- It waits for it to signal a start event, then closes.
 
-You can see this for yourself by cracking open a Roblox log file, where you'll see this at the top:
+In practice:
+- Web browser navigates to `roblox-player:1+launchmode:play+robloxLocale:en_us+gameLocale:en_us+LaunchExp:InApp`
+- That then launches `RobloxPlayerLauncher.exe roblox-player:1+launchmode:play+robloxLocale:en_us+gameLocale:en_us+LaunchExp:InApp` 
+- That then launches `RobloxPlayerBeta.exe -app --rloc=en_us --gloc=en_us`
 
-```
-2023-12-27T08:37:46.538Z,0.538225,7544,6,Info [FLog::UpdateController] UpdateController: versionQueryUrl: https://clientsettingscdn.roblox.com/v2/client-version/WindowsPlayer/channel/zflag
-2023-12-27T08:37:46.538Z,0.538225,7544,6,Info [FLog::UpdateController] WindowsUpdateController: updaterFullPath: C:\Users\pizzaboxer\AppData\Local\Roblox\Versions\version-48a28da848b7420d\RobloxPlayerInstaller.exe
-2023-12-27T08:37:46.539Z,0.539225,792c,6,Info [FLog::UpdateController] Update thread: started with protStr roblox-player:1+roblox-player:1+launchmode:play+robloxLocale:en_us+gameLocale:en_us+LaunchExp:InApp
-2023-12-27T08:37:46.539Z,0.539225,792c,6,Info [FLog::UpdateController] Checking if updater exists at C:\Users\pizzaboxer\AppData\Local\Roblox\Versions\version-48a28da848b7420d\RobloxPlayerInstaller.exe. Returning true
-2023-12-27T08:37:46.730Z,0.730281,7544,6 [FLog::Output] Settings Date header was Wed, 27 Dec 2023 08:37:47 GMT
-2023-12-27T08:37:46.730Z,0.730281,7544,6 [FLog::Output] Settings Date timestamp is 1703666267
-2023-12-27T08:37:46.959Z,0.959281,792c,6,Debug [FLog::UpdateController] version response: {"version":"0.605.3.6050660","clientVersionUpload":"version-48a28da848b7420d","bootstrapperVersion":"1, 6, 3, 6050660"}
-2023-12-27T08:37:46.960Z,0.960281,792c,6,Info [FLog::UpdateController] Update thread: isUpdateRequired FALSE
-```
+Since then, the new model works like this:
 
-Fortunately for Bloxstrap, this check is completely skipped if RobloxPlayerInstaller.exe doesn't exist in the game client's folder.
+- RobloxPlayerLauncher.exe itself gets registered as the handler for the protocols and 'Roblox Player' shortcut
+- When launched, it checks for client updates. 
+- If an upgrade is needed, it launches RobloxPlayerInstaller.exe with the same launch URI
+  - which will then afterwards launch the new `RobloxPlayerBeta.exe` with the same launch URI.
 
-If the game client was started with a launch URI, then it passes that URI back into the bootstrapper as an arg when starting it.
+In practice:
+- Web browser navigates to `roblox-player:1+launchmode:app`
+- That then launches `RobloxPlayerBeta.exe roblox-player:1+launchmode:App`
+- If an upgrade is needed, it launches `RobloxPlayerInstaller.exe roblox-player:1+launchmode:App` and exits
+  - which then launches `RobloxPlayerBeta.exe roblox-player:1+launchmode:App`
+
+In other words, there's no bootstrapper anymore. RobloxPlayerLauncher.exe is no longer used, with the player taking over launch handling itself. RobloxPlayerInstaller.exe is a slightly stripped down version of the launcher which is only supposed to be used for upgrades. This was done to cut down launch times.
+
+Bloxstrap sticks mostly to the old model, because it needs to carry out stuff *before* Roblox launches. However, as of v2.6.0, it does directly pass launch URI to RobloxPlayerBeta instead of parsing it into launch flags.
 
 ----
 
-Thanks for reading. That's about all you need to know for how the Roblox bootstrapper works. Hopefully this isn't too long or too confusing, and that it's helped to clear up any questions you may have about it.
+That's about all you need to know for how the Roblox bootstrapper works. Fairly straightforward.
 
-My friend made a website for downloading Roblox client versions, which is essentially just a web implementation of the bootstrapper's client download system that I described earlier. You can find it at [rdd.latte.to](https://rdd.latte.to/). It's pretty cool, and sometimes very useful.
+If you ever need to quickly download a Roblox version, see [rdd.latte.to](https://rdd.latte.to/). It's essentially just a web implementation of the bootstrapper's client download system.
