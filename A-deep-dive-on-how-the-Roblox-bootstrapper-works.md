@@ -140,7 +140,7 @@ In practice:
 - If an upgrade is needed, it launches `RobloxPlayerInstaller.exe roblox-player:1+launchmode:App` and exits
   - which then launches `RobloxPlayerBeta.exe roblox-player:1+launchmode:App`
 
-In other words, there's no bootstrapper anymore. RobloxPlayerLauncher.exe is no longer used, with the player taking over launch handling itself. RobloxPlayerInstaller.exe is a slightly stripped down version of the launcher which is only supposed to be used for upgrades. This was done to cut down launch times.
+In other words, there's no bootstrapper anymore. RobloxPlayerLauncher.exe is no longer used, with the player taking over launch handling itself. RobloxPlayerInstaller.exe is a slightly stripped down version of the launcher which is only supposed to be used for upgrades. This was done to help minimize launch times.
 
 Bloxstrap sticks mostly to the old model, because it needs to have control over things **before** RobloxPlayerBeta is started. However, as of v2.6.0, it does directly pass launch URI to RobloxPlayerBeta instead of parsing it into launch flags.
 
