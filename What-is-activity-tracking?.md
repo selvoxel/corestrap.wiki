@@ -18,7 +18,7 @@ If it's not working, see [Discord Rich Presence does not work](https://github.co
 
 ## Server location querying
 
-See roughly where your server is located. You might want to do this to server-hop for an optimal server. Though take caution, since you can't do queries too quickly.
+See roughly where your server is located via [ipinfo.io](https://ipinfo.io). You might want to do this to server-hop for an optimal server. Though take caution, since you can't do queries too quickly.
 
 You'll be notified of the information whenever you join a game. Since it relies on Windows notifications, **they will not show in full screen**.
 
