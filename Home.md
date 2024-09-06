@@ -26,6 +26,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 
 ### Bloxstrap Issues
+ - 'Use advanced graphics quality selector' option not working [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/'Use-advanced-graphics-quality-selector'-option-not-working)
  - Bloxstrap doesn't run when opening it [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - Bloxstrap doesn't launch with Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-launch-with-Roblox)
  - Discord Rich Presence does not work [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Discord-Rich-Presence-does-not-work)
