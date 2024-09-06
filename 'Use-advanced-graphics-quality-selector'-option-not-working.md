@@ -1,0 +1,1 @@
+Roblox recently removed the ability to enable this feature. It no longer works anymore.
