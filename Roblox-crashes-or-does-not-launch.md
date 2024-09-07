@@ -35,6 +35,9 @@ There's a few potential links to this:
    - GPU tweaking tools, specifically RivaTuner or MSI Afterburner - this can be avoided by making sure they are not active when launching Roblox. They can be reopened after Roblox launches.
    - Bad input devices/drivers - make sure that you have no other input devices (game controllers, [steering wheels](https://devforum.roblox.com/t/logitech-g923-crashes-roblox-upon-boot/2764057), etc) connected.
 
+   Known cases of this include:
+   - [NoMoreCookies](https://github.com/AdvDebug/NoMoreCookies) - appears to only happen with Bloxstrap [(source)](https://github.com/pizzaboxer/bloxstrap/issues/2840)
+
  - (d) - If Roblox is crashing _**around one minute after launching**_, then it's likely that Hyperion is suspicious of something, and self-crashes after some period of time. This only happens if:
    - The application keeps a process handle open for the Roblox game client for **at least one minute**.
    - The application is not code signed.
@@ -43,7 +46,6 @@ There's a few potential links to this:
    - MacType - this can be avoided by adding `RobloxPlayerBeta.exe` to MacType's blacklist. (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/7d96250c-a365-4faf-b623-b8393be5319f), [2](https://github.com/pizzaboxer/bloxstrap/assets/41478239/462738e2-bcc0-4616-8787-3e5539b05f95))
    - Magic Borderless [(source)](https://github.com/pizzaboxer/bloxstrap/issues/449#issuecomment-1652463552)
    - Stardock WindowBlinds (sources: [1](https://github.com/pizzaboxer/bloxstrap/assets/41478239/70be6218-c872-4809-83be-de76607de43c), [2](https://github.com/pizzaboxer/bloxstrap/issues/635#issuecomment-2156171693))
-   - [NoMoreCookies](https://github.com/AdvDebug/NoMoreCookies) - appears to only happen with Bloxstrap [(source)](https://github.com/pizzaboxer/bloxstrap/issues/2840)
 
  - (e) - If you're getting this error dialog, something running in the background is trying to mess with Roblox. The most common case of this are multiplayer games running in the background, like Fortnite, as their anticheats interfere with Roblox.
 
