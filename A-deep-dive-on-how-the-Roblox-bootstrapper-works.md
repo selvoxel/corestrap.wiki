@@ -125,8 +125,8 @@ As of March 2024, Roblox has made drastic changes to how the launch process work
 
 In practice:
 - Web browser navigates to `roblox-player:1+launchmode:play+robloxLocale:en_us+gameLocale:en_us+LaunchExp:InApp`
-- That then launches `RobloxPlayerLauncher.exe roblox-player:1+launchmode:play+robloxLocale:en_us+gameLocale:en_us+LaunchExp:InApp` 
-- That then launches `RobloxPlayerBeta.exe -app --rloc=en_us --gloc=en_us`
+- That then launches `RobloxPlayerLauncher.exe roblox-player:1+launchmode:app+robloxLocale:en_us+gameLocale:en_us+LaunchExp:InApp` 
+- That then launches `RobloxPlayerBeta.exe --app --rloc=en_us --gloc=en_us`
 
 Since then, the new model works like this:
 
