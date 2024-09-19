@@ -100,6 +100,7 @@ All BloxstrapRPC features heavily rely on knowing the user's current activity st
 We don't offer any libraries to handle activity tracking (we kind of can't), but you're free to [implement it yourself](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Integrations/ActivityWatcher.cs) in your programming language of choice. It essentially works a lot like a script interpreter.
 
 Areas of interest:
+- [Bloxstrap/Watcher.cs](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Watcher.cs)
 - [Bloxstrap/Integrations/](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Integrations)
 - [Bloxstrap/Models/BloxstrapRPC/](https://github.com/pizzaboxer/bloxstrap/tree/main/Bloxstrap/Models/BloxstrapRPC)
 
