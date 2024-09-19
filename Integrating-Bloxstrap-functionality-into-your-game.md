@@ -83,7 +83,7 @@ BloxstrapRPC.SetRichPresence({
 
 ## Implementation
 
-This section details how BloxstrapRPC is implemented on the application side. If you're looking to implement BloxstrapRPC (e.g. making a standalone cross-platform rich presence server), you should keep reading.
+This section details how BloxstrapRPC is implemented on the application side. If you're looking to implement BloxstrapRPC (e.g. with your own custom launcher), you should keep reading.
 
 BloxstrapRPC works by tracing Roblox's log file as it's running, looking for any print entries that are prefixed with `[BloxstrapRPC]`. After this identifier comes the actual message itself, provided in JSON form, with attributes for `command` and `data`. `command` is the name of the procedeure that should be executed, and `data` is the data it should use. Fairly straightforward.
 
@@ -95,4 +95,12 @@ print('[BloxstrapRPC] {"command": "SetRichPresence", "data": {"details": "hi"}}'
 
 The aim for BloxstrapRPC is for it to be the standard for Roblox scripts signalling data to external applications, not just for it to be used in Bloxstrap. For example, if you want to make your own Roblox rich presence handler application, while also wanting to implement the ability for games to set their own rich presence, it's best to implement it according to BloxstrapRPC instead of devising your own system, if you can. This way, you don't have to worry too much about the implementation details, and you're able to ensure compatibility with as many Roblox games as possible.
 
-Just a note: All the features that use BloxstrapRPC also require [activity tracking](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F) to work. So, we're planning to document the logic required for activity tracking, as well as release a library for it. For now, if you need more details about how to implement this yourself, please contact me over Discord.
+All BloxstrapRPC features heavily rely on knowing the user's current activity state (what game they're in, etc). Bloxstrap handles this through its [activity tracker](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F) algorithm. 
+
+We don't offer any libraries to handle activity tracking (we kind of can't), but you're free to [implement it yourself](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Integrations/ActivityWatcher.cs) in your programming language of choice. It essentiially works a lot like a programming language interpreter.
+
+Areas of interest:
+- [Bloxstrap/Integrations/](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Integrations)
+- [Bloxstrap/Models/BloxstrapRPC/](https://github.com/pizzaboxer/bloxstrap/tree/main/Bloxstrap/Models/BloxstrapRPC)
+
+Something to note is that BloxstrapRPC relies on the existence of nullable types, so that attributes can remain undefined when not set. This is how fields can persist their previous values with SetRichPresence. This may be problematic if your language doesn't support nullable types (like Go).
