@@ -103,4 +103,4 @@ Areas of interest:
 - [Bloxstrap/Integrations/](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Integrations)
 - [Bloxstrap/Models/BloxstrapRPC/](https://github.com/pizzaboxer/bloxstrap/tree/main/Bloxstrap/Models/BloxstrapRPC)
 
-Something to note is that BloxstrapRPC relies on the existence of nullable types, so that attributes can remain undefined when not set. This is how fields can persist their previous values with SetRichPresence. This may be problematic if your language doesn't support nullable types (like Go).
+Something to note is that BloxstrapRPC relies on the existence of nullable types, so that attributes can remain undefined when not set. This is how fields can persist their previous values with SetRichPresence. This may be problematic if your language doesn't support nullable types (like Go, which will assume type defaults).
