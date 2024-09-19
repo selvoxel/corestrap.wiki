@@ -97,7 +97,7 @@ The aim for BloxstrapRPC is for it to be the standard for Roblox scripts signall
 
 All BloxstrapRPC features heavily rely on knowing the user's current activity state (what game they're in, etc). Bloxstrap handles this through its [activity tracker](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F) algorithm. 
 
-We don't offer any libraries to handle activity tracking (we kind of can't), but you're free to [implement it yourself](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Integrations/ActivityWatcher.cs) in your programming language of choice. It essentiially works a lot like a script interpreter.
+We don't offer any libraries to handle activity tracking (we kind of can't), but you're free to [implement it yourself](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Integrations/ActivityWatcher.cs) in your programming language of choice. It essentially works a lot like a script interpreter.
 
 Areas of interest:
 - [Bloxstrap/Integrations/](https://github.com/pizzaboxer/bloxstrap/blob/main/Bloxstrap/Integrations)
