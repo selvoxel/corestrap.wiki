@@ -2,9 +2,9 @@ If you're one of those people who are looking to get the highest framerate that 
 
 To govern the handling of constantly updating real-time operations, Roblox internally makes use of a task scheduler to handle how these operations (or jobs) run. Most importantly, it's responsible for handling the rate at which they run. This includes physics simulation, input handling, and network send/receive (i.e. replication). You can read more about that [here on the Creator Hub docs](https://create.roblox.com/docs/studio/microprofiler/task-scheduler#scheduler-priority).
 
-The rate at which all task scheduler jobs (except for physics simulation) run at is tied to your rendering framerate. Up until early 2024, the task scheduler was designed to target a maximum tick rate of 60 Hz, therefore allowing a maximum rendering framerate of 60 FPS. Physics simulation runs at a constant rate of 240 Hz, independent of framerate.
+The rate at which all task scheduler jobs (except for physics simulation) run at is tied to your rendering framerate. Up until early 2024, the task scheduler was designed to target a maximum tick rate of 60 Hz, therefore allowing a stable maximum rendering framerate of 60 FPS. Physics simulation runs at a constant rate of 240 Hz, independent of framerate.
 
-Now, Roblox makes it possible to run at rendering framerates higher than 60 FPS. However, they chose to target 240 Hz the new maximum scheduler tick rate, the same rate that physics simulation runs at. So, 240 FPS is the new upper limit.
+Now, Roblox has made it possible to run at rendering framerates higher than 60 FPS. However, they chose to target 240 Hz as the new maximum scheduler tick rate, the same rate that physics simulation runs at. So, 240 FPS is the new upper limit.
 
 A problem is that Roblox needs to ensure the task scheduler and its jobs can handle a certain maximum tick rate. You may remember that it took a long, long time for Roblox to add the ability to go faster than 60 FPS, even though they knew years ago that there was big demand for it, and that it was necessary to help Roblox match up to other game engines. Safely increasing it is not easy as just changing some number cap somewhere. 
 
