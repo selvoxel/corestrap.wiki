@@ -1,3 +1,6 @@
+> [!WARNING]
+> The .NET 9 SDK is not yet supported. If you're having issues with building, try uninstalling it and get the [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download) instead.
+
 These are instructions for people who want to compile and build the source code for contributing, debugging, etc. If you simply just want to download and install Bloxstrap, see the [Installing section in the README](https://github.com/pizzaboxer/bloxstrap/blob/main/README.md#Installing). If you're just looking to use a commit that doesn't have a published release, obtain a build artifact from [GitHub Actions](https://github.com/pizzaboxer/bloxstrap/actions).
 
 Note that this can only be done on Windows as this uses the .NET Desktop Runtime.
