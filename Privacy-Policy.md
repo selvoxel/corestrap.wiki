@@ -26,9 +26,9 @@ If you have enabled the option to use activity tracking, Bloxstrap interacts wit
 
 By your choice, Bloxstrap may collect and send analytical data. The data we collect is incredibly minimal, and we use our own in-house analytics system, which is part of the Bloxstrap Website ([bloxstraplabs/website](https://github.com/bloxstraplabs/website)).
 
-We do this to get a better idea on Bloxstrap's usage figures, and to figure out how we can improve its stability or otherwise optimize its code. Typical stuff.
+We do this to get a better idea on Bloxstrap's usage figures, and to figure out how we can generally make it better. Typical stuff.
 
 This section will likely change with every version that's released, so keep an eye out.
 
 Here are the specific data points we currently collect:
-- **Package download states**. Roblox game client downloads are distributed in packages, and we collect data points on if your downloads succeed or if they fail, and how they do. We're using this to figure out how we can improve the bootstrapper's ability to install/upgrade Roblox.
+- **Package download states**. Roblox game client downloads are distributed in packages, and we collect data points on if your downloads succeed or if they fail, and how they do. We're using this to figure out how we can make the bootstrapper's code for installing/upgrading Roblox more efficient.
