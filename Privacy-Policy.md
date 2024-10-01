@@ -1,3 +1,6 @@
+> [!NOTE]
+> This is for Bloxstrap v2.8.0 and does not apply to the current latest release.
+
 This privacy policy outlines what data Bloxstrap may collect, what services it uses and may exchange this data with, why these services are used, and how they are used. We do not collect any personally-identifiable or otherwise sensitive information.
 
 ## Essential functionality
