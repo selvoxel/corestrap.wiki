@@ -1,6 +1,3 @@
-> [!NOTE]
-> This is for Bloxstrap v2.8.0 and does not apply to the current latest release.
-
 This privacy policy outlines what data Bloxstrap may collect, what services it uses and may exchange this data with, why these services are used, and how they are used. We do not collect any personally-identifiable or otherwise sensitive information.
 
 ## Essential functionality
@@ -23,6 +20,9 @@ Bloxstrap may interact with **Microsoft** for downloading the WebView2 runtime, 
 If you have enabled the option to use activity tracking, Bloxstrap interacts with **ipinfo.io** for providing you with a rough identification of your server's geographical location via its IP address. The only data we send to them is the IP address of the Roblox game server you're connected to.
 
 ## Analytical functionality
+
+> [!NOTE]
+> This is for Bloxstrap v2.8.0 and does not apply to the current latest release.
 
 By your choice, Bloxstrap may collect and send analytical data. The data we collect is incredibly minimal, and we use our own in-house analytics system, which is part of the Bloxstrap Website ([bloxstraplabs/website](https://github.com/bloxstraplabs/website)).
 
