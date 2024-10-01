@@ -24,7 +24,7 @@ If you have enabled the option to use activity tracking, Bloxstrap interacts wit
 
 ## Analytical functionality
 
-By your choice, Bloxstrap may collect and send analytical data, and the data we collect is incredibly minimal. We use our own in-house analytics system, which is part of the Bloxstrap Website ([bloxstraplabs/website](https://github.com/bloxstraplabs/website)).
+By your choice, Bloxstrap may collect and send analytical data. The data we collect is incredibly minimal, and we use our own in-house analytics system, which is part of the Bloxstrap Website ([bloxstraplabs/website](https://github.com/bloxstraplabs/website)).
 
 We do this to get a better idea on Bloxstrap's usage figures, and to figure out how we can improve its stability or otherwise optimize its code. Typical stuff.
 
