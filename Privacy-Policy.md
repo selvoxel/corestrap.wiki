@@ -17,7 +17,7 @@ Bloxstrap will also interact with either **Amazon Web Services**, **Akamai**, or
 
 Bloxstrap may interact with **Microsoft** for downloading the WebView2 runtime, if you choose to install it when prompted.
 
-If you have enabled the option to use activity tracking, Bloxstrap interacts with **ipinfo.io** for providing you with a rough identification of your server's geographical location via its IP address. The only data we send to them is the IP address of the Roblox game server you're connected to.
+If you have enabled the option to use activity tracking, Bloxstrap interacts with **ipinfo.io** for providing you with a rough identification of your server's geographical location via its IP address.
 
 ## Analytical functionality
 
