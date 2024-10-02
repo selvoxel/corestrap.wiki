@@ -26,11 +26,9 @@ If you have enabled the option to use activity tracking, Bloxstrap interacts wit
 
 By your choice, Bloxstrap may collect and send analytical data. The data we collect is incredibly minimal, only as stated here, and completely anonymous. We use our own in-house analytics system which is part of the Bloxstrap website ([bloxstraplabs/website](https://github.com/bloxstraplabs/website)).
 
-We do this to get a better idea on Bloxstrap's usage figures, and to figure out how we can generally make it better. Typical stuff.
-
 This section will likely change with every version that's released, so keep an eye out.
 
-Here are the specific data points we currently collect:
+Here are the specific data points we currently collect, and why:
 - **Bloxstrap install states**. If you install, uninstall or upgrade Bloxstrap, it gets recorded. It's just for general usage figures.
 
 - **Roblox channel enrollment**. If you're enrolled in a Roblox channel, Bloxstrap will record it when launching. We're doing this to get an insight on what engine features Roblox are working on and rolling out at any given moment.
