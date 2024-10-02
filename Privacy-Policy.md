@@ -31,6 +31,6 @@ We do this to get a better idea on Bloxstrap's usage figures, and to figure out 
 This section will likely change with every version that's released, so keep an eye out.
 
 Here are the specific data points we currently collect:
-- **Package download states**. Roblox game client downloads are distributed in packages, and we collect data points on if your downloads succeed or if they fail, and how they do. We're using this to figure out how we can make the bootstrapper's code for installing/upgrading Roblox more efficient.
+- **Package download states**. Roblox game client downloads are distributed in packages, and we collect data points on if your downloads succeed or if they fail, and how they do. We're using this to figure out how we can make the code for installing/upgrading Roblox more efficient.
 
 With each data point we collect, we also record information about the **version** of Bloxstrap you're using.
