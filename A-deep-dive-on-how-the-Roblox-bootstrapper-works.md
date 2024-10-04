@@ -4,7 +4,7 @@ This will also only concern Windows, as I actually have no idea how it works on 
 
 ## installation
 
-Roblox installs to `%LOCALAPPDATA%\Roblox`, under a single user account only. It used to support being installed system-wide as Administrator, but not anymore, as it results in a lot of mess relating to permissions and stuff. So, this page will only be relevant to functionality in the context of it being installed and ran in single-user mode only.
+Roblox installs to `%LOCALAPPDATA%\Roblox`, under the current user account only. It used to support being installed system-wide as Administrator, but not anymore, as it results in a lot of mess relating to permissions and stuff. So, this page will only be relevant to functionality in the context of it being installed and ran in single-user mode only.
 
 ## Installing/Updating Roblox
 
