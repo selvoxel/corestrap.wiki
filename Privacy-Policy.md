@@ -9,7 +9,7 @@ Bloxstrap interacts with **GitHub** for:
 Bloxstrap interacts with **Roblox** for:
 - Obtaining bootstrapper behaviour settings
 - Checking for updates to the Roblox Game Client
-- Obtaining information about the game you're playing for Discord rich presence
+- Obtaining information about the game you're playing for Discord rich presence and game history
 
 Bloxstrap will also interact with either **Amazon Web Services**, **Akamai**, or **Cachefly** for downloading the Roblox Game Client.
 
