@@ -30,7 +30,7 @@ If you don't have Visual Studio installed, you can just download and install the
 
 Open a terminal, and set your location to the folder containing `Bloxstrap.sln`. Then, run the following command:
 ```
-> dotnet publish /p:PublishProfile=Publish-x64
+> dotnet publish Bloxstrap /p:PublishProfile=Publish-x64
 ```
 
 If you need to configure any build options, run `dotnet help publish` to learn how to configure options for publishing.
