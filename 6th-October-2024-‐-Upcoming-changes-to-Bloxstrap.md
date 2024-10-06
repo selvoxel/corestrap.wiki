@@ -1,4 +1,3 @@
-![Bloxstrap Logo (Light)](https://raw.githubusercontent.com/pizzaboxer/bloxstrap/main/Images/Bloxstrap-full-light.png#gh-light-mode-only)
 ![Bloxstrap Logo (Dark)](https://raw.githubusercontent.com/pizzaboxer/bloxstrap/main/Images/Bloxstrap-full-dark.png#gh-dark-mode-only)
 
 Hello! This article upcoming outlines changes to Bloxstrap that you should be made aware about regarding the app, as well as the management of the project.
