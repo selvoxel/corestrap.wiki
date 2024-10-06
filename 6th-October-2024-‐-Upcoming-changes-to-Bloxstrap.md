@@ -16,7 +16,7 @@ I'd like to give a massive thank you to [@BlueOutside](https://github.com/BlueOu
 
 ## Migration from `pizzaboxer/bloxstrap` to `bloxstraplabs/bloxstrap`
 
-For the past two years that Bloxstrap has existed, it's been under my own personal GitHub account. Starting from today, the repository will now be under the [Bloxstrap Labs](https://github.com/bloxstraplabs/) organization. All links pointing to https://github.com/pizzaboxer/bloxstrap will automatically redirect to https://github.com/bloxstraplabs/bloxstrap.
+For the past two years that Bloxstrap has existed, it's been under my own personal GitHub account. Starting from today, the repository will now be under the [Bloxstrap (@bloxstraplabs)](https://github.com/bloxstraplabs/) organization. All links pointing to https://github.com/pizzaboxer/bloxstrap will automatically redirect to https://github.com/bloxstraplabs/bloxstrap.
 
 ## Introduction of analytics
 
