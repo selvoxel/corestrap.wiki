@@ -1,5 +1,5 @@
-![Bloxstrap Logo (Light)](https://github.com/user-attachments/assets/4c77e584-db62-45e7-8752-dade74f8d70a#gh-light-mode-only)
-![Bloxstrap Logo (Dark)](https://github.com/user-attachments/assets/548dc441-c2a9-4b02-bc45-d83dcce07d32#gh-dark-mode-only)
+![Bloxstrap Logo (Light)](https://raw.githubusercontent.com/pizzaboxer/bloxstrap/main/Images/Bloxstrap-full-light.png#gh-light-mode-only)
+![Bloxstrap Logo (Dark)](https://raw.githubusercontent.com/pizzaboxer/bloxstrap/main/Images/Bloxstrap-full-dark.png#gh-dark-mode-only)
 
 Hello! This article upcoming outlines changes to Bloxstrap that you should be made aware about regarding the app, as well as the management of the project.
 
