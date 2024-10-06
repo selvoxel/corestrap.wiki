@@ -5,6 +5,16 @@ Hello! This article upcoming outlines changes to Bloxstrap that you should be ma
 
 Bloxstrap v2.8.0 is almost ready for release, with the remaining work now just being localization and testing. This new version of Bloxstrap will be changing a lot of things, and some changes may be problematic, so you're being warned of them in advance now.
 
+## New branding!
+
+The first thing that probably popped in your head when you opened this was probably something along the lines of:
+
+***Woah, that logo looks different!***
+
+Yep, that's right. We're incredibly overdue on this, but it's time for a logo that isn't completely ass. Unprecedented for an open-source project, I know right?
+
+I'd like to give a massive thank you to [@BlueOutside](https://github.com/BlueOutside) for helping me out with the new icon design, and [@axellse](https://github.com/axellse) for the font choice (which is Lexend Deca, in case you were wondering).
+
 ## Migration from `pizzaboxer/bloxstrap` to `bloxstraplabs/bloxstrap`
 
 For the past two years that Bloxstrap has existed, it's been under my own personal GitHub account. Starting from today, the repository will now be under the [Bloxstrap Labs](https://github.com/bloxstraplabs/) organization. All links pointing to https://github.com/pizzaboxer/bloxstrap will automatically redirect to https://github.com/bloxstraplabs/bloxstrap.
