@@ -31,7 +31,7 @@ This section will likely change with every version that's released, so keep an e
 Here are the specific data points we currently collect, and why:
 - **Bloxstrap install states**. If you install, uninstall or upgrade Bloxstrap, it gets recorded. It's just for general usage figures.
 
-- **Roblox channel enrollment**. If you're enrolled in a Roblox channel, Bloxstrap will record it when launching. This isn't actually for Bloxstrap, we're doing this to get an insight on what engine features Roblox are working on and rolling out. We may make this data public.
+- **Roblox channel enrollment**. If you're enrolled in a Roblox channel, Bloxstrap will record it when launching. This isn't actually for Bloxstrap, we're doing this to get an insight on what engine features Roblox are working on and rolling out. As this is in the interest of the wider Roblox community, we may eventually make this data public.
 
 - **Package download states**. Roblox game client downloads are distributed in packages, and we collect data points on if your downloads succeed or if they fail, and how they do. We're using this to figure out how we can make the code for installing/upgrading Roblox more efficient.
 
