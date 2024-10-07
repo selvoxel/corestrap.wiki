@@ -31,6 +31,6 @@ When the upgrade happens, it will be on by default. You can choose to turn it of
 
 ## Changes to how Roblox will be installed
 
-Currently, Bloxstrap installs Roblox to the `Bloxstrap/Versions/version-xxxxxxxxxxxxxxxx/` folder. Starting with v2.8.0, Bloxstrap will be installing Roblox to the `Bloxstrap/Roblox/Player/` folder.
+Currently, Bloxstrap installs Roblox to the constantly changing `Bloxstrap/Versions/version-xxxxxxxxxxxxxxxx/` folder. Starting with v2.8.0, Bloxstrap will be installing Roblox to a static folder located at `Bloxstrap/Roblox/Player/`.
 
 This is an advance warning to people who maintain applications or scripts that attempt to locate where Bloxstrap installs Roblox.
