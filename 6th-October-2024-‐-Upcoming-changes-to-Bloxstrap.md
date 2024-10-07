@@ -2,7 +2,7 @@
 
 Hello! This article upcoming outlines changes to Bloxstrap that you should be made aware about regarding the app, as well as the management of the project.
 
-Bloxstrap v2.8.0 is almost ready for release, with the remaining work now just being localization and testing. This new version of Bloxstrap will be changing a lot of things, and some changes may be problematic, so you're being warned of them in advance now.
+Bloxstrap v2.8.0 is almost ready for release, with the remaining work now just being localization and testing. We're targeting a release date of October 15th. This new version of Bloxstrap will be changing a lot of things, and some changes may be problematic, so you're being warned of them in advance now.
 
 ## New branding!
 
