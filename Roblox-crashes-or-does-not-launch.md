@@ -81,7 +81,7 @@ Please review what you have configured in the FastFlag editor (that shows the ta
 
 **Again, we only advise you to use the editor if you know what you're doing. Do not use it to blindly paste in massive lists of flags.**
 
-You can back them up beforehand by opening the mods folder, and copying ClientSettings\ClientAppSettings.json somewhere else before you remove them. Afterwards, you can re-import it by opening it in a text editor, copying its contents, and choosing to "Import JSON" in the editor.
+You can back them up beforehand by opening the mods folder, and copying ClientSettings\ClientAppSettings.json somewhere else before you remove them. Afterwards, you can re-import it in the editor.
 
 ## (c) [Bloxstrap only] You have a custom font configured
 
