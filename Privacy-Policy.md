@@ -1,5 +1,7 @@
 This privacy policy outlines what data Bloxstrap may collect, what services it uses and may exchange this data with, why these services are used, and how they are used. We do not collect any personally-identifiable or otherwise sensitive information.
 
+Apologies if this sounds eerily corporate - we're just trying to state this as formally and clearly the best we can.
+
 ## Essential functionality
 
 Bloxstrap interacts with **GitHub** for:
