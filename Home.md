@@ -2,6 +2,7 @@
 Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstrap and how to use it to its full potential, as well as addressing any common problems or other information.
 
 - Privacy Policy [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Privacy-Policy)
+- Contributing translations [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Contributing-translations)
 
 ## Guides
  - Opening the Bloxstrap menu [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
