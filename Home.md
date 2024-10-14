@@ -14,6 +14,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - A guide to FastFlags [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/A-guide-to-FastFlags)
  - What is activity tracking? [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/What-is-activity-tracking%3F)
  - Information on Roblox app localisation [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Information-on-Roblox-app-localisation)
+ - Using Roblox icons for your shortcuts [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Using-Roblox-icons-for-your-shortcuts)
 
 ## Help and Information
 - Uploading your Bloxstrap configuration [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uploading-your-Bloxstrap-configuration)
