@@ -28,21 +28,14 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 
 ### Bloxstrap Issues
- - 'Use advanced graphics quality selector' option not working [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/'Use-advanced-graphics-quality-selector'-option-not-working)
  - Bloxstrap doesn't run when opening it [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - Bloxstrap doesn't launch with Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-launch-with-Roblox)
  - Discord Rich Presence does not work [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Discord-Rich-Presence-does-not-work)
 
 ### Bloxstrap Exceptions
- - "TaskCanceledException" when Bloxstrap launches [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TaskCanceledException%22-when-Bloxstrap-launches)
  - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/403-(Forbidden)-error-when-launching-Roblox)
- - "InvalidOperationException" when trying to open Roblox's log file [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22InvalidOperationException%22-when-trying-to-open-Roblox's-log-file)
-- "Deserialised application settings is null!" when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22Deserialised-application-settings-is-null!%22-when-launching-Roblox)
 
 ## Known issues
- - "Access to the path is denied" error when trying to reinstall Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-error-when-trying-to-reinstall-Bloxstrap)
-- Bloxstrap stops working after renaming the user profile folder [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-stops-working-after-renaming-the-user-profile-folder)
-- "TwemojiMozilla.ttf being used by another process" error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22TwemojiMozilla.ttf-being-used-by-another-process%22-error-when-launching-Roblox)
  - "Access to the path is denied" or "An error occurred trying to start process" regarding RobloxPlayerBeta.exe [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-or-%22An-error-occurred-trying-to-start-process%22-regarding-RobloxPlayerBeta.exe)
 
 ## Developers
