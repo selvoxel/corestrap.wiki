@@ -22,7 +22,6 @@ This version is mostly dedicated to cleaning up the terrible design decisions th
 - Bloxstrap now remembers the position and size of your Settings window.
 - Reporting a GitHub issue through the exception dialog now automatically includes the corresponding log file.
 - Bloxstrap now warns you of unsaved changes when you close the Settings window.
-
 - If your settings fail to load, Bloxstrap now warns you about that.
 - Added an easy option for resetting the FastFlag configuration back to defaults.
 
