@@ -24,6 +24,7 @@ This version is mostly dedicated to cleaning up the terrible design decisions th
 - Bloxstrap now warns you of unsaved changes when you close the Settings window.
 - If your settings fail to load, Bloxstrap now warns you about that.
 - Added an easy option for resetting the FastFlag configuration back to defaults.
+- When installing/upgrading Roblox, the progress is now shown in the taskbar.
 
 ## Existing changes
 - "Bloxstrap Menu" is now called "Bloxstrap Settings", or just "Settings". The dedicated shortcut for it is also now gone. To get to it, use the "Bloxstrap" shortcut.
@@ -54,5 +55,5 @@ This version is mostly dedicated to cleaning up the terrible design decisions th
 - The option for the advanced graphics quality slider is now gone, as it broke some time back.
 
 ## Localisation
-- Czech is now a supported language.
+- Malay and Czech are now supported languages.
 - Support for Bengali, Bosnian, Filipino, Hindi, Indonesian, Korean, Norwegian, and Chinese Traditional (Hong Kong) have had to be removed due to a lack of translators. If you want to get into contributing translations, [learn how to](https://github.com/bloxstraplabs/bloxstrap/wiki/Contributing-translations).
