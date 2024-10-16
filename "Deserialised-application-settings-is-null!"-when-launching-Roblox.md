@@ -1,1 +1,0 @@
-This error is caused by a server error on Roblox's end. Wait for the issue to be resolved, and do not open an issue for it.
