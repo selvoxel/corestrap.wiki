@@ -5,38 +5,45 @@ Introducing the first version of Bloxstrap that is, in my opinion, actually usab
 This version is mostly dedicated to cleaning up the terrible design decisions that have been plaguing Bloxstrap for the past two years. In short, this version is featuring a **lot** of big changes. Though, we also have a bunch of new things too!
 
 ## Additions
-- Bloxstrap now has an analytics system, which will be ***enabled by default***. See the [privacy policy](https://github.com/bloxstraplabs/bloxstrap/wiki/Privacy-Policy#analytical-functionality) for more information about that. You can disable it in Bloxstrap Settings under the "Bloxstrap" tab.
-- Bloxstrap now features the ability to [view your game history](https://github.com/bloxstraplabs/bloxstrap/wiki/What-is-activity-tracking%3F#game-history-viewing), allowing you to see a summary of your play session or quickly rejoin servers.
+
+- There is now an analytics system, which will be ***enabled by default***. See the [privacy policy](https://github.com/bloxstraplabs/bloxstrap/wiki/Privacy-Policy#analytical-functionality) for more information about that. You can disable it in Bloxstrap Settings under the "Bloxstrap" tab.
+
+### Features
+- Featuring the ability to [view your game history](https://github.com/bloxstraplabs/bloxstrap/wiki/What-is-activity-tracking%3F#game-history-viewing), allowing you to see a summary of your play session or quickly rejoin servers.
+- Featuring the ability to show what Roblox account you're playing with on your Discord Rich Presence activity. (thank you @axellse!)
+- Featuring a new tool called "test mode", which allows you to easily test how your configured settings actually affect Roblox.
+- BloxstrapRPC now features the ability to [set launch data](https://github.com/bloxstraplabs/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game#function-setlaunchdata) for invite deeplinks.
+
+### Other
 - Bloxstrap now has a proper installation UI, instead of barfing all the options in your face the first time you use it.
 - Bloxstrap now has a general launch menu. Running the Bloxstrap executable directly now shows this menu instead of just launching Roblox.
-- Added the ability to show what Roblox account you're playing with on your Discord Rich Presence activity. (thank you @axellse!)
 - It's now possible to cancel the bootstrapper when Roblox is in the middle of launching.
-- Featuring a new tool called "test mode", which allows you to easily test how your configured settings actually affect Roblox.
 - Bloxstrap now verifies if Roblox launches properly.
 - Bloxstrap now remembers the position and size of your Settings window.
 - Reporting a GitHub issue through the exception dialog now automatically includes the corresponding log file.
 - Bloxstrap now warns you of unsaved changes when you close the Settings window.
-- BloxstrapRPC now features the ability to [set launch data](https://github.com/bloxstraplabs/bloxstrap/wiki/Integrating-Bloxstrap-functionality-into-your-game#function-setlaunchdata) for invite deeplinks.
+
 - If your settings fail to load, Bloxstrap now warns you about that.
 - Added an easy option for resetting the FastFlag configuration back to defaults.
 
 ## Existing changes
 - "Bloxstrap Menu" is now called "Bloxstrap Settings", or just "Settings". The dedicated shortcut for it is also now gone. To get to it, use the "Bloxstrap" shortcut.
-- By default, there is now only one singular "Bloxstrap" shortcut which opens the launch menu. In settings, you can choose to create shortcuts for specifically opening settings or launching Roblox..
+- By default, there is now only one singular "Bloxstrap" shortcut which opens the launch menu. In settings, you can choose to create shortcuts for specifically opening settings or launching Roblox.
 - Bloxstrap now installs Roblox to a static `\Roblox\Player\`, instead of a constantly changing `\Versions\version-xxxxxxxxxxxxxxxx\` folder. Therefore, it is now possible to make applications locate RobloxPlayerBeta without having to worry about the location changing.
-- Therefore, there's no longer a dedicated option for disabling fullscreen optimizations. Instead, you can now do it through compatibility settings.
+- Also, there's no longer a dedicated option for disabling fullscreen optimizations. Instead, you can now do it through compatibility settings.
 - "Fast Flags" are now referred to as "Engine Settings" to better reflect what purpose they serve for general users.
 - Bloxstrap now shows friendly, helpful error messages when unable to write to the registry, or when the install process fails.
 - When creating a custom integration, the name is now autofilled when you choose an application. (thanks @Flikter!)
 - Discord Rich Presence no longers displays the word "Playing" on your activity details, now just showing the game name.
 - The "Behaviour" tab in Settings has been split into two smaller tabs: "Bootstrapper" and "Bloxstrap".
+- Better bootstrapper error handling, will allow Roblox to continue launching if there's a connectivity error.
+- All options in Bloxstrap Settings (such as configuration of mod presets) now take effect only and immediately when you click the Save button.
 
 ## Bug fixes
 - Bloxstrap's installation system has been completely rewritten. Besides the new installer UI, the new system should be far more stable, addressing all the issues with it that existed before.
 - Fixed flag presets being cleared when setting the texture quality to Automatic.
 - For the font size flag preset, negative font sizes can now be set for making text smaller than default.
 - The flag preset for the legacy escape menu options should now be fixed.
-- All options in Bloxstrap Settings (such as configuration of mod presets) now take effect only and immediately when you click the Save button.
 - Fixed font file validation (#2982)
 
 ### Flag editor
