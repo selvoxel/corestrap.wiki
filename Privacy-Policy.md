@@ -23,9 +23,6 @@ If you have enabled the option to use activity tracking, Bloxstrap interacts wit
 
 ## Analytical functionality
 
-> [!NOTE]
-> This is for Bloxstrap v2.8.0 and does not apply to the current latest release.
-
 By your choice, Bloxstrap may collect and send analytical data. The data we collect is incredibly minimal, only as stated here, and completely anonymous. We use our own in-house analytics system which is part of the Bloxstrap website ([bloxstraplabs/website](https://github.com/bloxstraplabs/website)).
 
 This section will likely change with every version that's released, so keep an eye out on the post-upgrade release notes, where any changes will be specified.
