@@ -26,6 +26,14 @@ You'll be notified of the information whenever you join a game. Since it relies 
 
 ![](https://github.com/user-attachments/assets/be01d7e7-3313-4c42-a2f2-38f570c772c1)
 
+## Server history viewing
+
+See what servers you've joined throughout your current play session, and quickly rejoin them if needed.
+
+The "Don't exit to desktop app" setting must be disabled to use this.
+
+![image](https://github.com/user-attachments/assets/6d6dfce1-920b-45b4-8357-182fa6decc8e)
+
 ## Server information viewing
 
 See information about the server you're in.
