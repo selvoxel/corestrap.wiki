@@ -22,10 +22,10 @@ This version is mostly dedicated to cleaning up the terrible design decisions th
 
 ## Existing changes
 - "Bloxstrap Menu" is now called "Bloxstrap Settings", or just "Settings". The dedicated shortcut for it is also now gone. To get to it, use the "Bloxstrap" shortcut.
-- "Fast Flags" are now referred to as "Engine Settings" to better reflect what purpose they serve for general users.
 - By default, there is now only one singular "Bloxstrap" shortcut which opens the launch menu. In settings, you can choose to create shortcuts for specifically opening settings or launching Roblox..
 - Bloxstrap now installs Roblox to a static `\Roblox\Player\`, instead of a constantly changing `\Versions\version-xxxxxxxxxxxxxxxx\` folder. Therefore, it is now possible to make applications locate RobloxPlayerBeta without having to worry about the location changing.
 - Therefore, there's no longer a dedicated option for disabling fullscreen optimizations. Instead, you can now do it through compatibility settings.
+- "Fast Flags" are now referred to as "Engine Settings" to better reflect what purpose they serve for general users.
 - Bloxstrap now shows friendly, helpful error messages when unable to write to the registry, or when the install process fails.
 - When creating a custom integration, the name is now autofilled when you choose an application. (thanks @Flikter!)
 - Discord Rich Presence no longers displays the word "Playing" on your activity details, now just showing the game name.
@@ -46,3 +46,7 @@ This version is mostly dedicated to cleaning up the terrible design decisions th
 
 ## Removals
 - The option for the advanced graphics quality slider is now gone, as it broke some time back.
+
+## Localisation
+- Czech is now a supported language.
+- Support for Bengali, Bosnian, Filipino, Hindi, Indonesian, Korean, Norwegian, and Chinese Traditional (Hong Kong) have had to be removed due to a lack of translators. If you want to get into contributing translations, [learn how to](https://github.com/bloxstraplabs/bloxstrap/wiki/Contributing-translations).
