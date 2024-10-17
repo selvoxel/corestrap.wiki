@@ -85,6 +85,7 @@ The `roblox://experiences/start` deeplink supports the following parameters:
 - reservedServerAccessCode
 - callId
 - browserTrackerId
+- userId
 ```
 
 Brief disambiguation: 
