@@ -17,6 +17,10 @@ If you are using Vencord, check your plugins and ensure that you do not have the
 
 ![image](https://github.com/pizzaboxer/bloxstrap/assets/41478239/a96eae7d-3f8d-4196-aca1-f7c38d851bb6)
 
+## 3. Multiple Discord clients
+
+Discord Rich Presence will only work with one Discord client. Ensure you only have one open and running.
+
 ## Still not working?
 
 If Rich Presence still is not working, then [please open an issue](https://github.com/pizzaboxer/bloxstrap/issues).
