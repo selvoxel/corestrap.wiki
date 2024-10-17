@@ -1,6 +1,11 @@
 # <img src="https://github.com/pizzaboxer/bloxstrap/raw/main/Images/Bloxstrap.png" width="48"/> Welcome
 Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstrap and how to use it to its full potential, as well as addressing any common problems or other information.
 
+> [!IMPORTANT]
+> These topics may be of relevance to you:
+>  - Stuck on "Configuring Roblox" status when launching [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
+>  - "The given key 'redist.zip' was not present in the dictionary" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
+
 - Privacy Policy [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Privacy-Policy)
 - Contributing translations [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Contributing-translations)
 
@@ -31,9 +36,11 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Bloxstrap doesn't run when opening it [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
  - Bloxstrap doesn't launch with Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-launch-with-Roblox)
  - Discord Rich Presence does not work [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Discord-Rich-Presence-does-not-work)
+ - Stuck on "Configuring Roblox" status when launching [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
 
 ### Bloxstrap Exceptions
- - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/403-(Forbidden)-error-when-launching-Roblox)
+ - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
+ - "The given key 'redist.zip' was not present in the dictionary" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
 
 ## Known issues
  - "Access to the path is denied" or "An error occurred trying to start process" regarding RobloxPlayerBeta.exe [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-or-%22An-error-occurred-trying-to-start-process%22-regarding-RobloxPlayerBeta.exe)
