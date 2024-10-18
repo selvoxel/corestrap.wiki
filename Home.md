@@ -5,6 +5,12 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 > These topics may be of relevance to you:
 >  - Stuck on "Configuring Roblox" status when launching [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
 >  - "The given key 'redist.zip' was not present in the dictionary" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
+ - "The requested operation requires elevation" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22The-requested-operation-requires-elevation%22-error-when-launching-Roblox)
+
+> [!NOTE]
+> These topics are relevant to bugs in v2.8.0:
+ - The option to "Allow Bloxstrap to manage Fast Flags" does not appear [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
+ - Fast Flags are not applying or Exclusive Fullscreen does not work [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
 
 - Privacy Policy [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Privacy-Policy)
 - Contributing translations [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Contributing-translations)
@@ -43,6 +49,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 ### Bloxstrap Exceptions
  - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
  - "The given key 'redist.zip' was not present in the dictionary" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
+ - "The requested operation requires elevation" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22The-requested-operation-requires-elevation%22-error-when-launching-Roblox)
 
 ## Known issues
  - "Access to the path is denied" or "An error occurred trying to start process" regarding RobloxPlayerBeta.exe [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/%22Access-to-the-path-is-denied%22-or-%22An-error-occurred-trying-to-start-process%22-regarding-RobloxPlayerBeta.exe)
