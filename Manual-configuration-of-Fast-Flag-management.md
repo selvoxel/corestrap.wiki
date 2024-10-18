@@ -8,6 +8,6 @@ While the toggle was removed, the functionality still exists. If you're finding 
 
 In the meantime, you can manually configure the toggle. To do that, open the Bloxstrap installation folder (default location is at `%localappdata%\Bloxstrap\`), and open Settings.json in a text editor (like Notepad).
 
-Locate the "UseFastFlagManager" attribute, and from there you can toggle the option by changing its value between "true" and "false".
+Locate the "UseFastFlagManager" attribute, and from there you can toggle the option by changing its value between "true" and "false". Make sure you keep the comma at the end.
 
 ![image](https://github.com/user-attachments/assets/03b4d640-633a-4eb8-a69d-f22b87aaf62c)
