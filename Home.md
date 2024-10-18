@@ -37,6 +37,8 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Bloxstrap doesn't launch with Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-launch-with-Roblox)
  - Discord Rich Presence does not work [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Discord-Rich-Presence-does-not-work)
  - Stuck on "Configuring Roblox" status when launching [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
+ - The option to "Allow Bloxstrap to manage Fast Flags" does not appear [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
+ - Fast Flags are not applying or Exclusive Fullscreen does not work [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
 
 ### Bloxstrap Exceptions
  - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
