@@ -10,7 +10,8 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 > These topics are relevant to bugs in v2.8.0:
 > - The option to "Allow Bloxstrap to manage Fast Flags" does not appear [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
 > - Fast Flags are not applying or Exclusive Fullscreen does not work [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
->  - "The requested operation requires elevation" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22The-requested-operation-requires-elevation%22-error-when-launching-Roblox)
+> - "The requested operation requires elevation" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22The-requested-operation-requires-elevation%22-error-when-launching-Roblox)
+> - "Roblox failed to launch" error despite Roblox launching fine [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22Roblox-failed-to-launch%22-error-despite-Roblox-launching-fine)
 
 - Privacy Policy [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Privacy-Policy)
 - Contributing translations [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Contributing-translations)
@@ -45,6 +46,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Stuck on "Configuring Roblox" status when launching [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
  - The option to "Allow Bloxstrap to manage Fast Flags" does not appear [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
  - Fast Flags are not applying or Exclusive Fullscreen does not work [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
+ - "Roblox failed to launch" error despite Roblox launching fine [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22Roblox-failed-to-launch%22-error-despite-Roblox-launching-fine)
 
 ### Bloxstrap Exceptions
  - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
