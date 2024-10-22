@@ -4,4 +4,4 @@ To ensure that Exclusive Fullscreen is working, go to the Engine Settings tab, s
 
 Ensure that there is a flag name present for `FFlagHandleAltEnterFullscreenManually` present with its value set to `False`. If it isn't there, then add it. Be sure to copy-paste the name instead of typing it out manually.
 
-If it still doesn't work, then consider seeing "Fast Flags are not applying [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)"
+If it still doesn't work, then consider seeing "Fast Flags are not applying" [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
