@@ -26,6 +26,12 @@ You'll be notified of the information whenever you join a game. Since it relies 
 
 ![](https://github.com/user-attachments/assets/be01d7e7-3313-4c42-a2f2-38f570c772c1)
 
+## Don't exit to desktop app
+
+Roblox will fully close when you leave a game instead of dropping you back in the app, much like how it used to work prior to 2022.
+
+Keep in mind that ***this will break the ability to accept player invites***, as that relies on using the app to get you in the inviter's game.
+
 ## Game history viewing
 
 See what games you've joined throughout your current play session, and quickly rejoin last servers if needed.
