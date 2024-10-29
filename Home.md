@@ -38,14 +38,10 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
  - Bloxstrap doesn't launch with Roblox [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-launch-with-Roblox)
  - Discord Rich Presence does not work [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Discord-Rich-Presence-does-not-work)
  - Stuck on "Configuring Roblox" status when launching [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
- - The option to "Allow Bloxstrap to manage Fast Flags" does not appear [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
- - Fast Flags are not applying or Exclusive Fullscreen does not work [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Manual-configuration-of-Fast-Flag-management)
- - "Roblox failed to launch" error despite Roblox launching fine [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22Roblox-failed-to-launch%22-error-despite-Roblox-launching-fine)
 
 ### Bloxstrap Exceptions
  - 403 (Forbidden) error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
  - "The given key 'redist.zip' was not present in the dictionary" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
- - "The requested operation requires elevation" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/%22The-requested-operation-requires-elevation%22-error-when-launching-Roblox)
  - Malware detected when trying to upgrade Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Malware-detected-when-trying-to-upgrade-Roblox)
 
 ## Known issues
