@@ -2,6 +2,10 @@ This privacy policy outlines what data Bloxstrap may collect, what services it u
 
 Apologies if this sounds eerily corporate - we're just trying to state this as formally and clearly the best we can.
 
+## History
+The privacy policy will often change as new versions of Bloxstrap are released. See it for past versions here:
+- Privacy Policy for Bloxstrap v2.8.0 [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Privacy-Policy/77196b8ae9accfafa805d711d1f4bcc3f8d04a35)
+
 ## Essential functionality
 
 Bloxstrap interacts with **GitHub** for:
@@ -32,6 +36,6 @@ Here are the specific data points we currently collect, and why:
 
 - **Roblox channel enrollment**. If you're enrolled in a Roblox channel, Bloxstrap will record it when launching. This isn't actually for Bloxstrap, we do this to get an insight on what stuff Roblox is working on and rolling out.
 
-- **Package download states**. Roblox game client downloads are distributed in packages, and we collect data points on if your downloads succeed or if they fail, and how they do. We're using this to figure out how we can make the code for installing/upgrading Roblox more efficient.
+- **Bloxstrap exceptions**. If you encounter an error within Bloxstrap then it will be reported to us, along with diagnostic logs.
 
 With each data point we collect, we also record information about the **version** of Bloxstrap you're using.
