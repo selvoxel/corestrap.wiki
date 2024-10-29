@@ -5,7 +5,7 @@ Hi! This is a minor patch to [2.8.0](https://github.com/bloxstraplabs/bloxstrap/
 Because this had to be released on short notice, if you're not using Bloxstrap in English then you may notice some stuff that hasn't been translated. We also didn't get time to do proper testing, so if you encounter any bugs or issues then please report them. Sorry about that.
 
 ## Removals
-- The engine settings preset for the Roblox escape menu version has been removed. It's become increasingly unstable overtime as Roblox continues to make breaking changes to how it works. It may be readded at a later date when we can support it properly.
+- The engine setting preset for the Roblox escape menu version has been removed. It's become increasingly unstable overtime as Roblox continues to make breaking changes to how it works. It may be readded at a later date when we can support it properly.
 
 ## Additions
 
