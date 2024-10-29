@@ -13,6 +13,7 @@ Because this had to be released on short notice, if you're not using Bloxstrap i
 - In the main menu, pressing the tab key now jumps to selecting the "Launch Roblox" button.
 - We've added the ability to easily export diagnostic data through Bloxstrap Settings.
 - We've also added the ability to use the classic Bloxstrap logo, for those who fear change.
+- This is the first release of Bloxstrap to be code-signed. Thank you to the [SignPath Foundation](https://signpath.org/) for supporting us with a free certificate!
 
 ## Bug fixes
 
