@@ -12,7 +12,7 @@ Because this had to be released on short notice, if you're not using Bloxstrap i
 - We've made changes to what analytics we collect. We no longer log package download states, but we do now log exceptions that occur. See the [privacy policy](https://github.com/bloxstraplabs/bloxstrap/wiki/Privacy-Policy#analytical-functionality) for more information about that.
 - In the main menu, pressing the tab key now jumps to selecting the "Launch Roblox" button.
 - We've added the ability to easily export diagnostic data through Bloxstrap Settings.
-- We've also added the ability to use the classic Bloxstrap logo, for those who fear change.
+- We've also added the ability to use the classic Bloxstrap logo in the bootstrapper, for those who fear change.
 - This is the first release of Bloxstrap to be code-signed. Thank you to the [SignPath Foundation](https://signpath.org/) for supporting us with a free certificate!
 
 ## Bug fixes
