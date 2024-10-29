@@ -3,7 +3,6 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 > [!IMPORTANT]
 > These topics may be of relevance to you:
->  - V1 escape menu doesn't work properly [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/V1-escape-menu-doesn't-work-properly)
 >  - Malware detected when trying to upgrade Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Malware-detected-when-trying-to-upgrade-Roblox)
 >  - Stuck on "Configuring Roblox" status when launching [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
 >  - "The given key 'redist.zip' was not present in the dictionary" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
