@@ -7,6 +7,8 @@ Roblox's bootstrapper has its own launch shortcut, titled "Roblox Player". It lo
 
 Running this will launch using the original Roblox bootstrapper, no Bloxstrap involved whatsoever.
 
+You can then afterwards go back to Bloxstrap by just opening it and launching Roblox.
+
 ## Changing the launch handler
 The launch handler is what opens when you launch Roblox from the website in your browser. It'll typically be obvious as to what it is, but not always. Bloxstrap ***must*** be registered as the launch handler for its features to apply to your game launch. If you don't see the Bloxstrap launcher window show when launching Roblox, then it isn't registered.
 
