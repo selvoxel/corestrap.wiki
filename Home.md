@@ -11,7 +11,6 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 - Contributing translations [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Contributing-translations)
 
 ## Guides
- - Opening the Bloxstrap menu [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Opening-the-Bloxstrap-menu)
  - Switching between Roblox and Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
  - Uninstalling Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
 
