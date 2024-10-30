@@ -30,7 +30,6 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 ### Roblox Issues
  - Roblox crashes or does not launch [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-crashes-or-does-not-launch)
  - Roblox is still capped to 60 FPS after raising the limiter [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Roblox-is-still-capped-to-60-FPS-after-raising-the-limiter)
- - V1 escape menu doesn't work properly [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/V1-escape-menu-doesn't-work-properly)
 
 ### Bloxstrap Issues
  - Bloxstrap doesn't run when opening it [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Bloxstrap-doesn't-run-when-opening-it)
