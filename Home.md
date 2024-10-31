@@ -5,7 +5,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 > These topics may be of relevance to you:
 >  - Malware detected when trying to upgrade Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Malware-detected-when-trying-to-upgrade-Roblox)
 >  - Stuck on "Configuring Roblox" status when launching [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
->  - "The given key 'redist.zip' was not present in the dictionary" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
+>  - "The given key was not present in the dictionary" error when launching Roblox [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/You-are-using-an-out%E2%80%90of%E2%80%90date-version-of-Bloxstrap)
 
 - Privacy Policy [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Privacy-Policy)
 - Contributing translations [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Contributing-translations)
