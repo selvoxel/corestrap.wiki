@@ -12,6 +12,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 ## Guides
  - Switching between Roblox and Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Switching-between-Roblox-and-Bloxstrap)
+ - Change where Bloxstrap is installed [(→)](https://github.com/bloxstraplabs/bloxstrap/wiki/Change-where-Bloxstrap-is-installed)
  - Uninstalling Bloxstrap [(→)](https://github.com/pizzaboxer/bloxstrap/wiki/Uninstalling-Bloxstrap)
 
 ## Feature Documentation
