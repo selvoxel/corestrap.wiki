@@ -6,7 +6,7 @@ There are two ways of doing this.
 
 Yeah, it's that simple. Moving the folder is all you really need to do.
 
-By default, Bloxstrap's installation folder is at to `%localappdata%\Bloxstrap` (or canonically `C:\Users\<username>\AppData\Local\Bloxstrap`)
+By default, Bloxstrap's installation folder is at to `%localappdata%\Bloxstrap` (or canonically, at `C:\Users\<username>\AppData\Local\Bloxstrap`)
 
 ***After you move it***, you will need to open the folder, run Bloxstrap.exe, and re-enable any shortcuts you had in the settings menu. You'll also need to delete the old ones.
 
