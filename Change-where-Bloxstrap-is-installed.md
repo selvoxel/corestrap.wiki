@@ -2,7 +2,7 @@ Of course, before you do this, ensure that Roblox and Bloxstrap are closed and n
 
 There are two ways of doing this.
 
-# 1. Move Bloxstrap's installation folder
+# 1. Move the installation folder
 
 Yeah, it's that simple. Moving the folder is all you really need to do.
 
@@ -14,7 +14,7 @@ By default, Bloxstrap's installation folder is at `%localappdata%\Bloxstrap` (`C
 
 # 2. Reinstall Bloxstrap
 
-When you initially install Bloxstrap, it gives you the option to choose where you want to install it. You're only provided this option on initial installation.
+When you install Bloxstrap, it gives you the option to choose where you want to install it. You're only provided this option on initial installation, and reinstalling will let you do this.
 
 If you do it this way, keep in mind your settings will not be copied over.
 
