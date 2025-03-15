@@ -2,7 +2,7 @@
 
 Bro got changes in 2011
 
-Additions:
+## Additions
  - **Custom Themes**
    - No documentation has been written yet, I hope you all are able to figure it out :)
  - **Background Updates** (opt-out in Bootstrapper menu)
@@ -14,11 +14,11 @@ Additions:
  - Added new package to the Licenses page
  - Bumped package versions
 
-Removals:
+## Removals
  - Windows 7 & 8.1 support
    - Sorry, not my choice.
  - Behind production checks for distribution channels
    - These old checks interfere with Roblox AB tests.
 
-Bug-fixes:
+## Bug fixes
  - Fixed the client-version fall back not properly handling channel errors
