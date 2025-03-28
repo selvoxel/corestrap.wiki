@@ -31,7 +31,7 @@ We've got some exciting stuff in store for this release
  - Windows 7 & 8.1 support
    - Sorry, not my choice.
  - Behind production checks for distribution channels
-   - These old checks interfere with Roblox AB tests.
+   - These checks interfere with Roblox AB tests.
 
 ## Bug fixes
  - Fixed the client-version fall back not properly handling channel errors
