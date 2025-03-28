@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/18f0cf77-5732-4f94-872f-156fc919dbed)
 
-We've got some exciting stuff for this release
+We've got some exciting stuff in store for this release
 
 ## Additions
  - **Custom Themes**
