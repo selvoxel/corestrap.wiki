@@ -35,3 +35,7 @@ We've got some exciting stuff in store for this release
 
 ## Bug fixes
  - Fixed the client-version fall back not properly handling channel errors
+
+### Final notes
+If the "Windows 7/8.1 is unsupported" message box appears for you on Windows 10 or newer,
+![image](https://github.com/user-attachments/assets/f116d7d6-d2a6-4c64-ad3b-3990f243e1a2)
