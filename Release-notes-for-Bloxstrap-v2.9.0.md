@@ -10,6 +10,8 @@ We've got some exciting stuff for this release
    - Not recommended for slow networks, opt-in can be found in the Bootstrapper menu
  - **Return of multi-instancing**
    - Use at your own risk
+ - **We're now digitally signed**
+   - This should fix lots of problems relating to anti-virus software
  - Added Bosnian, Danish, Latvian, and Chinese Traditional (Hong Kong)
    - Massive thank you to all the translators that volunteered localising Bloxstrap into other languages!
  - Better modification copying error handling
