@@ -1,18 +1,29 @@
-# NOTE: v2.9.0 is not production ready
+![image](https://github.com/user-attachments/assets/18f0cf77-5732-4f94-872f-156fc919dbed)
 
-Bro got changes in 2011
+We've got some exciting stuff for this release
 
 ## Additions
  - **Custom Themes**
-   - No documentation has been written yet, I hope you all are able to figure it out :)
- - **Background Updates**
-   - Not recommended for slow networks, opt-out can be found in the Bootstrapper menu
+   - this is cool
+   - No documentation has been written yet, I hope you all are able to figure it out using the autocomplete and examples provided :)
+ - **Background Updates** (***opt-in for the time being***)
+   - Not recommended for slow networks, opt-in can be found in the Bootstrapper menu
  - **Return of multi-instancing**
+   - Use at your own risk
+ - Added Bosnian, Danish, Latvian, and Chinese Traditional (Hong Kong)
+   - Massive thank you to all the translators that volunteered localising Bloxstrap into other languages!
  - Better modification copying error handling
  - New launch arguments
    - `-version`, `-channel`, `-force`
  - Added new package to the Licenses page
  - Bumped package versions
+
+## Changes
+ - Bloxstrap RPC behaviour changes
+   - Done as a result of recent [API changes](https://devforum.roblox.com/t/creator-action-required-new-asset-delivery-api-endpoints-for-community-tools/3574403)
+   - Now uses the thumbnails API
+     - You can now use game & decal IDs for small and large images
+ - Translation credits have been updated
 
 ## Removals
  - Windows 7 & 8.1 support
