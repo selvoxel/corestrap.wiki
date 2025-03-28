@@ -13,7 +13,7 @@ We've got some exciting stuff in store for this release
  - **We're now digitally signed**
    - This should fix lots of problems relating to anti-virus software
  - Added Bosnian, Danish, Latvian, and Chinese Traditional (Hong Kong)
-   - Massive thank you to all the translators that volunteered localising Bloxstrap into other languages!
+   - Massive thank you to all the translators that dedicated their time to translating Bloxstrap into other languages!
  - Better modification copying error handling
  - New launch arguments
    - `-version`, `-channel`, `-force`
