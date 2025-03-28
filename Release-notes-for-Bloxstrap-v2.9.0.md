@@ -5,7 +5,7 @@ We've got some exciting stuff for this release
 ## Additions
  - **Custom Themes**
    - this is cool
-   - No documentation has been written yet, I hope you all are able to figure it out using the autocomplete and examples provided :)
+   - No documentation has been written yet. I hope y'all are able to figure it out using the autocomplete and examples provided :)
  - **Background Updates** (***opt-in for the time being***)
    - Not recommended for slow networks, opt-in can be found in the Bootstrapper menu
  - **Return of multi-instancing**
@@ -21,7 +21,7 @@ We've got some exciting stuff for this release
 ## Changes
  - Bloxstrap RPC behaviour changes
    - Done as a result of recent [API changes](https://devforum.roblox.com/t/creator-action-required-new-asset-delivery-api-endpoints-for-community-tools/3574403)
-   - Now uses the thumbnails API
+   - Now uses the thumbnails API instead of the asset delivery API
      - You can now use game & decal IDs for small and large images
  - Translation credits have been updated
 
