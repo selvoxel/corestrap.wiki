@@ -1,3 +1,5 @@
+*This page is now outdated*
+
 In the next version of Bloxstrap, the "Allow multi-instance launching" feature that's enabled under the Integrations tab will be removed completely. There are a few reasons for this. 
 
 For one, Bloxstrap's implementation of it is not very reliable. Part of this comes down to the fact that handling it automatically takes a bit of effort, and is inherently just hit-and-miss. For example, it won't work if the first Roblox instance you launch is not through Bloxstrap. Besides, I'm already doing some weird workarounds to make it work as it is. Additionally, teleporting between servers will not work in all cases. It's a common problem and the "fix" described in the [Wiki page](https://github.com/pizzaboxer/bloxstrap/wiki/%22Attempted-to-teleport-to-a-restriced-place%22-error-when-using-multiple-instances) for it is quite literally nothing more than "just use Roblox Account Manager instead", because it's unique to how Bloxstrap inherently works. It's not a feature that I want to bother maintaining, if I'm being entirely honest.
