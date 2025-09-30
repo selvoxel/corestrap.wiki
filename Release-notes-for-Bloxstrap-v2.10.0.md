@@ -15,6 +15,6 @@ Hi there. This version of Bloxstrap is mostly just cutting down on features and 
 
 - The Fast Flag editor has now been removed for people using Roblox Player
 
-It's a lot, unfortunately. For some context, Roblox now whitelists what FastFlags are allowed to be used by players [(Devforum announcement)](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569). They've also been cracking down on multi-instance launching and now have preventative anti-measures for it.
+It's a lot, unfortunately. For some context, Roblox now whitelists what Fast Flags are allowed to be used by players [(Devforum announcement)](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569). They've also been cracking down on multi-instance launching and now have preventative anti-measures for it.
 
 All of Bloxstrap's other features like modding and activity detection will continue to work. We'll also be adding some new presets in the future that Roblox has decided to allow for. 
