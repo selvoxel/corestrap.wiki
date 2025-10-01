@@ -1,4 +1,4 @@
-Hi there. This version of Bloxstrap is mostly just cutting down on features and options that now no longer work, due to some Roblox changes over the past few months.
+This version of Bloxstrap is mostly just cutting down on features and options that now no longer work, due to some Roblox changes over the past few months.
 
 - The following options have been removed:
   - Multi-instance launching (roblox broke it)
