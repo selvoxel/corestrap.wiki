@@ -12,6 +12,7 @@ This version of Bloxstrap is mostly just cutting down on features and options th
   - Enable ability to hide GUIs (you can leave the [group](https://www.roblox.com/groups/32380007/Bloxstrap) if you wish)
   - Font size (can now be adjusted in-game)
   - Framerate limit (should use the in-game one)
+  - Rendering mode (we didn't remove it properly in this version but it doesn't work)
 
 - The Fast Flag editor has now been removed for people using Roblox Player
 
