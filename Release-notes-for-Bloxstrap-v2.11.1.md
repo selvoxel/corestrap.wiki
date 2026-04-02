@@ -21,5 +21,6 @@
 - Fixed experiences using BloxstrapRPC being able to overwrite the user's thumbnail when ShowAccountOnRichPresence is on (thanks @GoingCrazyDude)
 
 
+
 ### Changes between 2.11.1 and 2.11.0
 - Removed the "`The method or operation is not implemented` error" fix as it was being problematic
