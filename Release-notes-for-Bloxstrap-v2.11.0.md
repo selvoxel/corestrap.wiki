@@ -1,7 +1,7 @@
 # Bloxstrap v2.11.0: The Studio Update
 
 ## Additions
-- **Studio support released for all**
+- **Studio support released**
   - Open the Bloxstrap menu and press the "Launch Roblox Studio" option to choose to have Bloxstrap be your primary Roblox Studio bootstrapper.
 - Fast Flag editor unhidden
 - Added a warning regarding the Fast Flag allowlist update to the Fast Flag editor
