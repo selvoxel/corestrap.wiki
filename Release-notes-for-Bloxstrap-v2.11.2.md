@@ -3,7 +3,8 @@
 ## Additions
 - **Studio support released**
   - Open the Bloxstrap menu and press the "Launch Roblox Studio" option to choose to have Bloxstrap be your primary Roblox Studio bootstrapper.
-- Fast Flag editor unhidden
+- Fast Flag editor unhidden (for those who have Studio installed)
+  - Added a warning regarding the Fast Flag allowlist update to the Fast Flag editor
 - Added a warning regarding the Fast Flag allowlist update to the Fast Flag editor
 - New buttons on the menu that take you to the Bloxstrap Wiki and Bloxstrap's Roblox community
 
