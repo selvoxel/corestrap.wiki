@@ -1,0 +1,2 @@
+- Update version number
+- Decide if OpenReleaseNotes should be on
