@@ -6,6 +6,7 @@
 - Fast Flag editor unhidden (for those who have Studio installed)
   - Added a warning regarding the Fast Flag allowlist update to the Fast Flag editor
 - New buttons on the menu that take you to the Bloxstrap Wiki and Bloxstrap's Roblox community
+- RepeatBehavior for GIFs in custom bootstrappers (thanks @GoingCrazyDude)
 
 ## Changes
 - Updated the activity watcher to be more efficient
